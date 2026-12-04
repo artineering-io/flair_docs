@@ -73,6 +73,8 @@ const mayaSidebar = [
 
 export default defineConfig({
 	site: 'https://docs.flair.graphics',
+	// Windows (WinNAT) sometimes reserves the range around Astro's default 4321.
+	server: { port: 4400 },
 	integrations: [
 		// Must come before Starlight, so mermaid code blocks become diagrams before Starlight's
 		// code-block styling (Expressive Code) claims them.
