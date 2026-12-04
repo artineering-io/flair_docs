@@ -6,7 +6,7 @@ sidebar:
 ---
 
 :::caution
-Make sure you have properly [installed Flair for Unreal Engine](/unreal/installation/).
+Make sure you have properly [installed Flair for Unreal Engine](/unreal/setup/installation/).
 :::
 
 ## First-Time Setup

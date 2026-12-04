@@ -16,7 +16,7 @@ const folder = (label, directory) => ({
 // listed by hand. Unreal mirrors the Notion guides; Maya follows the old site's nav_order.
 const unrealSidebar = [
 	'unreal',
-	'unreal/installation',
+	folder('Setup', 'unreal/setup'),
 	folder('Artist Guide', 'unreal/artist-guide'),
 	{
 		label: 'Technical Artist Guide',

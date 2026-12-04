@@ -43,7 +43,7 @@ Every old `/flair/<path>/` maps to `/maya/<path>/`, except:
 | Notion page | New URL |
 | --- | --- |
 | Flair for Unreal Engine (landing) | `/unreal/` |
-| Installation | `/unreal/installation/` |
+| Installation | `/unreal/setup/installation/` |
 | Artist Guide | `/unreal/artist-guide/` |
 | ├ Getting Started with Flair for Unreal | `/unreal/artist-guide/getting-started/` |
 | ├ Breakdown - Artist's Perspective | `/unreal/artist-guide/breakdown/` |
