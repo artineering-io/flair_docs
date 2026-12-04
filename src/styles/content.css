@@ -13,6 +13,8 @@
 	height: auto;
 }
 .sl-markdown-content figcaption:not(:where(.not-content *)) {
+	/* Starlight's sibling gap (1rem) would push the caption away from its image. */
+	margin-top: 0.25rem;
 	font-size: var(--sl-text-sm);
 	font-style: italic;
 	text-align: center;

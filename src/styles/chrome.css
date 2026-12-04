@@ -1,6 +1,8 @@
 /* Site chrome: font, header, layout, sidebar, "On this page" and search. Page content lives in content.css. */
 :root {
 	--sl-font: 'Lato', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+	/* Starlight's 1.75 is airy for screenshot-heavy docs with long paragraphs. */
+	--sl-line-height: 1.5;
 	/* Brand display face for the wordmark and home-page headings. Josefin Sans sits high on its
 	   line, so text set in it gets a small padding-top (0.15em) to look vertically centred. */
 	--flair-font-display: 'Josefin Sans', var(--sl-font);
