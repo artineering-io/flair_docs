@@ -22,6 +22,22 @@
 	--sl-color-accent-high: #2858a0;
 }
 
+/* Callouts: Note takes the logo blue, Tip a teal (#007493). Caution and Danger keep Starlight's colors. */
+.starlight-aside--note {
+	--sl-color-asides-text-accent: var(--sl-color-accent-high);
+	--sl-color-asides-border: var(--sl-color-accent);
+	background-color: var(--sl-color-accent-low);
+}
+.starlight-aside--tip {
+	--sl-color-asides-text-accent: hsl(190, 60%, 70%);
+	--sl-color-asides-border: #007493;
+	background-color: hsl(193, 60%, 14%);
+}
+:root[data-theme='light'] .starlight-aside--tip {
+	--sl-color-asides-text-accent: hsl(193, 100%, 22%);
+	background-color: hsl(193, 60%, 90%);
+}
+
 header.header {
 	backdrop-filter: blur(10px);
 	border-bottom: 1px solid var(--sl-color-hairline);
