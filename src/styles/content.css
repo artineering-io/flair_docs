@@ -133,36 +133,6 @@
 	background-color: var(--sl-color-accent-low);
 	color: var(--sl-color-accent-high);
 }
-
-/* FAQ entries. */
-.sl-markdown-content details summary {
-	font-weight: 600;
-	cursor: pointer;
-}
-
-/* Maya API command flags: name, type and mode in one row. */
-.sl-markdown-content .maya-api-flag {
-	display: flex;
-	justify-content: space-between;
-	gap: 0.5rem;
-	padding: 0.2rem 0.4rem;
-	background-color: var(--sl-color-gray-6);
-	margin-top: 0.6rem;
-}
-.sl-markdown-content .maya-api-flag.api-header {
-	background-color: var(--sl-color-gray-5);
-	font-weight: 600;
-}
-.sl-markdown-content .maya-api-flag > * {
-	margin: 0;
-}
-.sl-markdown-content .maya-api-flag h4,
-.sl-markdown-content .maya-api-flag .flag-title {
-	min-width: 60%;
-}
-.sl-markdown-content .maya-api-flag p {
-	width: 120px;
-	padding-inline-start: 0.4rem;
 /* The "Art-directable" and "Flair 1.2" tags sit at the right end of the heading line above it, as on the old site. The
    pull-up is half the heading line plus half the tag. On narrow screens a long heading would run under
    it, so there it stays on its own line below the heading. */
@@ -198,6 +168,36 @@
 .sl-markdown-content .pill-link + * {
 	margin-top: 1rem;
 }
+
+/* FAQ entries. */
+.sl-markdown-content details summary {
+	font-weight: 600;
+	cursor: pointer;
+}
+
+/* Maya API command flags: name, type and mode in one row. */
+.sl-markdown-content .maya-api-flag {
+	display: flex;
+	justify-content: space-between;
+	gap: 0.5rem;
+	padding: 0.2rem 0.4rem;
+	background-color: var(--sl-color-gray-6);
+	margin-top: 0.6rem;
+}
+.sl-markdown-content .maya-api-flag.api-header {
+	background-color: var(--sl-color-gray-5);
+	font-weight: 600;
+}
+.sl-markdown-content .maya-api-flag > * {
+	margin: 0;
+}
+.sl-markdown-content .maya-api-flag .sl-heading-wrapper,
+.sl-markdown-content .maya-api-flag .flag-title {
+	min-width: 60%;
+}
+.sl-markdown-content .maya-api-flag p {
+	width: 120px;
+	padding-inline-start: 0.4rem;
 	border-inline-start: 3px solid var(--sl-color-bg);
 }
 .sl-markdown-content .api-cmds .maya-api-flag {
