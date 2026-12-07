@@ -8,8 +8,7 @@ sidebar:
 <img src="/media/maya/styles/library/hatching/header.jpg" alt="Hatching header image" />
 </figure>
 
-[Back to Hatching Features](https://artineering.io/styles/hatching
-)
+<a class="aio-btn" href="https://artineering.io/styles/hatching">Back to Hatching Features</a>
 
 ## Style breakdown
 

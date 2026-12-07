@@ -8,8 +8,7 @@ sidebar:
 <img src="/media/maya/styles/library/cutout/header.jpg" alt="Cutout header image" />
 </figure>
 
-[Back to Cutout Features](https://artineering.io/styles/cutout
-)
+<a class="aio-btn" href="https://artineering.io/styles/cutout">Back to Cutout Features</a>
 
 ## Style breakdown
 

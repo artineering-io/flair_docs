@@ -8,7 +8,7 @@ sidebar:
 <img src="/media/maya/styles/library/graph/header.jpg" alt="Flair graph render" />
 </figure>
 
-[Flair Graph Documentation](/maya/graph/)
+<a class="aio-btn" href="/maya/graph/">Flair Graph Documentation</a>
 
 ## Style breakdown
 

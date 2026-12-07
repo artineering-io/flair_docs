@@ -12,6 +12,11 @@
 	max-width: 100%;
 	height: auto;
 }
+/* Starlight spaces a block only when it follows another element, so a figure placed after a list item's
+   plain text (the steps on the Uninstall and Installation pages) would touch that text. */
+.sl-markdown-content li > figure:not(:where(.not-content *)) {
+	margin-top: 1rem;
+}
 .sl-markdown-content figcaption:not(:where(.not-content *)) {
 	/* Starlight's sibling gap (1rem) would push the caption away from its image. */
 	margin-top: 0.25rem;
@@ -234,4 +239,24 @@
 	width: auto;
 	margin: 0 0.4rem 0 0;
 	vertical-align: middle;
+}
+
+/* The dark "Back to ... Features" button at the top of each style page. */
+.sl-markdown-content .aio-btn {
+	display: block;
+	margin-top: 1rem;
+	padding: 0.5rem 1rem;
+	border: 1px solid var(--sl-color-gray-5);
+	border-radius: 5px;
+	background-color: var(--sl-color-black);
+	color: var(--sl-color-white);
+	font-weight: 600;
+	text-align: center;
+	text-decoration: none;
+	box-shadow: 0 1px 2px rgb(0 0 0 / 0.12), 0 3px 10px rgb(0 0 0 / 0.08);
+	transition: 0.2s;
+}
+.sl-markdown-content .aio-btn:hover {
+	background-color: var(--sl-color-white);
+	color: var(--sl-color-black);
 }

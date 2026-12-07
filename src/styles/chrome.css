@@ -144,8 +144,38 @@ main > .content-panel:last-child > .sl-container {
 }
 main > .content-panel:last-child footer {
 	margin-top: auto;
-	/* Starlight's gap only spaces the prev/next links, which are turned off. */
-	gap: 0;
+	gap: 1.25rem;
+}
+/* Prev/next links: quiet text below a hairline, above the "Last updated" line. */
+.pagination-links {
+	order: -1; /* Above "Last updated", which is metadata. */
+	margin-top: 2rem;
+	display: flex;
+	justify-content: space-between;
+	gap: 1.5rem;
+	padding-top: 1rem;
+	border-top: 1px solid var(--sl-color-hairline);
+	font-size: var(--sl-text-sm);
+}
+.pagination-links a {
+	flex: 0 1 auto;
+	width: auto;
+	padding: 0;
+	border: 0;
+	box-shadow: none;
+	color: var(--sl-color-gray-3);
+}
+.pagination-links a:hover {
+	color: var(--sl-color-white);
+}
+.pagination-links .link-title {
+	font-size: var(--sl-text-base);
+	font-weight: 600;
+	color: var(--sl-color-text-accent);
+}
+/* A lone "next" link (first page of a chain) stays on the right. */
+.pagination-links a[rel='next']:only-child {
+	margin-inline-start: auto;
 }
 /* "Last updated" is metadata, like "Thanks for using Flair", so it gets the same size. */
 main > .content-panel:last-child footer .meta {

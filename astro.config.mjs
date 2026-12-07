@@ -99,7 +99,6 @@ export default defineConfig({
 				'./src/styles/chrome.css',
 				'./src/styles/content.css',
 			],
-			pagination: false,
 			lastUpdated: true,
 			// "On this page" lists ## to #### (default: ## and ###), giving three indentation levels.
 			tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 4 },
