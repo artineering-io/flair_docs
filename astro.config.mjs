@@ -2,8 +2,10 @@
 import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import { satteri } from '@astrojs/markdown-satteri';
 import mermaid from 'astro-mermaid';
 import icon from 'astro-icon';
+import { include, reloadIncludingPages } from './src/plugins/include.mjs';
 
 /** A sidebar group listing every page in a docs folder. */
 const folder = (label, directory) => ({
@@ -78,7 +80,10 @@ export default defineConfig({
 	site: 'https://docs.flair.graphics',
 	// Windows (WinNAT) sometimes reserves the range around Astro's default 4321.
 	server: { port: 4400 },
+	// Astro's default Markdown processor, with <Include> for effects shared between style pages.
+	markdown: { processor: satteri({ mdastPlugins: [include] }) },
 	integrations: [
+		reloadIncludingPages,
 		// Must come before Starlight, so mermaid code blocks become diagrams before Starlight's
 		// code-block styling (Expressive Code) claims them.
 		mermaid({ mermaidConfig: { look: 'handDrawn' } }),
