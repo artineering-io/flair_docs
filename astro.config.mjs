@@ -48,7 +48,6 @@ const mayaSidebar = [
 			'maya/styles/import-export',
 		],
 	},
-	folder('Effects', 'maya/effects'),
 	folder('Materials', 'maya/materials'),
 	folder('Art-direction Tools', 'maya/art-direction'),
 	'maya/toolbox',

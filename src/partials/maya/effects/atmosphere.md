@@ -1,7 +1,4 @@
----
-title: Atmosphere
-description: Adds atmospheric depth by tinting the image with distance.
----
+### Atmospheric Effects
 
 Atmospheric effects are useful to add atmospheric depth to bigger scenes by changing the color within a specific range.
 

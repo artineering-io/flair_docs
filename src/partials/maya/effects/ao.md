@@ -1,7 +1,4 @@
----
-title: Ambient Occlusion
-description: Darkens areas that ambient light hardly reaches.
----
+### Ambient Occlusion
 
 Ambient Occlusion (AO) darkens the image in areas that are hard to reach for the ambient light due to the local shape of the geometry (e.g. concavities, crevices, holes). Note that this effect depends only on the geometry (and the viewpoint, to a lesser extent), and not on the lights present in the scene.
 

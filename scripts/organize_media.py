@@ -1,7 +1,7 @@
 """Move every file in public/media into a folder that mirrors the page that uses it, and rewrite links.
 
 Layout: /media/<page path>/<file>, e.g. /media/maya/styles/library/watercolor/brush.png or
-/media/maya/effects/pigment/granulation.png. Pages that import partials count as using the partial's media.
+/media/maya/styles/library/warp/pigment-density.mp4. Pages that <Include> or import a partial count as using the partial's media.
 
 Owner of a file used by several pages: the deepest section all its pages sit in (/media/shared/ only
 when they span hosts). Idempotent: run it after moving or renaming pages. Pass --dry-run to print
@@ -21,6 +21,7 @@ MEDIA = f'{PUBLIC}/media'
 
 REF = re.compile(r'/media/[^\s)"\'<>#?]+')
 IMPORT = re.compile(r'''^import\s+.*?\s+from\s+['"]([^'"]+\.md)['"]''', re.M)
+INCLUDE = re.compile(r'<Include\s+file="([^"]+)"')
 
 
 def read(path):
@@ -54,6 +55,8 @@ def media_users():
 		for target in IMPORT.findall(read(file)):
 			partial = os.path.normpath(os.path.join(os.path.dirname(file), target)).replace('\\', '/')
 			partial_pages[partial].add(page_path(file))
+		for name in INCLUDE.findall(read(file)):
+			partial_pages[f'{PARTIALS}/{name}.md'].add(page_path(file))
 
 	users = defaultdict(set)
 	for file in pages:

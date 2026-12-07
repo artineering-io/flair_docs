@@ -1,9 +1,5 @@
----
-title: Sketch Lines
-description: Rough, sketchy lines.
----
-
-Rough lines can be customized in terms of number of sketch lines, intensity, sketchiness and color. Remember that the width of rough lines is shared with [clean lines](/maya/effects/lines/#line-width).
+### Rough Lines
+Rough lines can be customized in terms of number of sketch lines, intensity, sketchiness and color. Remember that the width of rough lines is shared with [clean lines](#line-width).
 
 :::note
 [Feature Noise](/maya/materials/flair-shader/#feature-noise) attribute must be enabled in the Flair material to activate the sketch line(s) offset.
@@ -14,33 +10,33 @@ The number of sketch lines that will be drawn.
 
 <figure>
 <video autoplay loop muted playsinline>
-<source src="/media/maya/effects/sketch-lines/sketch.mp4" type="video/mp4" />
+<source src="/media/maya/styles/library/lines/sketch.mp4" type="video/mp4" />
 </video>
 <figcaption>Cycling through None, One line and Two lines.</figcaption>
 </figure>
 
 #### Sketch Intensity
 
-<span class="pill-link">Art-directable</span>
+<a class="pill-link" href="#art-directable-attributes">Art-directable</a>
 
 Opacity of the generated sketch line(s). A lower intensity will make the sketch lines more transparent.
 
 <figure>
 <video autoplay loop muted playsinline>
-<source src="/media/maya/effects/sketch-lines/sketch-intensity.mp4" type="video/mp4" />
+<source src="/media/maya/styles/library/lines/sketch-intensity.mp4" type="video/mp4" />
 </video>
 <figcaption>Sketch line intensity between 0 and 1.</figcaption>
 </figure>
 
 #### Sketchiness
 
-<span class="pill-link">Art-directable</span>
+<a class="pill-link" href="#art-directable-attributes">Art-directable</a>
 
 Offset of the sketch line(s) in relation to the outline. Materials should have the `Feature Noise` attribute enabled for sketchiness to work.
 
 <figure>
 <video autoplay loop muted playsinline>
-<source src="/media/maya/effects/sketch-lines/sketch-sketchiness.mp4" type="video/mp4" />
+<source src="/media/maya/styles/library/lines/sketch-sketchiness.mp4" type="video/mp4" />
 </video>
 <figcaption>Sketchiness between 0 and 30.</figcaption>
 </figure>
@@ -55,7 +51,7 @@ Set this attribute as low as needed to optimize performance.
 #### Sketchiness Depth Range 
 
 <span class="new-label">New in Flair 1.2</span>
-The depth range at which sketch lines are offset in the scene. These attributes work in the same way as the [Line Width Depth Range](/maya/effects/lines/#line-width-depth-range) and also consists of four (4) values that define the different distances from the camera to modify the _sketchiness_. From left to right: Close, Close Mid, Far Mid, Far.
+The depth range at which sketch lines are offset in the scene. These attributes work in the same way as the [Line Width Depth Range](#line-width-depth-range) and also consists of four (4) values that define the different distances from the camera to modify the _sketchiness_. From left to right: Close, Close Mid, Far Mid, Far.
 
 Between the _Close Mid_ and _Far Mid_ distances, the global _Sketchiness_ that has been set will apply. Beyond these distances towards the _Close_ and _Far_ depths, the global _Sketchiness_ will be multiplied by the _Sketchiness Depth Factor_, which is defined below.
 
@@ -68,7 +64,7 @@ The factor to multiply the sketch line offsets, depending on the distance to the
 
 <figure>
 <video autoplay loop muted playsinline>
-<source src="/media/maya/effects/sketch-lines/sketchiness-range-factor.mp4" type="video/mp4" />
+<source src="/media/maya/styles/library/lines/sketchiness-range-factor.mp4" type="video/mp4" />
 </video>
 <figcaption>Sketch offset changes according to the Sketchiness Depth Range and Sketchiness Depth Factor.</figcaption>
 </figure>
@@ -82,7 +78,7 @@ Base frequency of the feature noise controlling the sketch offsets. A higher fre
 
 <figure>
 <video autoplay loop muted playsinline>
-<source src="/media/maya/effects/sketch-lines/sketch-frequency.mp4" type="video/mp4" />
+<source src="/media/maya/styles/library/lines/sketch-frequency.mp4" type="video/mp4" />
 </video>
 <figcaption>Sketch frequency between 0 and 10.</figcaption>
 </figure>
@@ -92,7 +88,7 @@ Shifts the feature noise phase, creating new shapes of sketch line(s). Useful wh
 
 <figure>
 <video autoplay loop muted playsinline>
-<source src="/media/maya/effects/sketch-lines/sketch-phase.mp4" type="video/mp4" />
+<source src="/media/maya/styles/library/lines/sketch-phase.mp4" type="video/mp4" />
 </video>
 <figcaption>Sketch phase between 0 and 1.</figcaption>
 </figure>
@@ -106,13 +102,13 @@ The density of the line, whereas a value of 1 equals the object's color. A highe
 
 <figure>
 <video autoplay loop muted playsinline>
-<source src="/media/maya/effects/sketch-lines/sketch-density.mp4" type="video/mp4" />
+<source src="/media/maya/styles/library/lines/sketch-density.mp4" type="video/mp4" />
 </video>
 <figcaption>Sketch density between 0 and 3.</figcaption>
 </figure>
 
 :::note
-To see the full effect, the [Sketch Coloration](#sketch-coloration) and [Sketch Light Response](#sketch-light-response) should be set to 0.
+To see the full effect, the [Sketch Coloration](#sketch-coloration) and [Sketch Light Response](#outsketch-and-insketch-light-response) should be set to 0.
 :::
 
 #### Sketch Color
@@ -120,20 +116,20 @@ Defines a custom global color for the sketch line(s). The amount of sketch line(
 
 <figure>
 <video autoplay loop muted playsinline>
-<source src="/media/maya/effects/sketch-lines/sketch-color.mp4" type="video/mp4" />
+<source src="/media/maya/styles/library/lines/sketch-color.mp4" type="video/mp4" />
 </video>
 <figcaption>Changing sketch line colors.</figcaption>
 </figure>
 
 #### Sketch Coloration
 
-<span class="pill-link">Art-directable</span>
+<a class="pill-link" href="#art-directable-attributes">Art-directable</a>
 
 How much the sketch line(s) should be of the set _Sketch Color_. A negative art-directed coloration will bring the sketch line(s) color back to the albedo.
 
 <figure>
 <video autoplay loop muted playsinline>
-<source src="/media/maya/effects/sketch-lines/sketch-coloration.mp4" type="video/mp4" />
+<source src="/media/maya/styles/library/lines/sketch-coloration.mp4" type="video/mp4" />
 </video>
 <figcaption>Sketch coloration between 0 and 1 at a sketch density of 1.</figcaption>
 </figure>
@@ -147,20 +143,20 @@ The influence lighting will have over the color of the outsketch (silhouette) or
 
 <figure>
 <video autoplay loop muted playsinline>
-<source src="/media/maya/effects/sketch-lines/sketch-light-response.mp4" type="video/mp4" />
+<source src="/media/maya/styles/library/lines/sketch-light-response.mp4" type="video/mp4" />
 </video>
 <figcaption>Outsketch and Insketch light response (-1...1).</figcaption>
 </figure>
 <figure>
 <video autoplay loop muted playsinline>
-<source src="/media/maya/effects/sketch-lines/outsketch-light-response.mp4" type="video/mp4" />
+<source src="/media/maya/styles/library/lines/outsketch-light-response.mp4" type="video/mp4" />
 </video>
 <figcaption>Outsketch light response (-1...1).</figcaption>
 </figure>
 
 </div>
 
-We break down how to set up this example in the [Outline and Inline Light Response](/maya/styles/library/lines/#outline-and-inline-light-response).
+We break down how to set up this example in the [Outline and Inline Light Response](#outline-and-inline-light-response).
 
 :::note
 You can also use sketch lines with sketch light response to make sketchy rim lights.

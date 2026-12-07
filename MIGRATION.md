@@ -14,16 +14,17 @@ the commit after the design pass). Delete this file once the redirects are live 
 ## Known gaps
 
 - `/unreal/effects/` only names the effect layers; Notion has no per-effect parameter docs.
-- The `/maya/effects/` pages use the watercolor variant; the old Warp page's demo clips of Edge
-  Darkening and Pigment were dropped (originals in the old repo's `media/styles/warp/`).
-- Anchors already broken on the old site: `#lightmap` (flair-shader), `#line-light-response` and
-  `#sketch-light-response`, `#function-getmayaattrs` and `#function-customimport` (API import-export).
+- Maya effects are partials in `src/partials/maya/effects/`, pasted into the style pages (and Globals)
+  with `<Include file="maya/effects/ao" />` (`src/plugins/include.mjs`), so their headings show in
+  "On this page". Style variants are separate files (`pigment-watercolor`, `pigment-warp`, ...).
+  Only `.mdx` pages can include; the dev server reloads pages when a partial changes.
+- Anchors already broken on the old site: `#lightmap` (flair-shader), `#function-getmayaattrs` and `#function-customimport` (API import-export).
 - Maya pages still use the old site's HTML figures and classes, styled by `src/styles/content.css`.
   Converting them to Markdown images (and `src/assets/` optimization) is a later pass.
 
 ## Media
 
-`/media/<page path>/<file>`, e.g. `/media/maya/styles/library/watercolor/` or `/media/maya/effects/pigment/`,
+`/media/<page path>/<file>`, e.g. `/media/maya/styles/library/watercolor/` or `/media/maya/styles/library/`,
 stored in Git LFS. After moving pages, `python scripts/organize_media.py` re-files media and rewrites
 links: a file used by several pages goes to the deepest section those pages share (`/media/shared/`
 only across hosts).

@@ -86,8 +86,8 @@ We have also made a lot of other improvements and fixes detailed below.
 - *Fixed* - Vertex-baking not working when materials were also assigned to unsupported shapes
 
 ### Clean and Rough lines (Toon and Sketch lines)
-- *New* - Added [depth-based sketchiness control](/maya/effects/sketch-lines/#sketchiness-depth-range)
-- *New* - Added `Outline Width Offset` to modify the [line width of outlines](/maya/effects/lines/#outline-width-offset)
+- *New* - Added [depth-based sketchiness control](/maya/styles/library/lines/#sketchiness-depth-range)
+- *New* - Added `Outline Width Offset` to modify the [line width of outlines](/maya/styles/library/lines/#outline-width-offset)
 - *New* - Added control over [Outline and Inline Light Response](/maya/styles/library/lines/#outline-and-inline-light-response) for both clean and rough lines
 - *New* - Updated Nuke scripts and Fusion fuses to support Outline and Inline colorations
 - *New* - Added negative light response to show lines in shaded parts of the scene (noir style)
@@ -278,7 +278,7 @@ The entire installation process has been revamped to better guide the artist and
 - *Improved* - New cache location for precomputed canvases
 
 ### Lines Style
-* *New* - Added `Line Width Light Response` global control line thickness through lighting [[docs](/maya/effects/lines/#line-width-light-response)]
+* *New* - Added `Line Width Light Response` global control line thickness through lighting [[docs](/maya/styles/library/lines/#line-width-light-response)]
 * *New* - Material `Offsets` to set line thresholds offsets for each material (depth, flow and color thresholds and depth bias) [[docs](/maya/materials/flair-shader/#offsets)]
 * *Fixed* - In-between line width transitions looking bad
 * *Fixed* - Artifacts when toon and sketch line density were set to 0.0
