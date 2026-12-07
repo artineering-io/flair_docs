@@ -125,13 +125,61 @@
 .sl-markdown-content .maya-api-flag > * {
 	margin: 0;
 }
-.sl-markdown-content .maya-api-flag h4 {
+.sl-markdown-content .maya-api-flag h4,
+.sl-markdown-content .maya-api-flag .flag-title {
 	min-width: 60%;
 }
 .sl-markdown-content .maya-api-flag p {
 	width: 120px;
 	padding-inline-start: 0.4rem;
 	border-inline-start: 3px solid var(--sl-color-bg);
+}
+.sl-markdown-content .api-cmds .maya-api-flag {
+	font-size: 0.85rem;
+}
+.sl-markdown-content .api-cmds .maya-api-flag h4 {
+	font-size: 0.85rem; /* Not em: Starlight sizes the heading wrapper, which em would follow. */
+	line-height: 1.5;
+}
+.sl-markdown-content .api-cmds .maya-api-flag p:first-of-type {
+	font-style: italic;
+}
+.sl-markdown-content .api-cmds .maya-api-flag p:last-of-type {
+	font-weight: 600;
+}
+.sl-markdown-content .api-cmds .maya-api-flag.api-header {
+	margin-bottom: -0.6rem;
+}
+/* A flag's description, below its row. */
+.sl-markdown-content .api-cmds > :is(p, ul, blockquote) {
+	font-size: 0.8rem;
+	margin-block: 0.2rem;
+	margin-inline-start: 1.5rem;
+}
+
+/* The Python API pages: "module" and "function" labels in headings, as small badges. */
+.sl-markdown-content .api kbd {
+	font-size: 0.7rem;
+	padding: 4px;
+	border-radius: 5px;
+	font-family: var(--__sl-font);
+}
+.sl-markdown-content .api h1 kbd {
+	background-color: var(--sl-color-blue-low);
+	color: var(--sl-color-blue-high);
+}
+.sl-markdown-content .api h2 kbd {
+	background-color: var(--sl-color-orange-low);
+	color: var(--sl-color-orange-high);
+}
+.sl-markdown-content .api h3 kbd {
+	background-color: var(--sl-color-green-low);
+	color: var(--sl-color-green-high);
+}
+
+/* The module and function names in those headings, smaller than the heading text. */
+.sl-markdown-content .api :is(h1, h2, h3) code {
+	font-size: 0.65em;
 }
 
 /* Before/after sliders (public/scripts/before-after.js). Side by side until the script runs. */

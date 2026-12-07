@@ -1,8 +1,7 @@
 ---
-title: "API"
+title: "About the API"
 description: "The Flair Python API provides entrypoints to automate workflows and develop your own tools."
 sidebar:
-  label: Overview
   order: 0
 ---
 The Flair Python API allows to query and modify render states, save render targets (AOVs), automate processes within custom pipelines and even create your own tools to facilitate Flair workflows!

@@ -100,6 +100,7 @@ export default defineConfig({
 				'./src/styles/content.css',
 			],
 			lastUpdated: true,
+			routeMiddleware: './src/routeData.ts',
 			// "On this page" lists ## to #### (default: ## and ###), giving three indentation levels.
 			tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 4 },
 			head: [

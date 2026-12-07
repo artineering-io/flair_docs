@@ -1,5 +1,5 @@
 ---
-title: "load a style with all options enabled"
+title: "Style presets"
 description: "Flair shader style presets API entrypoints to automate workflows and develop your own tools."
 sidebar:
   label: "Style presets"

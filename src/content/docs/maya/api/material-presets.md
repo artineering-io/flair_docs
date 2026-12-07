@@ -1,5 +1,5 @@
 ---
-title: "refer to earlier example to instance material presets library"
+title: "Material presets"
 description: "Flair Material presets API entrypoints to automate workflows and develop your own tools."
 sidebar:
   label: "Material presets"
@@ -43,12 +43,6 @@ mat_preset_lib.load("_painterly", options, object)
 options = { "new": False, "textures": False, "noiseFX": True, "attributes": False }
 mat_preset_lib.load("green", options, object)
 ``` 
-
-**Global Variables**
----------------
-- **SFX_MATERIAL**
-- **FLAIR_MATERIAL**
-- **MAYA_DEFAULT_MATERIALS**
 
 ---
 

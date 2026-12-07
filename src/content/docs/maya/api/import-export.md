@@ -23,11 +23,6 @@ import flair_import_export
 flair_import_export.export_stylization(export_path="PATH/TO/SAVE/ONTO.style", materials=False, vfx=False, proxies=False)
 ``` 
 
-**Global Variables**
----------------
-- **cjson**
-- **maya_useNewAPI**
-
 ---
 
 ## <kbd>function</kbd> `import_stylization`

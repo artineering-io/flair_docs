@@ -11,7 +11,8 @@ The Flair commands allow to directly interact with the C++ plugin mainly to quer
 
 <div class="maya-api-flag api-header">
 
-#### Long name (short name)
+<div class="flag-title">Long name (short name)</div>
+
 Argument types
 
 Properties
@@ -26,6 +27,7 @@ int
 C
 
 </div>
+
 Toggles different alpha modes.  
 * 0 - No alpha
 * 1 - Linear alpha
@@ -39,6 +41,7 @@ int
 C
 
 </div>
+
 Performs a benchmark for the amount of frames requested.
 
 <div class="maya-api-flag">
@@ -49,6 +52,7 @@ list
 C
 
 </div>
+
 Enables/disables visualization of RGBA channels in Flair. 
 
 Note: enabling alpha (A) channel will override all other channels.
@@ -61,6 +65,7 @@ bool
 C
 
 </div>
+
 Toggles rendering of cryptomattes in Flair.
 
 <div class="maya-api-flag">
@@ -71,6 +76,7 @@ bool, string
 C
 
 </div>
+
 Returns the path to the Flair environment or to a folder within the Flair environment.
 
 <div class="maya-api-flag">
@@ -81,6 +87,7 @@ list
 C
 
 </div>
+
 Targets (AOVs) to force alpha blending of distortions onto.
 
 By default, different blending modes are applied depending on the type of data within the AOV--as alpha blending depth, normals or world positions is normally of little use.
@@ -97,6 +104,7 @@ bool
 C
 
 </div>
+
 Returns the list of render operations currently in use within Flair.
 
 <div class="maya-api-flag">
@@ -107,6 +115,7 @@ bool
 C
 
 </div>
+
 Returns the list of render targets currently in use within Flair.
 
 <div class="maya-api-flag">
@@ -117,6 +126,7 @@ bool
 C
 
 </div>
+
 Reloads (recompiles) all post-processing shaders in Flair, refreshing the style.
 
 <div class="maya-api-flag">
@@ -127,6 +137,7 @@ int
 C
 
 </div>
+
 Reloads (recompiles) the shader used by the specified render operation in Flair.
 
 <div class="maya-api-flag">
@@ -137,6 +148,7 @@ string
 C
 
 </div>
+
 Filepath to render (save) image as.
 
 Use in combination with the _target_ flag to specify what targets to render. 
@@ -149,6 +161,7 @@ int
 C
 
 </div>
+
 Returns if the specified render operation is enabled or disabled.
 
 Use in combination with the _state_ flag to enable/disable operation. 
@@ -161,6 +174,7 @@ bool
 C
 
 </div>
+
 Toggles the render state of Flair on/off.  
 Use in combination with the _resolution_ flag to render at different resolutions. 
 
@@ -172,6 +186,7 @@ list
 C Q
 
 </div>
+
 In query mode: returns the resolution Flair is rendering in (without render scale).
 
 In combination with the renderState flag: Sets the rendering resolution in Flair.
@@ -184,6 +199,7 @@ bool
 C
 
 </div>
+
 Used in combination with the _renderOperation_ flag to enable/disable operation.
 
 <div class="maya-api-flag">
@@ -194,6 +210,7 @@ list
 C
 
 </div>
+
 Targets (AOVs) to render as an image.
 
 Use in combination with the _render_ flag to render the specified targets. 
@@ -208,6 +225,7 @@ list
 C
 
 </div>
+
 Targets (AOVs) to apply distortions onto. By default, only the `outputTarget` and the `cryptomatte` targets will have distortions, including TAA. 
 This flag can be used to specify exactly which targets should be distorted.
 
@@ -221,6 +239,7 @@ bool
 C
 
 </div>
+
 Returns the version of Flair.
 
 <div class="maya-api-flag">
@@ -231,6 +250,7 @@ bool
 C
 
 </div>
+
 Returns the amount of video ram currently in use by Flair.
 
 </div>
