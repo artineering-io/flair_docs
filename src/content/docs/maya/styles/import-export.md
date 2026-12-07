@@ -76,10 +76,10 @@ There are two custom import functions available. These can be used by right clic
 <figcaption>Custom import options.</figcaption>
 </figure>
 
-[**Custom auto-import**](/maya/api/import-export/#function-customimport)  
+[**Custom auto-import**](/maya/api/import-export/#function-custom_import)  
 Can be customized within the _custom_import_export.py module to automatically browse the style of assets in the scene and apply them with predetermined values.
 
-[**Custom import**](/maya/api/import-export/#function-customimport)  
+[**Custom import**](/maya/api/import-export/#function-custom_import)  
 Can be customized within the _custom_import_export.py module to have any kind of predefined options, namespace changes and even prefixes applied.
 
 Refer to the `_custom_import_export_example.py` file within `flair->maya->scripts` for an example on how these functions can be customized.

@@ -44,7 +44,7 @@ Options are:
 - *canvases* - set all attributes with canvas in their name 
 - *attributes* - set all remaining attributes 
 
-You can get the shader style attributes with the [`get_maya_attrs()`](/maya/api/import-export/#function-getmayaattrs) function from the import/export API. You could use the respective `set_maya_attrs()` function too, but you won't be able to set options and will also set global attributes like `_sequenceDir` and `_sequenceName` that might not be desired. 
+You can get the shader style attributes with the [`get_maya_attrs()`](/maya/api/import-export/#function-get_maya_attrs) function from the import/export API. You could use the respective `set_maya_attrs()` function too, but you won't be able to set options and will also set global attributes like `_sequenceDir` and `_sequenceName` that might not be desired. 
 
 **Args:**
  

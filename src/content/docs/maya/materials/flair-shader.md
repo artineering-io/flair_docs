@@ -123,7 +123,7 @@ _Shadow Color Offset_ offsets the shadow color of a light to the [_Custom Shade 
 Shading attributes focus on common attributes found in materials, including various uses of texture mapping for different shading effects.
 
 ### Shading
-_Shading_ defines the amount of shading within the material. `0` will be flat shading (entirely unlit), `1` will be shaded. It's the opposite of [_Diffuse Factor_](#diffuse-factor) and won't affect lighting from [_Light Maps_](#lightmap).
+_Shading_ defines the amount of shading within the material. `0` will be flat shading (entirely unlit), `1` will be shaded. It's the opposite of [_Diffuse Factor_](#diffuse-factor) and won't affect lighting from [_Light Maps_](#light-map).
 <figure>
 <video autoplay loop muted playsinline style="width:200px">
 <source src="/media/maya/materials/flair-shader/shading.mp4" type="video/mp4" />
