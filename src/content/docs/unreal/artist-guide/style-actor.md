@@ -2,7 +2,7 @@
 title: Breaking down the Flair Style Actor
 sidebar:
   label: Flair Style Actor
-  order: 5
+  order: 6
 ---
 
 The FlairStyle actor allows to control the entire style it represents. It is the main building block of Flair for Unreal Engine and the one in charge of compositing and rendering all the effects according to the set parameters. Make sure to [create a Flair Style Actor](/unreal/artist-guide/create-style-actor/) to follow along.

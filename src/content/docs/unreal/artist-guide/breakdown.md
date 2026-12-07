@@ -1,8 +1,8 @@
 ---
-title: Flair for Unreal Breakdown - Artist's Perspective
+title: Artist Breakdown
 sidebar:
-  label: Breakdown
-  order: 2
+  label: Artist Breakdown
+  order: 3
 ---
 
 ```mermaid

@@ -1,7 +1,7 @@
 ---
 title: Tips and Best Practices
 sidebar:
-  order: 8
+  order: 9
 ---
 
 Here are some of the hottest Tips and Best Practices we recommend:

@@ -2,7 +2,7 @@
 title: Style Presets
 description: Save and load styles.
 sidebar:
-  order: 4
+  order: 5
 ---
 
 Style presets are predefined FlairStyle configurations that you can load or save at any time.

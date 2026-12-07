@@ -1,7 +1,7 @@
 ---
 title: Animating in Sequencer
 sidebar:
-  order: 7
+  order: 8
 ---
 
 You can animate a Flair Style's parameters over time with Unreal's Sequencer so your look can evolve across a shot.

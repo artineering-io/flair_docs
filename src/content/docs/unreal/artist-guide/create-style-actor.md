@@ -1,7 +1,7 @@
 ---
 title: Create a Flair Style Actor
 sidebar:
-  order: 3
+  order: 4
 ---
 
 ## Placing a FlairStyle Actor

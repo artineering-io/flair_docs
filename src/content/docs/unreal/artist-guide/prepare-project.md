@@ -1,7 +1,7 @@
 ---
-title: Getting Started with Flair for Unreal
+title: Prepare Your Project for Flair
 sidebar:
-  label: Getting Started
+  label: Prepare Your Project
   order: 1
 ---
 
@@ -11,32 +11,7 @@ Make sure you have properly [installed Flair for Unreal Engine](/unreal/setup/in
 
 ## First-Time Setup
 
-When you first interact with Flair (e.g., editing a FlairStyle actor), you'll be asked to accept the **End User License Agreement (EULA)**. This is a one-time step and your acceptance is remembered across sessions.
-
-## The Flair Shelf
-
-The most commonly used Flair tools can be found in the Flair shelf, which can be opened by clicking on `Main Menu→Tools→Flair`.
-
-<figure>
-<img src="/media/unreal/artist-guide/getting-started/flair-shelf.png" alt="The Flair shelf, docked in the editor" />
-<figcaption>We recommend docking the Flair shelf here (or anywhere else you might prefer)</figcaption>
-</figure>
-
-There are 5 buttons currently in the shelf
-
-1. **`DOCS`** - Opens up the browser with this documentation
-2. **`STYLE`** - Opens up the Style Presets window
-3. **`PARAM`** - Selects the most relevant Flair Style actor to show it's parameters.<br />Prioritizes the currently selected style, then the unbound style with the most effect layers, then the closest to the viewport camera. If no FlairStyle exists in the level, one is auto-created.
-4. **`MAT`** - Opens the material editor window with the materials assigned on the selected actor
-5. **`NFX`** - Opens the NoiseFX window
-
-:::tip
-Double clicking on each button will "reset" the window it opens.
-:::
-
-:::note
-More shelf buttons will appear as we develop new tools and features.
-:::
+When you first use Flair (e.g., editing a FlairStyle actor), you'll be asked to accept the **End User License Agreement (EULA)**. This is a one-time step and your acceptance is remembered across sessions. See [Activation](/unreal/setup/activation/#end-user-license-agreements-eulas) for how licenses and their EULAs work.
 
 ## Add support for Render Passes
 
@@ -72,7 +47,7 @@ You might need to add the slab by hand if:
 Open your Master Material and add the **Flair Slab** material function in front of the _Substrate Slab_. Not all inputs need to be connected, but **all outputs of the slab need to be connected** onto the material for Flair to work properly.
 
 <figure>
-<img src="/media/unreal/artist-guide/getting-started/flair-slab.png" alt="Flair Slab in front of the Substrate Slab" />
+<img src="/media/unreal/artist-guide/prepare-project/flair-slab.png" alt="Flair Slab in front of the Substrate Slab" />
 <figcaption>The Flair Slab will automatically know what to render depending on the current Flair render pass.</figcaption>
 </figure>
 
@@ -83,7 +58,7 @@ There are nine different Flair slabs to choose from, separated by how Unreal Eng
 - **Decals** - For decal materials (see [Decal materials](#decal-materials) below)
 
 <figure>
-<img src="/media/unreal/artist-guide/getting-started/slab-options.png" alt="Flair Slab options in the Material Editor" />
+<img src="/media/unreal/artist-guide/prepare-project/slab-options.png" alt="Flair Slab options in the Material Editor" />
 <figcaption>Flair Slab options in the Material Editor.</figcaption>
 </figure>
 
@@ -92,12 +67,12 @@ The **`Flair Slab Opaque`** and **`Flair Slab Translucent`** are the nodes to us
 If you are still using the Legacy material system, use the respective `(Legacy)` variants.
 
 <figure>
-<img src="/media/unreal/artist-guide/getting-started/slab-translucent-legacy.png" alt="Translucent Flair slab on a legacy material" />
+<img src="/media/unreal/artist-guide/prepare-project/slab-translucent-legacy.png" alt="Translucent Flair slab on a legacy material" />
 <figcaption>Connecting a translucent Flair slab onto a legacy material.<br />Note that some inputs are input, but all outputs are still connected.</figcaption>
 </figure>
 
 <figure>
-<img src="/media/unreal/artist-guide/getting-started/slab-opaque-legacy.png" alt="Opaque Flair slab on a legacy material" />
+<img src="/media/unreal/artist-guide/prepare-project/slab-opaque-legacy.png" alt="Opaque Flair slab on a legacy material" />
 <figcaption>Connecting an opaque Flair slab onto a legacy material using the MaterialAttributes pin.</figcaption>
 </figure>
 
@@ -155,4 +130,5 @@ If a thick line appears where a decal ends on a character, the decal box is proj
 The `NFX` tool works on decals too: select the Decal Actor to art-direct its material.
 :::
 
-With Flair for Unreal Engine now set up and ready, it's time to learn the [Flair for Unreal Breakdown](/unreal/artist-guide/breakdown/).
+
+With your project prepared, it's time to get to know the [Flair Shelf](/unreal/artist-guide/flair-shelf/).
