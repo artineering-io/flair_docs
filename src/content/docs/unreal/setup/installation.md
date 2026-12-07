@@ -31,8 +31,8 @@ The easiest way to use Unreal Engine on Linux is directly within an X11 desktop 
 SDL_VIDEODRIVER=x11 QT_QPA_PLATFORM=xcb <UE folder>/Engine/Binaries/Linux/UnrealEditor <your project>.uproject
 ```
 
-- **SDL_VIDEODRIVER=x11** runs the editor on X11. Without it, the editor can look less sharp on scaled displays, menus can open away from the mouse, and the viewport may not respond to WASD.
-- **QT_QPA_PLATFORM=xcb** runs Flair's windows on X11 too. Without it, Flair's windows don't stay on top of the editor.
+- **SDL_VIDEODRIVER=x11** - Runs the editor on X11. Without it, the editor can look less sharp on scaled displays, menus can open away from the mouse, and the viewport may not respond to WASD.
+- **QT_QPA_PLATFORM=xcb** - Runs Flair's windows on X11 too. Without it, Flair's windows don't stay on top of the editor.
 
 To avoid typing this each time, add a shortcut to your `~/.bashrc`, for example:
 

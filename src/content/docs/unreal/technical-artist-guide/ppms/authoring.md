@@ -65,7 +65,7 @@ Whenever possible, Epic Games recommends to use the node-graph as to keep compat
 
 When wiring UVs into scene texture nodes like `SceneDepth`, `CustomDepth`, `SceneColor`, `WorldNormal`, etc., always use the `ScreenPosition` node set to **ViewportUV** instead of `TextureCoordinate`.
 
-- `TextureCoordinate` outputs raw mesh UVs mapped `[0, 1]` across the **entire render target buffer**. It has no awareness of the active viewport region.
+- `TextureCoordinate` - Outputs raw mesh UVs mapped `[0, 1]` across the **entire render target buffer**. It has no awareness of the active viewport region.
 - `ScreenPosition` → **ViewportUV** outputs UVs remapped to the **actual rendered viewport rect**, accounting for `View.ViewRectMin` and `View.ViewSizeAndInvSize`.
 - When the camera constrains the aspect ratio (e.g., `bConstrainAspectRatio = true` on a CineCamera), the viewport is a sub-region of the full buffer. `TextureCoordinate` will sample incorrect positions (offset into the black bar area), while `ScreenPosition` (ViewportUV) will correctly map to the active region.
 - The same issue applies to split-screen, editor viewports, and VR eyes — any scenario where the viewport doesn't fill the entire render target.

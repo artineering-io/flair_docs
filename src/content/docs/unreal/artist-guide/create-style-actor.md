@@ -33,7 +33,7 @@ When using bounded volumes:
 
 - Render passes activate when the camera enters the volume (or its blend radius). Blend Radius fades the style in.
 - Overlapping styles stack. Each renders its own layers, so a layer in two styles runs twice.
-- `BlendWeight` is the master switch. At `0`, the style is off.
+- `BlendWeight` - Is the master switch. At `0`, the style is off.
 
 :::tip
 Shared layers in overlapping volumes apply twice. Keep them in one style.
