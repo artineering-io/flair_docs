@@ -3,7 +3,6 @@ title: "Release Log"
 sidebar:
   order: 10
 ---
----
 
 ## Flair 1.2.1
 > Released 31.08.2026
