@@ -98,6 +98,8 @@ export default defineConfig({
 			],
 			pagination: false,
 			lastUpdated: true,
+			// "On this page" lists ## to #### (default: ## and ###), giving three indentation levels.
+			tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 4 },
 			head: [
 				{ tag: 'script', attrs: { src: '/scripts/ui-screenshots.js', defer: true } },
 				{ tag: 'script', attrs: { src: '/scripts/before-after.js', defer: true } },
