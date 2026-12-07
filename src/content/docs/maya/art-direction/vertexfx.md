@@ -14,17 +14,23 @@ Each Flair material (including proxies) supports VertexFX, but the effects drive
 
 From top to bottom, these are the different elements of the VertexFX tool.
 
-<figure class="float-left">
-<img src="/media/maya/art-direction/viewPassive.png" alt="View VertexFX"  style="max-height: 32px" />
+<div class="icon-row">
+<figure>
+<img src="/media/maya/art-direction/viewPassive.png" alt="View VertexFX" />
 </figure>
 
 On the top-left, you will find an eye icon which toggles the parameter view. This will allow you to view the control parameters that you are currently painting.
 
-<figure class="float-left">
-<img src="/media/maya/art-direction/reset.png" alt="Reset button"  style="max-height: 32px" />
+</div>
+
+<div class="icon-row">
+<figure>
+<img src="/media/maya/art-direction/reset.png" alt="Reset button" />
 </figure>
 
 On the top-right, you will find the reset button, which resets ALL VertexFX of either, the selected objects, or ALL objects in the scene when no selection is active. A prompt will ask for confirmation, listing the objects that will have their VertexFX removed.
+
+</div>
 
 <figure style="margin: 0.5em 18px 0">
 <img src="/media/maya/art-direction/vertexfx/brushes.jpg" alt="Brush types"  style="max-height: 32px" />
@@ -42,23 +48,32 @@ By clicking on the brush icon, you can quickly start painting the effect with th
 ### Keyframing VertexFX
 Underneath the brush icon, you will find three buttons, which will allow to animate _VertexFX_ values.
 
-<figure class="float-left" style="margin: 0.5em 18px 0">
-<img src="/media/maya/art-direction/vertexfx/insertKey.png" alt="Insert key on selected vertices"  style="max-height: 32px" />
+<div class="icon-row">
+<figure>
+<img src="/media/maya/art-direction/vertexfx/insertKey.png" alt="Insert key on selected vertices" />
 </figure>
 
-This button will key the painted values of selected vertices at the current frame, allowing to animate the painted effects.
+This button will key the painted values of selected vertices at the current frame, animating the painted effects.
 
-<figure class="float-left" style="margin: 0.6em 4px 0 0">
-<img src="/media/maya/art-direction/vertexfx/timeline.png" alt="Show timeline of selected vertices"  style="max-height: 32px" />
+</div>
+
+<div class="icon-row">
+<figure>
+<img src="/media/maya/art-direction/vertexfx/timeline.png" alt="Show timeline of selected vertices" />
 </figure>
 
 This button will show the keyframes in the timeline of selected vertices/objects allowing you to adjust timing or delete keyframes of painted effects. It will also show the keyframes in _Maya_'s _Graph Editor_.
 
-<figure class="float-left" style="margin: 0.5em 18px 0">
-<img src="/media/maya/art-direction/vertexfx/removeKey.png" alt="Remove key on selected vertices"  style="max-height: 32px" />
+</div>
+
+<div class="icon-row">
+<figure>
+<img src="/media/maya/art-direction/vertexfx/removeKey.png" alt="Remove key on selected vertices" />
 </figure>
 
 This button will remove the key of painted values of the specific effect from selected vertices at the current frame.
+
+</div>
 
 As _Maya_ stores the value of each vertex internally on adjacent faces. This means that, if you are keying one vertex with four values (RGBA), that is shared with four adjacent faces, you will be keying 16 values---for only one vertex. This escalates exponentially when keying objects with hundreds of vertices. Therefore, try to use proxies and animate them instead, whenever possible.
 

@@ -59,6 +59,10 @@
 	flex: 1 1 280px;
 	margin-top: 0;
 }
+/* Images with a fixed height keep their proportions instead of stretching to the row. */
+.sl-markdown-content .d-flex > img[style^="height"] {
+	flex: 0 1 auto;
+}
 .sl-markdown-content .d-flex.bottom {
 	align-items: flex-end;
 }
@@ -67,11 +71,38 @@
 	.sl-markdown-content .float-right {
 		float: right;
 		margin-inline-start: 1rem;
+		max-width: 50%;
+		margin-bottom: 1rem;
 	}
 	.sl-markdown-content .float-left {
 		float: left;
 		margin-inline-end: 1rem;
 	}
+}
+
+/* An icon beside its text, centered vertically on the text; icons share one column width so the text lines up. */
+.sl-markdown-content .icon-row {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+}
+.sl-markdown-content .icon-row figure {
+	flex: none;
+	display: flex;
+	justify-content: center;
+	width: 64px;
+	margin: 0;
+}
+.sl-markdown-content .icon-row img {
+	max-height: 32px;
+}
+.sl-markdown-content .icon-row p {
+	margin: 0;
+}
+
+/* A callout starts below any floated figure, so it keeps its full width. */
+.sl-markdown-content .starlight-aside {
+	clear: both;
 }
 
 .sl-markdown-content .video-embed iframe {

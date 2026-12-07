@@ -54,8 +54,8 @@ The color of the canvas is overridden with the custom color set by this attribut
 ---
 
 <figure class="float-right aio-ui">
-<img src="/media/maya/materials/others/hatching-mat-ae.png" alt="Cutout material node" />
-<figcaption>The default cutout material in the Attribute Editor.</figcaption>
+<img src="/media/maya/materials/others/hatching-mat-ae.png" alt="Hatching material node" />
+<figcaption>The default hatching material in the Attribute Editor.</figcaption>
 </figure>
 
 ## Hatching Material
