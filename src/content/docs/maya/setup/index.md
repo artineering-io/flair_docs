@@ -1,14 +1,13 @@
 ---
-title: "Setup"
+title: "Requirements"
 sidebar:
-  label: Overview
   order: 0
 ---
 ## Pre-requisites
 
 | Requirements      | Minimum    | Recommended   | Notes                                                                                   |
 |-------------------|------------|---------------|-----------------------------------------------------------------------------------------|
-| **Autodesk Maya** | 2022.4    | 2024.2         | Maya 2023, 2024 2025 and 2026 are supported                                       |
+| **Autodesk Maya** | 2023.3.4    | 2026.3.2         | Maya 2023, 2024 2025, 2026 and 2027 are supported                                       |
 | **OS**            | Windows 10<br />macOS 14<br />RHEL 7.9 | Windows 11<br />macOS 26<br />RHEL 8+ | Linux available only for Flair Indie and Studio licenses |
 | **VRAM**          | 6 GB       | 8+ GB          | Higher resolutions and scene complexity require more VRAM                               |
 | **Memory**        | 8 GB       | 16+ GB         | As much as your Maya scene requires                                                     |
@@ -23,18 +22,11 @@ _Resizable BAR_ (Base Address Register) or _AMD SAM_ (Smart Access Memory) found
 ## Download
 Get a **commercial**, **non-commercial** or **free** version of Flair below.
 
-[Get Flair](https://artineering.io/software/flair#download)
+<a class="aio-btn" href="https://artineering.io/software/flair#download" target="_blank" rel="noopener">Get Flair</a>
 
-**Free versions** are limited only in resolution to 1280 x 800.
+Flair for Maya **Free versions** are limited only in resolution to 1280 x 800.
 
 :::note
 Upon purchasing Flair, you can download any version through the link you receive via email.  
 You can also download the free version and [activate a license](./activation/#with-a-license-key) with your activation key.
 :::
-
----
-
-## Table of contents
-* [**Install**](./installation) Flair.
-* [**Activate**](./activation) Flair.
-* Setup the floating [**licensing server**](./relay).

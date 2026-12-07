@@ -1,5 +1,6 @@
 ---
 title: "Overview"
+prev: false
 sidebar:
   order: 0
 ---
@@ -16,10 +17,8 @@ sidebar:
 
 Flair is a **real-time stylized rendering engine** for Autodesk Maya which consists of **three core elements**
 
-* The [**styles**](./styles) stylize images using shader pipelines.
-
+* The [**styles**](./styles/library) stylize images using shader pipelines.
 * The [**materials**](./materials) render the 3D shading information and AOVs of objects.
-
 * The [**art-direction tools**](./art-direction) control the different effects available for each style.
 
 The **combination** of these core elements **make Flair a unique framework** to produce **stylized art-directed 3D graphics**.

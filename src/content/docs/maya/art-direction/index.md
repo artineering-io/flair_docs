@@ -1,7 +1,6 @@
 ---
-title: "Art-direction Tools"
+title: "Levels of Control"
 sidebar:
-  label: Overview
   order: 0
 ---
 As stated in [Getting Started](/maya/getting-started/), Art-direction is everything in Flair to achieve exactly the look you are after. For this purpose, we have created different tools at different levels of control to cover most of the _interaction spectrum_.
@@ -21,9 +20,7 @@ It's important to remember that the art-direction at each level of control is bo
 
 ## Table of contents
 * [**Bulk Attribute**](bulkattr) - `BULK` in the [Flair shelf](/maya/getting-started/flair-shelf/), is a convenience tool to change multiple materials in bulk (batch) at the same time.
-
 * [**NoiseFX**](noisefx) - `NFX` in the [Flair shelf](/maya/getting-started/flair-shelf/), is a tool to procedurally assign effects onto the materials of selected objects.
-
 * [**VertexFX**](vertexfx) - `VFX` in the [Flair shelf](/maya/getting-started/flair-shelf/), is a tool to assign effects onto selected objects/components by painting on its vertices.
 
 These tools cover the lower level of control and allow to polish the look with the right effects, exactly where they are needed.

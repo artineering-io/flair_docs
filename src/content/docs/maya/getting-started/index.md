@@ -1,11 +1,8 @@
 ---
-title: "Getting Started"
+title: "Flair Workflow"
 sidebar:
-  label: Overview
   order: 0
 ---
-## Flair workflow
-
 Flair is all about controlling and art-directing a stylized render, so its workflow revolves around using tools at each level of control to cover most of the _interaction spectrum_.
 
 Different levels of control allow you to customize the render from the highest level of control (affecting the entire image) down to the lowest level of control (affecting an individual pixel) to achieve your vision.
@@ -129,3 +126,6 @@ All different levels of control, when art-directed correctly, can reflect your u
 ## Dive deeper
 
 Make sure to continue _Getting Started_ by opening and reading the pages below:
+
+* [**Flair Shelf**](./flair-shelf/), where all the Flair tools are found.
+* [**Globals Node**](./globals/), every global attribute of the engine and active style.

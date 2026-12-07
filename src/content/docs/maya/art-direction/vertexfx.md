@@ -79,7 +79,6 @@ The painted values can be reset or flooded (added) on the selected objects/verti
 ### Shortcuts
 
 * **b** - press-and-hold `b` and click-and-drag with your left mouse button to reduce or increase the brush size.
-
 * **q** - press `q` to get our of the painting mode.
 
 ## Showcase

@@ -1,7 +1,6 @@
 ---
-title: "Materials"
+title: "About Materials"
 sidebar:
-  label: Overview
   order: 0
 ---
 <figure>

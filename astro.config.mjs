@@ -42,7 +42,6 @@ const mayaSidebar = [
 		label: 'Styles',
 		collapsed: true,
 		items: [
-			'maya/styles',
 			folder('Style Library', 'maya/styles/library'),
 			'maya/styles/presets',
 			'maya/styles/import-export',
