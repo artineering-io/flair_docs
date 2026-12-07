@@ -132,6 +132,41 @@
 .sl-markdown-content .maya-api-flag p {
 	width: 120px;
 	padding-inline-start: 0.4rem;
+/* The "Art-directable" and "Flair 1.2" tags sit at the right end of the heading line above it, as on the old site. The
+   pull-up is half the heading line plus half the tag. On narrow screens a long heading would run under
+   it, so there it stays on its own line below the heading. */
+.sl-markdown-content .pill-link,
+.sl-markdown-content .new-label {
+	margin-top: 0.5rem;
+}
+.sl-markdown-content .new-label {
+	display: table; /* Its own line, with the text starting below it. */
+}
+@media (min-width: 30rem) {
+	.sl-markdown-content .pill-link,
+	.sl-markdown-content .new-label {
+		float: right;
+		margin-top: -1.7rem;
+	}
+}
+/* The old site prefixed the version with "New: ". */
+.sl-markdown-content .new-label::before {
+	content: "New: ";
+}
+@media (min-width: 30rem) {
+	/* Inside a paragraph (tag line followed by text), the paragraph's own top gap has to be pulled up as well. */
+	.sl-markdown-content p > .new-label:first-child {
+		margin-top: -2.7rem;
+	}
+	/* First in the page, there's no heading above it in this panel; pulling it up would cross the hairline. */
+	.sl-markdown-content > p:first-child > .new-label:first-child {
+		margin-top: 0;
+	}
+}
+/* Starlight skips its gap after a link, so the block after the tag gets it back. */
+.sl-markdown-content .pill-link + * {
+	margin-top: 1rem;
+}
 	border-inline-start: 3px solid var(--sl-color-bg);
 }
 .sl-markdown-content .api-cmds .maya-api-flag {

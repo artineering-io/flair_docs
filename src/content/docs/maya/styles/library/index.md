@@ -16,6 +16,13 @@ Here we document and demonstrate each attribute of every Flair shader style to h
 ---
 
 ## Table of contents
-* Control Flair shader styles with global attributes and learn what each control does within each of the **shader styles** in this library, listed in the sidebar.
+* Control Flair shader styles with global attributes and learn what each control does within each of the **shader styles** in this library:
+  * [Graph](./graph) (styles built with the Flair graph)
+  * [Watercolor](./watercolor)
+  * [Cutout](./cutout)
+  * [Warp](./warp)
+  * [Hatching and Stippling](./hatching)
+  * [Fray](./fray)
+  * [Lines](./lines)
 * Load and save [**shader styles presets**](../presets).
 * Transfer the styles and their stylization (art-direction), across scenes using the [**Import/Export tool**](../import-export).

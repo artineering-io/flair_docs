@@ -3,7 +3,7 @@ title: "Licensing Server"
 sidebar:
   order: 3
 ---
-<span class="new-label">New in Flair 1.2</span>
+<span class="new-label">Flair 1.2</span>
 A licensing server can be used to **_Relay_ Flair licenses through a local network**, floating the licenses between artists when needed. These licenses work well when artists need to **share licenses** or in **air-gapped or otherwise offline environments**.
 
 :::note

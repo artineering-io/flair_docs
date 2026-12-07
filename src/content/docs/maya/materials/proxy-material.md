@@ -110,7 +110,7 @@ The _NoiseFX_ setting toggles the use of NoiseFX in the material and enables the
 
 ### Offsets
 
-<span class="new-label">New in Flair 1.2</span>
+<span class="new-label">Flair 1.2</span>
 The _Offsets_ setting toggles the available offsets and the respective section within the Attribute Editor. The effects of these attributes will only be visible on effects and styles that work with thresholds and depth i.e., lines.
 
 For example, with the right thresholding offsets, you can have only outlines (silhouette) appear behind a proxy plane, thereby changing how lines draw at a certain depth.
@@ -136,7 +136,7 @@ _Depth Bias_ offsets the depth of the proxy material to help fix potential depth
 
 ### Wobble
 
-<span class="new-label">New in Flair 1.2</span>
+<span class="new-label">Flair 1.2</span>
 The _Wobble_ setting activates the use of wobble offsets within the proxy and toggles its attributes in the _Attribute Editor_. These material attributes offset the global wobble values set in the [globals node](/maya/getting-started/globals/#geometry-wobble), so make sure to enable and set the wobble effect globally first.
 
 Different types of wobble noise can be specified for different results

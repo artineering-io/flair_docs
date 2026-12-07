@@ -50,7 +50,7 @@ Set this attribute as low as needed to optimize performance.
 
 #### Sketchiness Depth Range 
 
-<span class="new-label">New in Flair 1.2</span>
+<span class="new-label">Flair 1.2</span>
 The depth range at which sketch lines are offset in the scene. These attributes work in the same way as the [Line Width Depth Range](#line-width-depth-range) and also consists of four (4) values that define the different distances from the camera to modify the _sketchiness_. From left to right: Close, Close Mid, Far Mid, Far.
 
 Between the _Close Mid_ and _Far Mid_ distances, the global _Sketchiness_ that has been set will apply. Beyond these distances towards the _Close_ and _Far_ depths, the global _Sketchiness_ will be multiplied by the _Sketchiness Depth Factor_, which is defined below.
@@ -136,7 +136,7 @@ How much the sketch line(s) should be of the set _Sketch Color_. A negative art-
 
 #### Outsketch and Insketch Light Response
 
-<span class="new-label">New in Flair 1.2</span>
+<span class="new-label">Flair 1.2</span>
 The influence lighting will have over the color of the outsketch (silhouette) or insketch line(s).
 
 <div class="d-flex">

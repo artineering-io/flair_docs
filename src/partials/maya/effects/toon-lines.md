@@ -54,7 +54,7 @@ The amount of _Line Color_ that should be applied. A negative art-directed color
 
 #### Outline and Inline Light Response
 
-<span class="new-label">New in Flair 1.2</span>
+<span class="new-label">Flair 1.2</span>
 The influence lighting will have over the color of the outline (silhouette) or inline.
 
 <div class="d-flex">

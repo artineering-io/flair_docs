@@ -50,7 +50,7 @@ Resets the viewport in case you are encountering glitching issues.
 
 ## Sanitize Flair
 
-<span class="new-label">New in Flair 1.2</span>
+<span class="new-label">Flair 1.2</span>
 Unloads the plugin and tries to remove all traces of Flair from the open scene. This is not undoable so a confirmation dialog will appear before it happens.
 
 ## Convert Materials

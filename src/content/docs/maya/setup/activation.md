@@ -3,7 +3,7 @@ title: "Activation"
 sidebar:
   order: 2
 ---
-<span class="new-label">New in Flair 1.2</span>
+<span class="new-label">Flair 1.2</span>
 When Flair is run and doesn't find a valid license, you will be prompted with the activation picker:
 
 <figure class="aio-ui-highres aio-window">

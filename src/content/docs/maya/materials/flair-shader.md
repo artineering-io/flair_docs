@@ -287,7 +287,7 @@ The _Animated_ setting bakes the current position of vertices so that effects th
 
 ### Proxy
 
-<span class="new-label">New in Flair 1.2</span>
+<span class="new-label">Flair 1.2</span>
 The _Proxy_ setting changes the behavior of the flairShader material to become a proxy. When toggled, the objects assigned to the material become invisible and most of the available attributes in the Attribute Editor change. This is the normal behavior, as proxy materials do not render color, but effect controls. This means that any 3D mesh can become an art-direction tool!
 
 As this is a behavioral change and a powerful art-direction tool, you can read more about it in the dedicated [proxy material page](/maya/materials/proxy-material).
