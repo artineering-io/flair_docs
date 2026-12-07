@@ -22,7 +22,7 @@ Don't like working with shelves? The last shelf tool will popup the shelf into i
 The art-direction tools can be found in the left side of the shelf, ordered from highest to lowest level of control.
 1. **FLAIR** - opens the browser with the [Flair documentation](/).  
 `Double click` shows the "What's New" splash window.
-1. **STYLE** - opens the _Style Presets_ to load/save styles and their parameters [[docs](/tools/style-presets/)].
+1. **STYLE** - opens the _Style Presets_ to load/save styles and their parameters [[docs](/maya/styles/presets/)].
 1. **GLOB** - selects the global node to change style attributes [[docs](/maya/getting-started/globals/)].
 1. **PRES** - opens the _Material Presets_ to load/save predefined Flair materials and their parameters [[docs](/maya/materials/presets)].  
 1. **MAT** - selects the materials of currently selected objects or components.  
@@ -30,7 +30,7 @@ The art-direction tools can be found in the left side of the shelf, ordered from
 `Right click -> Only show material in AE` will have the same functionality as double clicking on the `mat` shelf icon.  
 `Right click -> Select objects assigned to selected material` will select all objects that share the selected material.
 1. **BULK** - opens the _Bulk Attribute_ tool. An attribute editor that lets you modify multiple Flair materials at once (in bulk) [[docs](/maya/art-direction/bulkattr)].
-1. **NFX** - opens the _NoiseFX_ tool that lets you control effects procedurally on Flair materials [[docs](/tools/noisefx/)].
+1. **NFX** - opens the _NoiseFX_ tool that lets you control effects procedurally on Flair materials [[docs](/maya/art-direction/noisefx/)].
 1. **VFX** - opens the _VertexFX_ window that lets you paint each effect directly onto your 3D models [[docs](/maya/art-direction/vertexfx)].
 
 ## Lighting/Inspection

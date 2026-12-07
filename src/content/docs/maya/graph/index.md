@@ -12,7 +12,7 @@ The Flair Graph allows artists to use, modify or create their own shader styles 
 
 ## Using a Flair Graph
 
-To use a Flair shader graph, load a "Graph" style within Flair either by loading a graph [style preset](/tools/style-presets/) (`(default)` or any style prepended with `g_`) or by manually changing the style to `Graph` in the [Globals](/maya/getting-started/globals) node's _Style_ attribute. This loads a graph shader style to use within Maya with all its defined global attributes and art-direction controls.
+To use a Flair shader graph, load a "Graph" style within Flair either by loading a graph [style preset](/maya/styles/presets/) (`(default)` or any style prepended with `g_`) or by manually changing the style to `Graph` in the [Globals](/maya/getting-started/globals) node's _Style_ attribute. This loads a graph shader style to use within Maya with all its defined global attributes and art-direction controls.
 
 If you want to change the graph that is currently running, either load another preset or, if no preset for that graph is available, manually load the graph through the Globals node. To do so, select the Globals node and under `Style`, press on the `...` button to the right of the currently loaded graph style (see below). This will open a file selection dialog, that allows to select `*.flaira` files--which are saved graph styles.
 

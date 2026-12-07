@@ -10,7 +10,7 @@ export class PagefindUI extends BasePagefindUI {
 		// triggerFilters() is undocumented but public on the 1.5.2 class (ui-core.mjs). It replaces
 		// the selected filters, and Pagefind re-runs any open search when they change.
 		// The sidebar switcher is the only host control, so the filter follows it. With no host
-		// selected (a shared page on a first visit), {} clears the filter and everything is searched.
+		// selected (the landing page on a first visit), {} clears the filter and everything is searched.
 		const applyHost = () => {
 			const host = currentHost();
 			this.triggerFilters(host ? { host } : {});

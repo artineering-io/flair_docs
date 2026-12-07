@@ -4,7 +4,6 @@ export const HOSTS = ['unreal', 'maya'] as const;
 export type Host = (typeof HOSTS)[number];
 export const HOST_ICONS: Record<Host, string> = { unreal: 'fa7-brands:unreal-engine', maya: 'simple-icons:autodeskmaya' };
 
-const SHARED_SECTIONS = ['effects', 'tools'];
 export const STORAGE_KEY = 'flair:host';
 export const HOST_CHANGE_EVENT = 'flair:host-change';
 
@@ -17,16 +16,16 @@ export const HOST_TABS_STORAGE_KEY = `starlight-synced-tabs__${HOST_TABS_SYNC_KE
 /** Hosts a docs entry belongs to, from its top-level folder. */
 export function hostsForEntry(id: string): Host[] {
 	// The folder decides, so a page can't be published untagged by forgetting frontmatter.
-	// Pages outside every section (the landing page) get no tags and drop out of filtered search.
+	// Pages outside both host folders (the landing page) get no tags and drop out of filtered search.
 	const section = id.split('/')[0];
-	if (SHARED_SECTIONS.includes(section)) return [...HOSTS];
 	return HOSTS.filter((host) => host === section);
 }
 
 /** The reader's selected host, if any. */
 export function currentHost(): Host | undefined {
 	// HostHead.astro sets this before first paint, from the URL or the remembered host.
-	// If storage is blocked, shared pages have no host and search everything, which is the safe fallback.
+	// If storage is blocked, pages outside the host folders have no host and search everything, which is
+	// the safe fallback.
 	const host = document.documentElement.dataset.host;
 	return HOSTS.find((h) => h === host);
 }

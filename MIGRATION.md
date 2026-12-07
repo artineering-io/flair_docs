@@ -13,8 +13,8 @@ the commit after the design pass). Delete this file once the redirects are live 
 
 ## Known gaps
 
-- Unreal tabs on `/effects/` pages only name the effect layer(s); Notion has no per-effect parameter docs.
-- For shared effects, the Maya tab uses the watercolor variant; the old Warp page's demo clips of Edge
+- `/unreal/effects/` only names the effect layers; Notion has no per-effect parameter docs.
+- The `/maya/effects/` pages use the watercolor variant; the old Warp page's demo clips of Edge
   Darkening and Pigment were dropped (originals in the old repo's `media/styles/warp/`).
 - Anchors already broken on the old site: `#lightmap` (flair-shader), `#line-light-response` and
   `#sketch-light-response`, `#function-getmayaattrs` and `#function-customimport` (API import-export).
@@ -23,10 +23,10 @@ the commit after the design pass). Delete this file once the redirects are live 
 
 ## Media
 
-`/media/<page path>/<file>`, e.g. `/media/maya/styles/library/watercolor/` or `/media/effects/pigment/`,
+`/media/<page path>/<file>`, e.g. `/media/maya/styles/library/watercolor/` or `/media/maya/effects/pigment/`,
 stored in Git LFS. After moving pages, `python scripts/organize_media.py` re-files media and rewrites
-links: a file used by several pages goes to the shared `/effects/` or `/tools/` page using it, else to
-the deepest section those pages share (`/media/shared/` only across hosts).
+links: a file used by several pages goes to the deepest section those pages share (`/media/shared/`
+only across hosts).
 
 ## Redirects: Maya (docs.artineering.io → /maya/)
 
@@ -35,8 +35,6 @@ Every old `/flair/<path>/` maps to `/maya/<path>/`, except:
 | Old page | New URL |
 | --- | --- |
 | `/` (home) | `/` |
-| `/flair/art-direction/noisefx/` | `/tools/noisefx/` (shared, Maya tab) |
-| `/flair/styles/presets/` | `/tools/style-presets/` (shared, Maya tab) |
 
 ## Redirects: Unreal (Notion → /unreal/)
 
@@ -48,9 +46,9 @@ Every old `/flair/<path>/` maps to `/maya/<path>/`, except:
 | ├ Getting Started with Flair for Unreal | `/unreal/artist-guide/getting-started/` |
 | ├ Breakdown - Artist's Perspective | `/unreal/artist-guide/breakdown/` |
 | ├ Create a Flair Style Actor | `/unreal/artist-guide/create-style-actor/` |
-| ├ Using Presets to save/load styles | `/tools/style-presets/` (shared) |
+| ├ Using Presets to save/load styles | `/unreal/artist-guide/style-presets/` |
 | ├ Breaking down the Flair Style Actor | `/unreal/artist-guide/style-actor/` |
-| ├ NoiseFX | `/tools/noisefx/` (shared) |
+| ├ NoiseFX | `/unreal/artist-guide/noisefx/` |
 | ├ Animating in Sequencer | `/unreal/artist-guide/sequencer/` |
 | └ Tips and Best Practices | `/unreal/artist-guide/tips/` |
 | Technical Artist Guide | `/unreal/technical-artist-guide/` |

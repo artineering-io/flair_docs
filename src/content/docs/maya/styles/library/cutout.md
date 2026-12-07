@@ -25,7 +25,7 @@ There are three fundamental elements within the cutout shader style which need t
 The top and bottom layers of paper (canvases) are controlled respectively by the _Main canvas_ and _Alternate canvas_ attribute groups. There are over ten distinct _canvas textures_ (heightmaps) to choose from and you can even add your own. These can be customized in _color_, _scale_, _rotation_, _roughness_, _shading_, and _tiles_. See the [_canvas_ documentation](/maya/getting-started/globals/#canvas) for a description of these attributes.
 
 ### Cutout Stencils
-The cutout stencils are created through the **[cutout material](/maya/materials/others/#cutout-material)**, which can easily be created and assigned using the [material presets](/maya/materials/presets/). Each cutout material automatically creates a stencil of the object it is assigned too. The cutout stencil can further be controlled and art-directed using [VertexFX](/maya/art-direction/vertexfx/) and [NoiseFX](/tools/noisefx/).
+The cutout stencils are created through the **[cutout material](/maya/materials/others/#cutout-material)**, which can easily be created and assigned using the [material presets](/maya/materials/presets/). Each cutout material automatically creates a stencil of the object it is assigned too. The cutout stencil can further be controlled and art-directed using [VertexFX](/maya/art-direction/vertexfx/) and [NoiseFX](/maya/art-direction/noisefx/).
 
 <div class="d-flex">
 
@@ -194,4 +194,4 @@ Intensity of the gradient shading effect. The gradient shading is a lighting gra
 ---
 
 ## Art-directable Attributes
-Attributes labeled as art-directable can be controlled further with [NoiseFX](/tools/noisefx/), [VertexFX](/maya/art-direction/vertexfx/) and [proxy materials](/maya/materials/proxy-material/).
+Attributes labeled as art-directable can be controlled further with [NoiseFX](/maya/art-direction/noisefx/), [VertexFX](/maya/art-direction/vertexfx/) and [proxy materials](/maya/materials/proxy-material/).

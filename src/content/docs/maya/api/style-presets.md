@@ -10,7 +10,7 @@ sidebar:
 <!-- markdownlint-disable -->
 
 # <kbd>module</kbd> `flair_style_presets`
-API module exposing functions related to shader style presets within Flair. The shader style presets are directly applied onto the [*flairGlobals*](/maya/getting-started/globals/) node, changing engine settings and post-processing shaders. This module is directly used by the [*Style Presets UI*](/tools/style-presets/). 
+API module exposing functions related to shader style presets within Flair. The shader style presets are directly applied onto the [*flairGlobals*](/maya/getting-started/globals/) node, changing engine settings and post-processing shaders. This module is directly used by the [*Style Presets UI*](/maya/styles/presets/). 
 
 Presets are individually stored as `.json` files and contain attributes of objects and their values. 
 

@@ -78,7 +78,7 @@ Smoothes the vector field used to orient the hatching lines. Higher values produ
 ------------------------
 
 ## Art-direction
-The width and the local orientation of the hatching lines can be art-directed procedurally with [NoiseFX](/tools/noisefx/) and/or locally by painting with [VertexFX](/maya/art-direction/vertexfx).
+The width and the local orientation of the hatching lines can be art-directed procedurally with [NoiseFX](/maya/art-direction/noisefx/) and/or locally by painting with [VertexFX](/maya/art-direction/vertexfx).
 
 <figure class="aio-ui">
 <img src="/media/maya/styles/library/hatching/noisefx.png" alt="MNPRX noiseFX window" />
@@ -104,4 +104,4 @@ Nurbs surfaces can't save any data in vertex colors, so hatching/stippling won't
 ---
 
 ## Art-directable Attributes
-Attributes labeled as art-directable can be controlled further with [NoiseFX](/tools/noisefx/), [VertexFX](/maya/art-direction/vertexfx/) and [proxy materials](/maya/materials/proxy-material/).
+Attributes labeled as art-directable can be controlled further with [NoiseFX](/maya/art-direction/noisefx/), [VertexFX](/maya/art-direction/vertexfx/) and [proxy materials](/maya/materials/proxy-material/).

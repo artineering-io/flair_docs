@@ -12,7 +12,7 @@ sidebar:
 
 ## Style breakdown
 
-Flair Graph shader styles, usually prepended by *g_* within the [style presets](/tools/style-presets/), are defined using the [Flair Graph node interface](/maya/graph/). This interface allows artists to use, modify and even create their own shader styles through a node-based framework.
+Flair Graph shader styles, usually prepended by *g_* within the [style presets](/maya/styles/presets/), are defined using the [Flair Graph node interface](/maya/graph/). This interface allows artists to use, modify and even create their own shader styles through a node-based framework.
 
 Styles defined through the Flair graph can be unique per shot, scene, sequence or production. We have recreated most of our C++ styles using the Flair graph, so these share the same documentation.
 

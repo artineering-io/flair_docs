@@ -2,15 +2,6 @@
 title: Edge Darkening
 description: Pigments accumulating towards the edges, generating darker edges.
 ---
-import { Tabs, TabItem } from '@astrojs/starlight/components';
-
-<Tabs syncKey="host">
-<TabItem label="Unreal Engine">
-
-In Flair for Unreal Engine, this effect comes from the `Flair_Edge_Darkening` effect layer in `/Flair/Effects`. Add it to the **Effect Layers** of a Flair Style actor; the effect's parameters then appear under **Parameters** in the actor's Details panel. See [Breaking down the Flair Style Actor](/unreal/artist-guide/style-actor/) for how both work.
-
-</TabItem>
-<TabItem label="Maya">
 
 Edge darkening accumulates the pigments (color) gradually towards the edges, generating darker edges.
 
@@ -24,7 +15,7 @@ Edge darkening accumulates the pigments (color) gradually towards the edges, gen
 Strength of the edge darkening effect. A higher intensity will concentrate more color on the edges.
 <figure>
 <video autoplay loop muted playsinline>
-<source src="/media/effects/edge-darkening/edge-darkening-intensity.mp4" type="video/mp4" />
+<source src="/media/maya/effects/edge-darkening/edge-darkening-intensity.mp4" type="video/mp4" />
 </video>
 <figcaption>Edge Darkening Intensity between 0 and 3</figcaption>
 </figure>
@@ -36,7 +27,7 @@ Strength of the edge darkening effect. A higher intensity will concentrate more 
 Width for the edge darkening effect.
 <figure>
 <video autoplay loop muted playsinline>
-<source src="/media/effects/edge-darkening/edge-darkening-width.mp4" type="video/mp4" />
+<source src="/media/maya/effects/edge-darkening/edge-darkening-width.mp4" type="video/mp4" />
 </video>
 <figcaption>Edge Darkening Width between 0 and 30</figcaption>
 </figure>
@@ -44,6 +35,3 @@ Width for the edge darkening effect.
 :::note
 Note: A wider edge darkening will require an increase in intensity, as well.
 :::
-
-</TabItem>
-</Tabs>

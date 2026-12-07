@@ -20,7 +20,7 @@ A FlairStyle volume contains all the exposed parameters of a style, as well as t
 If you do not have any FlairStyle actor in your level and click on the `PARAM` shelf icon, an _unbounded_ FlairStyle actor is automatically created, which works the same way as with Flair for Maya.
 :::
 
-Before diving into the Flair Style, let's learn how to quickly set them up [using Style Presets](/tools/style-presets/).
+Before diving into the Flair Style, let's learn how to quickly set them up [using Style Presets](/unreal/artist-guide/style-presets/).
 
 ## Bounded vs. Unbound Volumes
 

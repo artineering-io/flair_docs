@@ -15,13 +15,13 @@ Each Flair material (including proxies) supports VertexFX, but the effects drive
 From top to bottom, these are the different elements of the VertexFX tool.
 
 <figure class="float-left">
-<img src="/media/tools/noisefx/viewPassive.png" alt="View VertexFX"  style="max-height: 32px" />
+<img src="/media/maya/art-direction/viewPassive.png" alt="View VertexFX"  style="max-height: 32px" />
 </figure>
 
 On the top-left, you will find an eye icon which toggles the parameter view. This will allow you to view the control parameters that you are currently painting.
 
 <figure class="float-left">
-<img src="/media/tools/noisefx/reset.png" alt="Reset button"  style="max-height: 32px" />
+<img src="/media/maya/art-direction/reset.png" alt="Reset button"  style="max-height: 32px" />
 </figure>
 
 On the top-right, you will find the reset button, which resets ALL VertexFX of either, the selected objects, or ALL objects in the scene when no selection is active. A prompt will ask for confirmation, listing the objects that will have their VertexFX removed.

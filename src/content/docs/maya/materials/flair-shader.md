@@ -624,7 +624,7 @@ To visualize the appearance of the feature noise in the viewport, use the _Pass 
 ---
 
 #### NoiseFX
-The _NoiseFX_ setting toggles the use of NoiseFX in the material and enables the NoiseFX section at the bottom of the Attribute Editor. _NoiseFX_ is generally toggled automatically when the [NoiseFX](/tools/noisefx/) tool is used and allows you to key and animate NoiseFX attributes when needed.
+The _NoiseFX_ setting toggles the use of NoiseFX in the material and enables the NoiseFX section at the bottom of the Attribute Editor. _NoiseFX_ is generally toggled automatically when the [NoiseFX](/maya/art-direction/noisefx/) tool is used and allows you to key and animate NoiseFX attributes when needed.
 
 <figure class="aio-ui">
 <img src="/media/maya/materials/noisefx.png" alt="NoiseFX attributes" />

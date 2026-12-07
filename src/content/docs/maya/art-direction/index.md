@@ -11,7 +11,7 @@ As stated in [Getting Started](/maya/getting-started/), Art-direction is everyth
 <figcaption>The different levels of control in Flair along the interaction spectrum (high to low level).</figcaption>
 </figure>
 
-We have already covered the use of [style presets](/tools/style-presets/), [global control attributes](/maya/getting-started/globals/), [material presets](/maya/materials/presets/), [material control attributes](/maya/materials/flair-shader/) and [proxy control materials](/maya/materials/proxy-material/). Now we continue introducing the tools to art-direct things further, even beyond just using globals and material attributes.
+We have already covered the use of [style presets](/maya/styles/presets/), [global control attributes](/maya/getting-started/globals/), [material presets](/maya/materials/presets/), [material control attributes](/maya/materials/flair-shader/) and [proxy control materials](/maya/materials/proxy-material/). Now we continue introducing the tools to art-direct things further, even beyond just using globals and material attributes.
 
 :::note
 It's important to remember that the art-direction at each level of control is bound to the 3D scene. However, one can easily export and import the art-direction across scenes using the [Import/Export tool](/maya/styles/import-export/).

@@ -1,10 +1,9 @@
 """Move every file in public/media into a folder that mirrors the page that uses it, and rewrite links.
 
 Layout: /media/<page path>/<file>, e.g. /media/maya/styles/library/watercolor/brush.png or
-/media/effects/pigment/granulation.png. Pages that import partials count as using the partial's media.
+/media/maya/effects/pigment/granulation.png. Pages that import partials count as using the partial's media.
 
-Owner of a file used by several pages: a shared /effects/ or /tools/ page if one uses it (that page is
-the effect's or tool's home), otherwise the deepest section all its pages sit in (/media/shared/ only
+Owner of a file used by several pages: the deepest section all its pages sit in (/media/shared/ only
 when they span hosts). Idempotent: run it after moving or renaming pages. Pass --dry-run to print
 the plan without touching anything.
 """
@@ -22,7 +21,6 @@ MEDIA = f'{PUBLIC}/media'
 
 REF = re.compile(r'/media/[^\s)"\'<>#?]+')
 IMPORT = re.compile(r'''^import\s+.*?\s+from\s+['"]([^'"]+\.md)['"]''', re.M)
-SHARED_SECTIONS = ('effects', 'tools')
 
 
 def read(path):
@@ -73,9 +71,6 @@ def owner(pages):
 	pages = {p for p in pages if p} or pages
 	if len(pages) == 1:
 		return next(iter(pages))
-	shared = sorted(p for p in pages if p.split('/')[0] in SHARED_SECTIONS)
-	if len(shared) == 1:
-		return shared[0]
 	# The deepest section all the pages sit in, e.g. maya/materials for flair-shader and proxy-material.
 	# This keeps a file inside its host's tree; only media spanning hosts lands in /media/shared/.
 	common = os.path.commonpath(pages).replace('\\', '/')

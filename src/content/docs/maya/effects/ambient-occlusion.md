@@ -2,15 +2,6 @@
 title: Ambient Occlusion
 description: Darkens areas that ambient light hardly reaches.
 ---
-import { Tabs, TabItem } from '@astrojs/starlight/components';
-
-<Tabs syncKey="host">
-<TabItem label="Unreal Engine">
-
-In Flair for Unreal Engine, this effect comes from the `Flair_AO` effect layer in `/Flair/Effects`. Add it to the **Effect Layers** of a Flair Style actor; the effect's parameters then appear under **Parameters** in the actor's Details panel. See [Breaking down the Flair Style Actor](/unreal/artist-guide/style-actor/) for how both work.
-
-</TabItem>
-<TabItem label="Maya">
 
 Ambient Occlusion (AO) darkens the image in areas that are hard to reach for the ambient light due to the local shape of the geometry (e.g. concavities, crevices, holes). Note that this effect depends only on the geometry (and the viewpoint, to a lesser extent), and not on the lights present in the scene.
 
@@ -35,6 +26,3 @@ The radius used by the ambient occlusion filter: larger radius results in larger
 
 #### AO Strength
 The strength of ambient occlusion: higher values make the ambient occlusion darker.
-
-</TabItem>
-</Tabs>

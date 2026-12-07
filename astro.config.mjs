@@ -18,6 +18,7 @@ const unrealSidebar = [
 	'unreal',
 	folder('Setup', 'unreal/setup'),
 	folder('Artist Guide', 'unreal/artist-guide'),
+	'unreal/effects',
 	{
 		label: 'Technical Artist Guide',
 		collapsed: true,
@@ -41,9 +42,11 @@ const mayaSidebar = [
 		items: [
 			'maya/styles',
 			folder('Style Library', 'maya/styles/library'),
+			'maya/styles/presets',
 			'maya/styles/import-export',
 		],
 	},
+	folder('Effects', 'maya/effects'),
 	folder('Materials', 'maya/materials'),
 	folder('Art-direction Tools', 'maya/art-direction'),
 	'maya/toolbox',
@@ -102,8 +105,6 @@ export default defineConfig({
 			sidebar: [
 				{ label: 'Unreal Engine', items: unrealSidebar },
 				{ label: 'Maya', items: mayaSidebar },
-				folder('Effects', 'effects'),
-				folder('Tools', 'tools'),
 			],
 			components: {
 				Head: './src/components/HostHead.astro',

@@ -23,7 +23,7 @@ As flairShader materials, proxies are divided into optional _Proxy Settings_ and
 ---
 
 ## Proxy
-Proxies show few parameters by default, as effect control is achieved mostly through the [_VertexFX_](/maya/art-direction/vertexfx) and [_NoiseFX_](/tools/noisefx/) tools being applied onto the material.
+Proxies show few parameters by default, as effect control is achieved mostly through the [_VertexFX_](/maya/art-direction/vertexfx) and [_NoiseFX_](/maya/art-direction/noisefx/) tools being applied onto the material.
 
 ### Color Tint
 _Color Tint_ darkens pixels with a specified color. This attribute is especially useful for materials like tinted windows.
@@ -99,7 +99,7 @@ The _VertexFX_ setting toggles the control of effects through vertex colors. The
 ---
 
 ### NoiseFX
-The _NoiseFX_ setting toggles the use of NoiseFX in the material and enables the NoiseFX section at the bottom of the Attribute Editor. _NoiseFX_ is generally toggled automatically when the [NoiseFX](/tools/noisefx/) tool is used and allows you to key and animate NoiseFX attributes when needed.
+The _NoiseFX_ setting toggles the use of NoiseFX in the material and enables the NoiseFX section at the bottom of the Attribute Editor. _NoiseFX_ is generally toggled automatically when the [NoiseFX](/maya/art-direction/noisefx/) tool is used and allows you to key and animate NoiseFX attributes when needed.
 
 <figure class="aio-ui">
 <img src="/media/maya/materials/noisefx.png" alt="NoiseFX attributes" />

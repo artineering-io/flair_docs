@@ -7,8 +7,8 @@ import { hostsForEntry } from '../lib/hosts';
 type Entry = StarlightRouteData['sidebar'][number];
 
 // The labels of the sidebar groups that hold the current page, outermost first: the top-level
-// groups are "Unreal Engine", "Maya", "Effects" and "Tools", so the trail starts with the host
-// or shared section, e.g. Maya / Styles / Style Library.
+// groups are "Unreal Engine" and "Maya", so the trail starts with the host,
+// e.g. Maya / Styles / Style Library.
 function trail(entries: Entry[], labels: string[] = []): string[] | undefined {
 	for (const entry of entries) {
 		if (entry.type === 'link' && entry.isCurrent) return labels;

@@ -2,15 +2,6 @@
 title: Atmosphere
 description: Adds atmospheric depth by tinting the image with distance.
 ---
-import { Tabs, TabItem } from '@astrojs/starlight/components';
-
-<Tabs syncKey="host">
-<TabItem label="Unreal Engine">
-
-In Flair for Unreal Engine, this effect comes from the `Flair_Atmosphere_Tint` effect layer in `/Flair/Effects`. Add it to the **Effect Layers** of a Flair Style actor; the effect's parameters then appear under **Parameters** in the actor's Details panel. See [Breaking down the Flair Style Actor](/unreal/artist-guide/style-actor/) for how both work.
-
-</TabItem>
-<TabItem label="Maya">
 
 Atmospheric effects are useful to add atmospheric depth to bigger scenes by changing the color within a specific range.
 
@@ -25,6 +16,3 @@ If you wish to exclude an object from the atmosphere tint affect (e.g., a backgr
 :::note
 The range is set for Maya units multiplied by the _World Scale_, consider this when setting up this attribute.
 :::
-
-</TabItem>
-</Tabs>

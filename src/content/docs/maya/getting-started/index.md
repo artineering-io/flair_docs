@@ -31,7 +31,7 @@ The art-direction at each level of control is bound to the 3D scene. However, on
 Each level of control is introduced in the sections below, click on the hyperlinks to open the documentation of the different tools.
 
 ## Style presets and global control
-At the top level of control are [_Style Presets_](/tools/style-presets/) (`STYLE` button in the [_Flair Shelf_](./flair-shelf/)), which allow to quickly change the style that Flair is running.
+At the top level of control are [_Style Presets_](/maya/styles/presets/) (`STYLE` button in the [_Flair Shelf_](./flair-shelf/)), which allow to quickly change the style that Flair is running.
 
 <figure>
 <video autoplay loop muted playsinline>
@@ -77,10 +77,10 @@ Painterly materials are crucial to develop styles that do not conform to physica
 By not being constrained to photorealism, the same material can look completely different even under the same lighting conditions. However, painterly materials still need to work in unison to form a coherent look. For this purpose, you can change attributes of multiple materials at the same time using the [Bulk Attribute](/maya/art-direction/bulkattr/) tool (`BULK` button in the [_Flair Shelf_](./flair-shelf/)).
 :::
 
-Our custom materials can also drive style effects procedurally through the use of [_NoiseFX_](/tools/noisefx/).
+Our custom materials can also drive style effects procedurally through the use of [_NoiseFX_](/maya/art-direction/noisefx/).
 
 ### NoiseFX
-The [_NoiseFX_](/tools/noisefx/) tool (`NFX` button in the [_Flair Shelf_](./flair-shelf/)) allows to control effects procedurally from within the material. When used subtly, the tool can quickly produce natural-looking fluctuations within effects. 
+The [_NoiseFX_](/maya/art-direction/noisefx/) tool (`NFX` button in the [_Flair Shelf_](./flair-shelf/)) allows to control effects procedurally from within the material. When used subtly, the tool can quickly produce natural-looking fluctuations within effects. 
 
 <figure>
 <video autoplay loop muted playsinline>

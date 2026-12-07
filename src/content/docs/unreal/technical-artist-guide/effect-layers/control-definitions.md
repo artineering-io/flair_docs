@@ -4,7 +4,7 @@ sidebar:
   order: 4
 ---
 
-Control definitions configure the art direction controls available to [NoiseFX](/tools/noisefx/) and future tools. They are authored on Flair Effect Layers and gathered by the Flair Style to populate the Python art-direction tools.
+Control definitions configure the art direction controls available to [NoiseFX](/unreal/artist-guide/noisefx/) and future tools. They are authored on Flair Effect Layers and gathered by the Flair Style to populate the Python art-direction tools.
 
 ## Creating a Control Definition
 

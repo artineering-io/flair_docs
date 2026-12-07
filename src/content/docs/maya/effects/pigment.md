@@ -2,15 +2,6 @@
 title: Pigment
 description: Pigment density of the painted look.
 ---
-import { Tabs, TabItem } from '@astrojs/starlight/components';
-
-<Tabs syncKey="host">
-<TabItem label="Unreal Engine">
-
-In Flair for Unreal Engine, this effect comes from the `Flair_Pigment_Density` effect layer in `/Flair/Effects`. Add it to the **Effect Layers** of a Flair Style actor; the effect's parameters then appear under **Parameters** in the actor's Details panel. See [Breaking down the Flair Style Actor](/unreal/artist-guide/style-actor/) for how both work.
-
-</TabItem>
-<TabItem label="Maya">
 
 #### Pigment Density
 
@@ -20,7 +11,7 @@ The concentration of pigments, giving the render either a diluted or a more satu
 
 <figure>
 <video autoplay loop muted playsinline>
-<source src="/media/effects/pigment/pigment-density.mp4" type="video/mp4" />
+<source src="/media/maya/effects/pigment/pigment-density.mp4" type="video/mp4" />
 </video>
 <figcaption>Pigment Density between 0.5 and 2</figcaption>
 </figure>
@@ -33,10 +24,7 @@ The accumulation of pigments on the valleys of the paper (canvas). Concentrates 
 
 <figure>
 <video autoplay loop muted playsinline>
-<source src="/media/effects/pigment/paper-granulation.mp4" type="video/mp4" />
+<source src="/media/maya/effects/pigment/paper-granulation.mp4" type="video/mp4" />
 </video>
 <figcaption>Paper Granulation between -1 and 5</figcaption>
 </figure>
-
-</TabItem>
-</Tabs>

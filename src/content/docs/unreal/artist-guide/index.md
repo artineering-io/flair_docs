@@ -39,14 +39,14 @@ Flair for Unreal Engine is in active development to match and surpass Flair for 
 For setting up the style and its effects
 
 3. [Create a Flair Style Actor](/unreal/artist-guide/create-style-actor/)
-4. [Using Presets to save/load styles](/tools/style-presets/)
+4. [Using Presets to save/load styles](/unreal/artist-guide/style-presets/)
 5. [Breaking down the Flair Style Actor](/unreal/artist-guide/style-actor/)
 
 ### Art-direction Tools
 
 For fine-grained control of effects.
 
-6. [NoiseFX](/tools/noisefx/)
+6. [NoiseFX](/unreal/artist-guide/noisefx/)
 7. [Animating in Sequencer](/unreal/artist-guide/sequencer/)
 
 ---

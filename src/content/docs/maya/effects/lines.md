@@ -2,17 +2,6 @@
 title: Lines
 description: Lines extracted from depth, normal and color differences.
 ---
-import { Tabs, TabItem } from '@astrojs/starlight/components';
-
-<Tabs syncKey="host">
-<TabItem label="Unreal Engine">
-
-In Flair for Unreal Engine, this effect comes from the `Flair_Line_Detection`, `Flair_Line_Dilation` and `Flair_Line_Drawing` effect layers in `/Flair/Effects`. Add them to the **Effect Layers** of a Flair Style actor; the effect's parameters then appear under **Parameters** in the actor's Details panel. See [Breaking down the Flair Style Actor](/unreal/artist-guide/style-actor/) for how both work.
-
-The [Mix-and-Match Flair Effect Layers](/unreal/technical-artist-guide/mix-and-match/) walkthrough builds a lines style from these layers.
-
-</TabItem>
-<TabItem label="Maya">
 
 The lines group contain attributes that affect all types of lines, clean toon lines and rough sketch lines alike.
 
@@ -24,7 +13,7 @@ Width of all generated lines.
 
 <figure>
 <video autoplay loop muted playsinline>
-<source src="/media/effects/lines/line-width.mp4" type="video/mp4" />
+<source src="/media/maya/effects/lines/line-width.mp4" type="video/mp4" />
 </video>
 <figcaption>Line width between 0 and 10.</figcaption>
 </figure>
@@ -41,7 +30,7 @@ The influence lighting will have over the width of the line. Positive _Line Widt
 
 <figure>
 <video autoplay loop muted playsinline>
-<source src="/media/effects/lines/line-width-light-response.mp4" type="video/mp4" />
+<source src="/media/maya/effects/lines/line-width-light-response.mp4" type="video/mp4" />
 </video>
 <figcaption>Line width light response between -1 and 1.</figcaption>
 </figure>
@@ -56,7 +45,7 @@ The distances are relative to the _World Scale_ global. For example, if the worl
 :::
 
 <figure class="aio-ui">
-<img src="/media/effects/lines/line_width_range+factor.png" alt="Line Width Range and Factor Illustration" />
+<img src="/media/maya/effects/lines/line_width_range+factor.png" alt="Line Width Range and Factor Illustration" />
 <figcaption>Breakdown - Line Width Range and Line Width Factor</figcaption>
 </figure>
 
@@ -65,7 +54,7 @@ The factor to multiply the toon and sketch line width, depending on the distance
 
 <figure>
 <video autoplay loop muted playsinline>
-<source src="/media/effects/lines/line-range-factor.mp4" type="video/mp4" />
+<source src="/media/maya/effects/lines/line-range-factor.mp4" type="video/mp4" />
 </video>
 <figcaption>Line width changes according to the Line Width Depth Range and Line Width Depth Factor.</figcaption>
 </figure>
@@ -81,7 +70,7 @@ The width offset affecting only outlines (silhouettes). Outlines are lines gener
 
 <figure>
 <video autoplay loop muted playsinline>
-<source src="/media/effects/lines/outline-width-offset.mp4" type="video/mp4" />
+<source src="/media/maya/effects/lines/outline-width-offset.mp4" type="video/mp4" />
 </video>
 <figcaption>Outline width offset between -3 and 3.</figcaption>
 </figure>
@@ -115,6 +104,3 @@ Having low color edge thresholds will make the edge detection quite sensitive to
 
 #### Lighting Edge Blend
 Amount of lighting within the color pass to generate edges from. At a _Lighting Edge Blend_ of 0.0, the color will only consist of the albedo. At a _Lighting Edge Blend_ of 1.0, lighting will be applied too the albedo, so edges can also be generated from cast shadows and shading.
-
-</TabItem>
-</Tabs>

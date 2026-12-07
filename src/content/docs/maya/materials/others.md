@@ -101,7 +101,7 @@ If checked, enables the _fractalization_ that ensures a constant line density re
 ------------------
 
 ## Stylization (proc.)
-When the [_NoiseFX_](/tools/noisefx/) tool has been used on these custom material, the _Stylization (procedural)_ section will appear at the bottom of the _Attribute Editor_ within the material. This section contains all the procedural attributes that the _NoiseFX_ tool creates and modifies. Therefore, you can mostly ignore these attributes within the material, unless you want to key and animate them.
+When the [_NoiseFX_](/maya/art-direction/noisefx/) tool has been used on these custom material, the _Stylization (procedural)_ section will appear at the bottom of the _Attribute Editor_ within the material. This section contains all the procedural attributes that the _NoiseFX_ tool creates and modifies. Therefore, you can mostly ignore these attributes within the material, unless you want to key and animate them.
 
 <figure class="aio-ui">
 <img src="/media/maya/materials/others/noisefx-ae.png" alt="Stylization (procedural) attributes" />
