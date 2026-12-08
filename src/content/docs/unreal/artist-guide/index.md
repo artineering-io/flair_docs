@@ -6,7 +6,7 @@ sidebar:
   order: 0
 ---
 
-This artist guide to using Flair's stylized rendering framework in Unreal Engine covers all the basics and is a recommended read for *everyone* using Flair.
+This artist guide covers all the basics and is a *recommended read for everyone* using Flair for Unreal Engine.
 
 Technical artists that want to author effect layers, write post-process materials, setup custom render passes or define custom controls can dig deeper within the [Technical Artist Guide](/unreal/technical-artist-guide/).
 
@@ -43,7 +43,7 @@ For setting up the style and its effects.
 
 4. [Create a Flair Style Actor](/unreal/artist-guide/create-style-actor/) - Add some Flair
 5. [Style Presets](/unreal/artist-guide/style-presets/) - Save and load styles quickly
-6. [Flair Style Actor](/unreal/artist-guide/style-actor/) - Breaking down its features
+6. [Flair Style Actor Breakdown](/unreal/artist-guide/style-actor/) - Learn all its features
 
 ### Art-direction Tools
 
@@ -54,7 +54,7 @@ For fine-grained control of effects.
 
 ### Best Practices
 
-Best practices for artists.
+To nail things down.
 
 9. [Tips and Best Practices](/unreal/artist-guide/tips/) - Go beyond!
 

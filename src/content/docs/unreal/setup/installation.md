@@ -11,15 +11,17 @@ sidebar:
 | --- | --- | --- | --- |
 | Windows | 11 | 8 GB | 16 GB |
 | Linux | Rocky 9+ (RHEL 9), Unreal Engine 5.8+ | 8 GB | 16 GB |
-| macOS | MacOS 15+ | n/a | 24 GB |
+| macOS | macOS 15+ | n/a | 24 GB |
 
 ## Installation
 
-1. Download Flair for Unreal.
-2. With your UE project closed, copy the **Flair** plugin folder into your project's `Plugins/` directory.
-3. Install any [optional](#optional) plugins.
-4. Open your UE project to load the plugin.
-5. On first launch, Flair installs **PySide6**. This happens only once and may freeze the splash screen for a moment.
+1. Download Flair for Unreal, and the style add-ons.
+2. Close your UE project.
+3. Extract the Flair plugin into the project's `Plugins/` folder.
+4. If you downloaded add-ons, extract them from the `FlairStyles (YYYY-MM-DD).zip` bundle into the project's `Content/` folder, so you end up with `Content/FlairStyles/<AddOn>/`.
+5. Install any [optional](#optional) plugins.
+6. Open your UE project to load the plugin.
+7. On first launch, Flair installs **PySide6**. This happens only once and may freeze the splash screen for a moment.
 
 ### Linux
 

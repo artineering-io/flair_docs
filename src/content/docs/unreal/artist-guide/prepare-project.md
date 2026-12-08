@@ -5,17 +5,15 @@ sidebar:
   order: 1
 ---
 
-:::caution
-Make sure you have properly [installed Flair for Unreal Engine](/unreal/setup/installation/).
-:::
+This guide assumes you have properly [installed Flair for Unreal Engine](/unreal/setup/installation/).
 
-## First-Time Setup
+## First-time setup
 
-When you first use Flair (e.g., editing a FlairStyle actor), you'll be asked to accept the **End User License Agreement (EULA)**. This is a one-time step and your acceptance is remembered across sessions. See [Activation](/unreal/setup/activation/#end-user-license-agreements-eulas) for how licenses and their EULAs work.
+When you first use Flair (e.g., editing a FlairStyle actor), you might be asked to [activate your license](/unreal/setup/activation/) and accept the **End User License Agreement (EULA)**. This is a one-time step and your acceptance is remembered.
 
-## Add support for Render Passes
+## Material setup
 
-Effects and their art direction need custom render passes rendered from the materials in your level. Each **Master Material** needs a **Flair Slab** for that: a material function in front of the material's outputs that renders the right data for each Flair render pass.
+Each **Master Material** needs a **Flair Slab**: a material function in front of the material's outputs that renders the data Flair requires.
 
 ### Insert Flair Slabs automatically
 
@@ -25,50 +23,48 @@ The first time you place a Flair Style in a project, Flair offers to insert the 
 - **Content Browser → right-click a master material → Flair → Insert Flair Slabs**
 - **Viewport or Outliner → right-click actors → Flair → Insert Flair Slabs** for the master materials of the selected actors.
 
-Flair picks the right slab for each material and wires it in. It skips materials that already have one, Flair's own materials, and materials that can't take one, such as post-process materials. The Output Log lists what was inserted and skipped.
+Flair tries to pick the right slab for each material and wires it in. It skips materials that already have one, Flair's own materials, and materials that can't take one, such as post-process materials. The Output Log lists what was inserted and skipped.
 
-Fab materials (under `/Fab/`) are skipped too: Fab content can't reference Flair, so the slab couldn't be saved. To stylize them, duplicate the Fab master into your project and point its material instances to the copy.
+Fab materials (under `/Fab/`) are skipped too: Fab content can't reference Flair, so the slab couldn't be saved. To stylize them, duplicate the Fab master material into your project and point its material instances to the copy.
 
-A progress dialog shows each material as it's processed. In each material, the slab takes the place of the node it feeds, and that node moves to the right to make room.
+You might need to add the slab by hand if:
+
+- The Output Log says _Front Material isn't driven directly by a Substrate Slab_, for example because it goes through a reroute or a blend.
+- An actor's right-click menu has no **Flair** entry.
 
 :::caution
 The materials are left modified but unsaved, and the insertion can't be undone with Ctrl+Z. Save them once you're happy with the result.
 :::
 
-**Remove Flair Slabs**, in the same menus, takes them out again and restores your original connections. Slabs don't change the look without a Flair Style, but they cost some performance, so remove them if you stop using Flair in a project.
+#### Remove Flair Slabs
 
-You might need to add the slab by hand if:
-
-- The Output Log says _Front Material isn't driven directly by a Substrate Slab_, for example because it goes through a reroute or a blend.
-- An actor's right-click menu has no **Flair** entry, because its materials aren't on a mesh, decal or landscape.
+You can also remove Flair slabs in the same menus where you insert them. This takes them out again and restores your original connections. Slabs don't change the look without a Flair Style, but they cost some performance, so remove them if you stop using Flair in a project.
 
 ### Add a Flair Slab by hand
 
-Open your Master Material and add the **Flair Slab** material function in front of the _Substrate Slab_. Not all inputs need to be connected, but **all outputs of the slab need to be connected** onto the material for Flair to work properly.
+Open your Master Material and add the corresponding **Flair Slab** material function in front of the _Substrate Slab_ or _Material Output_. Not all inputs need to be connected to the slab, but **all outputs of the slab need to be connected** onto the material for Flair to work properly.
 
 <figure>
 <img src="/media/unreal/artist-guide/prepare-project/flair-slab.png" alt="Flair Slab in front of the Substrate Slab" />
 <figcaption>The Flair Slab will automatically know what to render depending on the current Flair render pass.</figcaption>
 </figure>
 
-There are nine different Flair slabs to choose from, separated by how Unreal Engine renders them.
+There are nine Flair slabs to choose from: three kinds, separated by how Unreal Engine renders them, each with a Substrate, a `(Legacy)` and a `(Legacy MatAttr)` variant.
 
 - **Opaque** - For opaque master materials without blending (Opaque, Masked)
 - **Translucent** - For translucent master materials (TranslucentGreyTransmittance, Additive, etc), and for opaque ones that use **Opacity** with a lit shading model other than Default Lit, such as Single Layer Water.
 - **Decals** - For decal materials (see [Decal materials](#decal-materials) below)
 
-<figure>
+<figure class="aio-ui-highres">
 <img src="/media/unreal/artist-guide/prepare-project/slab-options.png" alt="Flair Slab options in the Material Editor" />
 <figcaption>Flair Slab options in the Material Editor.</figcaption>
 </figure>
 
-The **`Flair Slab Opaque`** and **`Flair Slab Translucent`** are the nodes to use with _Substrate Materials_.
-
-If you are still using the Legacy material system, use the respective `(Legacy)` variants.
+If you are not using Substrate Slabs, use the respective `(Legacy)` variants (or `(Legacy MatAttr)` to connect through a single MaterialAttributes pin), otherwise use the non-legacy Flair slab variants.
 
 <figure>
 <img src="/media/unreal/artist-guide/prepare-project/slab-translucent-legacy.png" alt="Translucent Flair slab on a legacy material" />
-<figcaption>Connecting a translucent Flair slab onto a legacy material.<br />Note that some inputs are input, but all outputs are still connected.</figcaption>
+<figcaption>Connecting a translucent Flair slab onto a legacy material.<br />Note that some inputs are left unconnected, but all outputs are still connected.</figcaption>
 </figure>
 
 <figure>
@@ -129,6 +125,5 @@ If a thick line appears where a decal ends on a character, the decal box is proj
 :::tip
 The `NFX` tool works on decals too: select the Decal Actor to art-direct its material.
 :::
-
 
 With your project prepared, it's time to get to know the [Flair Shelf](/unreal/artist-guide/flair-shelf/).
