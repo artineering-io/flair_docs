@@ -14,7 +14,7 @@ To setup support for seamless textures, both the Flair Effect Layer and the PPMs
 
 Fetch or create a texture parameter and enable `Seamless`.
 
-![A seamless texture parameter](/media/unreal/technical-artist-guide/effect-layers/seamless-textures/seamless-parameter.png)
+<figure class="aio-ui-highres"><img src="/media/unreal/technical-artist-guide/effect-layers/seamless-textures/seamless-parameter.png" alt="A seamless texture parameter" /></figure>
 
 This will preprocess the texture to create a gaussianized version thereof and its look-up-table (LUT). These new textures are stored under `/Flair/Cache/Canvases` as follows:
 

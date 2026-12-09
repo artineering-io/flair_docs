@@ -24,14 +24,14 @@ To create effect layer parameters, you can do this either automatically from the
 
 We recommend doing this automatically and excluding parameters that you don't want fetched with the `_` prefix. However, if you need can also do this manually by simply adding an element.
 
-<figure>
+<figure class="aio-ui-highres">
 <img src="/media/unreal/technical-artist-guide/effect-layers/parameters/add-parameter.png" alt="Adding a parameter array element" />
 <figcaption>Adding a parameter array element.</figcaption>
 </figure>
 
 Once parameters have been added, you will see all the metadata that can be set with it i.e., `FFlairParameterInfo`. This metadata defines how the parameter will be used within Flair and how it will be presented to artists when exposed in the FlairStyle.
 
-<figure>
+<figure class="aio-ui-highres">
 <img src="/media/unreal/technical-artist-guide/effect-layers/parameters/empty-parameter.png" alt="An empty parameter element" />
 <figcaption>An empty parameter element.</figcaption>
 </figure>

@@ -8,7 +8,7 @@ The most commonly used Flair tools can be found in the Flair shelf, which can be
 
 **Main Menu → Tools → Flair → Flair Shelf**
 
-<figure>
+<figure class="aio-ui-highres">
 <img src="/media/unreal/artist-guide/flair-shelf/flair-shelf.png" alt="The Flair shelf, docked in the editor" />
 <figcaption>We recommend docking the Flair shelf here (or anywhere else you might prefer).</figcaption>
 </figure>

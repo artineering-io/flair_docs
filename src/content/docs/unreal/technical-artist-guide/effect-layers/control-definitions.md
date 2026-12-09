@@ -10,11 +10,11 @@ Control definitions configure the art direction controls available to [NoiseFX](
 
 Control Definitions are created manually within a Flair Effect Layer by adding array elements.
 
-![Adding a control definition array element](/media/unreal/technical-artist-guide/effect-layers/control-definitions/add-control-definition.png)
+<figure class="aio-ui-highres"><img src="/media/unreal/technical-artist-guide/effect-layers/control-definitions/add-control-definition.png" alt="Adding a control definition array element" /></figure>
 
 Once a Control Definition has been added, it's properties appear to customize the control.
 
-<figure>
+<figure class="aio-ui-highres">
 <img src="/media/unreal/technical-artist-guide/effect-layers/control-definitions/empty-control-definition.png" alt="An empty control definition" />
 <figcaption>An empty control definition</figcaption>
 </figure>

@@ -18,14 +18,14 @@ If you have more than one FlairStyle actors in the level, the tool will work sim
 
 Click the `STYLE` button in the Flair shelf or in the Flair section of the FlairStyle details panel.
 
-<figure>
+<figure class="aio-ui-highres">
 <img src="/media/unreal/artist-guide/style-presets/style-button.png" alt="The STYLE button in the Flair shelf" />
 <figcaption>The <code>STYLE</code> button opens the style presets</figcaption>
 </figure>
 
 It is the same UI that you find in Flair for Maya, though the Loading options do differ.
 
-![The style presets window](/media/unreal/artist-guide/style-presets/window.png)
+<figure class="aio-ui-highres"><img src="/media/unreal/artist-guide/style-presets/window.png" alt="The style presets window" /></figure>
 
 ### Loading a Preset
 
@@ -68,13 +68,13 @@ When you right click on a preset, a context menu appears allowing to:
 - Rename preset - Opens a rename dialog to rename the preset.
 - Open folder - Opens the folder containing the preset
 
-![The preset context menu](/media/unreal/artist-guide/style-presets/context-menu.png)
+<figure class="aio-ui-highres"><img src="/media/unreal/artist-guide/style-presets/context-menu.png" alt="The preset context menu" /></figure>
 
 At the bottom-right of the preset window you will find two additional buttons:
 
 - Refresh - Refreshes the presets, reflecting any new changes
 - Delete - Deletes the selected preset after confirming it on the warning dialog
 
-![The Refresh and Delete buttons](/media/unreal/artist-guide/style-presets/buttons.png)
+<figure class="aio-ui-highres"><img src="/media/unreal/artist-guide/style-presets/buttons.png" alt="The Refresh and Delete buttons" /></figure>
 
 Now that we know how to quickly load styles, it's time to start [Breaking down the Flair Style Actor](/unreal/artist-guide/style-actor/).

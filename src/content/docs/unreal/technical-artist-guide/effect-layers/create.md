@@ -15,13 +15,13 @@ The Flair Effect Layer is created directly from the **Content Browser** via the 
 2. Find the **Flair** category in the menu
 3. Choose Flair Effect Layer
 
-   ![The Flair submenu of the Content Browser](/media/unreal/technical-artist-guide/effect-layers/create/create-menu.png)
+   <figure class="aio-ui-highres"><img src="/media/unreal/technical-artist-guide/effect-layers/create/create-menu.png" alt="The Flair submenu of the Content Browser" /></figure>
 
 This creates a new `UFlairEffectLayer` data asset within the folder, containing everything required by a post-processing effect to work.
 
 Once saved, the Flair Effect Layer can be added to any FlairStyle.
 
-<figure>
+<figure class="aio-ui-highres">
 <img src="/media/unreal/technical-artist-guide/add-layer.png" alt="Adding an effect layer to an empty Flair Style" />
 <figcaption>Adding an effect layer to an empty Flair Style.</figcaption>
 </figure>

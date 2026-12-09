@@ -7,7 +7,7 @@ sidebar:
 
 Flair Effect Layers are quite powerful as they contain much more than just a collection of Post-Process Materials (PPMs), they contain everything to make and control an effect. Make sure to [create a Flair Effect Layer](/unreal/technical-artist-guide/effect-layers/create/) to follow along.
 
-<figure>
+<figure class="aio-ui-highres">
 <img src="/media/unreal/technical-artist-guide/effect-layers/breakdown/empty-layer.png" alt="An empty Flair Effect Layer" />
 <figcaption>An empty Flair Effect Layer with all its properties.</figcaption>
 </figure>
@@ -30,7 +30,7 @@ Everything that must be computed _before_ this effect layer runs is grouped here
 
 References the Blueprint subclasses of `FlairRenderPass` that should be rendered to produce or control the effect. You can define your own [Custom Render Passes](/unreal/technical-artist-guide/effect-layers/render-passes/) to be rendered with Flair
 
-<figure>
+<figure class="aio-ui-highres">
 <img src="/media/unreal/technical-artist-guide/effect-layers/breakdown/render-passes.png" alt="Render pass prerequisites of an effect layer" />
 <figcaption>This effect layer needs the Flair_EdgeCtrlPass to art-direct the edge.</figcaption>
 </figure>
@@ -39,7 +39,7 @@ References the Blueprint subclasses of `FlairRenderPass` that should be rendered
 
 References other effect layers that must be computed before this one. Use this when an effect only makes sense once another has already run e.g., a layer that reads data an earlier layer produces.
 
-<figure>
+<figure class="aio-ui-highres">
 <img src="/media/unreal/technical-artist-guide/effect-layers/breakdown/prerequisites.png" alt="Effect layer prerequisites" />
 <figcaption>This effect layer needs the Flair_Beauty effect layer to run as a prerequisite</figcaption>
 </figure>
@@ -57,7 +57,7 @@ A few things to keep in mind:
 
 References the PPMs that are used to generate the effect. You can add as many as needed, but pay close attention to the order of operations.
 
-<figure>
+<figure class="aio-ui-highres">
 <img src="/media/unreal/technical-artist-guide/effect-layers/breakdown/ppms.png" alt="Post-process materials of an effect layer" />
 <figcaption>All the PPMs for the line dilation effect layer. The arrows around the <code>Flair_Line_Dilation</code> effect layer represent an iterative material.</figcaption>
 </figure>
@@ -79,7 +79,7 @@ PPMs are represented with different icons depending on what type of PPM material
 
 References the MPCs that are needed for the effect. The MPCs' scalar and vector parameters are name-matched and pushed to surface materials during parameter updates. This links the FlairStyle parameter system to surface materials e.g., 3D noise frequency/phase for NoiseFX.
 
-<figure>
+<figure class="aio-ui-highres">
 <img src="/media/unreal/technical-artist-guide/effect-layers/breakdown/mpcs.png" alt="Material parameter collections of an effect layer" />
 <figcaption>The <code>Flair_Line_Sketch</code> effect uses the <code>Flair_Feature_Noise</code> MPC to control the dynamic fractalized noise within surface materials that is needed to offset the sketch lines.</figcaption>
 </figure>
@@ -88,7 +88,7 @@ References the MPCs that are needed for the effect. The MPCs' scalar and vector 
 
 The `Fetch Parameters` button auto-discovers all available parameters within referenced PPMs and MPCs so that they can be defined and exposed within the FlairStyle.
 
-![The Fetch Parameters button](/media/unreal/technical-artist-guide/effect-layers/breakdown/fetch-parameters.png)
+<figure class="aio-ui-highres"><img src="/media/unreal/technical-artist-guide/effect-layers/breakdown/fetch-parameters.png" alt="The Fetch Parameters button" /></figure>
 
 This button does a lot and comes quite in handy to avoid defining each effect parameter individually.
 
@@ -105,7 +105,7 @@ This button does a lot and comes quite in handy to avoid defining each effect pa
 
 The list of managed parameters within this layer with defaults, types, metadata and exposure settings. We cover all options in [Effect Layer Parameters](/unreal/technical-artist-guide/effect-layers/parameters/).
 
-<figure>
+<figure class="aio-ui-highres">
 <img src="/media/unreal/technical-artist-guide/effect-layers/breakdown/parameters.png" alt="Parameters of an effect layer" />
 <figcaption>The parameters managed by the <code>Flair_Line_Dilation</code> effect layer.</figcaption>
 </figure>
@@ -114,7 +114,7 @@ The list of managed parameters within this layer with defaults, types, metadata 
 
 The list of definitions within this layer with its control name, target, channel and metadata to populate art-direction tools such as NoiseFX. We cover all options in [Control Definitions](/unreal/technical-artist-guide/effect-layers/control-definitions/).
 
-<figure>
+<figure class="aio-ui-highres">
 <img src="/media/unreal/technical-artist-guide/effect-layers/breakdown/control-definitions.png" alt="Control definitions of an effect layer" />
 <figcaption>The control definitions from the <code>Flair_Line_Dilation</code> effect layer.</figcaption>
 </figure>

@@ -17,7 +17,7 @@ Flair assets are created from the **Content Browser** via the dedicated **Flair*
 2. Find the **Flair** category in the menu
 3. Choose Flair Post-Process Material
 
-   ![Creating a Flair Post-Process Material](/media/unreal/technical-artist-guide/ppms/create/create-menu.png)
+   <figure class="aio-ui-highres"><img src="/media/unreal/technical-artist-guide/ppms/create/create-menu.png" alt="Creating a Flair Post-Process Material" /></figure>
 
 This option duplicates a preconfigured material (`/Flair/Materials/PPM_FlairBase`) to use as a starting point when authoring new Post-Process Materials.
 
@@ -36,7 +36,7 @@ If you wish to setup the material yourself instead of using the `Content Browser
 
 Once a Flair PPM has been created and configured, it can simply be added to the Post-Process Materials array within a Flair Effect Layer.
 
-<figure>
+<figure class="aio-ui-highres">
 <img src="/media/unreal/technical-artist-guide/ppms/create/add-to-layer.png" alt="Adding a PPM onto a Flair Effect Layer" />
 <figcaption>Adding a PPM onto a Flair Effect Layer</figcaption>
 </figure>

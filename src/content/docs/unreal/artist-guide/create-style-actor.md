@@ -14,7 +14,7 @@ A `FlairStyle` is a post-process volume designed for stylized rendering. By defa
 
 A FlairStyle volume contains all the exposed parameters of a style, as well as the effect layers that compose it. All non-relevant post-process volume options are hidden so that you can concentrate on the style.
 
-![The Details panel of a FlairStyle actor](/media/unreal/artist-guide/create-style-actor/details.png)
+<figure class="aio-ui-highres"><img src="/media/unreal/artist-guide/create-style-actor/details.png" alt="The Details panel of a FlairStyle actor" /></figure>
 
 :::tip
 If you do not have any FlairStyle actor in your level and click on the `PARAM` shelf icon, an _unbounded_ FlairStyle actor is automatically created, which works the same way as with Flair for Maya.

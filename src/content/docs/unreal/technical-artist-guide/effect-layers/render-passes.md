@@ -18,11 +18,11 @@ In summary, render passes are Blueprint assets that are automatically managed by
 
 To reference a render pass, open the Flair Effect Layer that requires it and, go to the Render Passes array and add an element to it.
 
-![Adding a render pass element to an effect layer](/media/unreal/technical-artist-guide/effect-layers/render-passes/add-element.png)
+<figure class="aio-ui-highres"><img src="/media/unreal/technical-artist-guide/effect-layers/render-passes/add-element.png" alt="Adding a render pass element to an effect layer" /></figure>
 
 Once you add an element, select your control or custom render pass.
 
-![Selecting a render pass](/media/unreal/technical-artist-guide/effect-layers/render-passes/select-pass.png)
+<figure class="aio-ui-highres"><img src="/media/unreal/technical-artist-guide/effect-layers/render-passes/select-pass.png" alt="Selecting a render pass" /></figure>
 
 Once referenced, the FlairStyle actor will manage the render passes:
 
@@ -39,7 +39,7 @@ We have prepared two custom passes that you can use at any point, without having
 
 To specify what they render, just modify the _Flair_CustomRenderPass_ material functions available in `/Flair/Materials/_Functions`
 
-![The Flair_CustomRenderPass material functions](/media/unreal/technical-artist-guide/effect-layers/render-passes/custom-pass-functions.png)
+<figure class="aio-ui-highres"><img src="/media/unreal/technical-artist-guide/effect-layers/render-passes/custom-pass-functions.png" alt="The Flair_CustomRenderPass material functions" /></figure>
 
 These functions render to User Scene Textures called _Flair_CustomPass1_ and _Flair_CustomPass2_ respectively. These can in turn be read directly by your own PPMs.
 
@@ -63,11 +63,11 @@ When a pass writes a **UST Base Color**, materials see its index plus 16 (e.g. 1
 :::
 
 <div class="d-flex">
-<figure>
+<figure class="aio-ui-highres">
 <img src="/media/unreal/technical-artist-guide/effect-layers/render-passes/flair-switch.png" alt="The Flair_Switch node within Flair_RenderPasses" />
 <figcaption>The Flair_Switch node within Flair_RenderPasses</figcaption>
 </figure>
-<figure>
+<figure class="aio-ui-highres">
 <img src="/media/unreal/technical-artist-guide/effect-layers/render-passes/flair-switch-add.png" alt="Adding a new pass to the Flair_Switch node" />
 <figcaption>Adding a new pass to the Flair_Switch node</figcaption>
 </figure>

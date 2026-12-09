@@ -7,7 +7,7 @@ sidebar:
 
 Iterative effect layers allow to dynamically loop Post-Process Materials as needed to render effects. However, they need to be setup accordingly for them to work as intended.
 
-<figure>
+<figure class="aio-ui-highres">
 <img src="/media/unreal/technical-artist-guide/effect-layers/iterative/iterative-layer.png" alt="An iterative effect layer" />
 <figcaption>A new iterative effect that has been defined.</figcaption>
 </figure>
@@ -22,7 +22,7 @@ The first option allows to specify an iteration parameter name. This parameter c
 
 Once a Flair Effect Layer has been defined as iterative, the `Iterative Context` option appears under each PPM. When enabled, the PPM participates in the iteration and new options appear underneath.
 
-![Iterative context options of a PPM](/media/unreal/technical-artist-guide/effect-layers/iterative/iterative-context.png)
+<figure class="aio-ui-highres"><img src="/media/unreal/technical-artist-guide/effect-layers/iterative/iterative-context.png" alt="Iterative context options of a PPM" /></figure>
 
 ### Iterative Material Properties
 

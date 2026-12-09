@@ -14,7 +14,7 @@ When selecting a FlairStyle actor either using the `PARAM` shelf button or norma
 
 As an artist, you will mainly work with the _Parameters_. However, it is important to know that the parameters available have been exposed by the _Effect Layers_ within the style.
 
-<figure>
+<figure class="aio-ui-highres">
 <img src="/media/unreal/artist-guide/style-actor/flair-category.png" alt="The Flair category in the Details panel of a FlairStyle actor" />
 <figcaption>The Details panel of a FlairStyle actor. Clicking on <code>Style</code> will open the <a href="/unreal/artist-guide/style-presets/">style presets</a>.</figcaption>
 </figure>
@@ -29,7 +29,7 @@ Each parameter has:
 - A **slider or input** appropriate to its type (number, color, texture) (3)
 - A **reset button** that appears when the value differs from the default (4)
 
-![Parameters of a FlairStyle actor](/media/unreal/artist-guide/style-actor/parameters.png)
+<figure class="aio-ui-highres"><img src="/media/unreal/artist-guide/style-actor/parameters.png" alt="Parameters of a FlairStyle actor" /></figure>
 
 Feel free to change the parameters within your style to your liking!
 
@@ -67,7 +67,7 @@ Effect layers are the building blocks of your look. Each layer is a reusable **d
 2. In the **Details panel**, find **Flair→Effect Layers**
 3. Click **+** to add an element
 
-   ![Adding an effect layer element](/media/unreal/artist-guide/style-actor/add-layer.png)
+   <figure class="aio-ui-highres"><img src="/media/unreal/artist-guide/style-actor/add-layer.png" alt="Adding an effect layer element" /></figure>
 
 4. Pick an existing `FlairEffectLayer` asset from the dropdown
    1. If the layer needs other layers, Flair adds them above it automatically.

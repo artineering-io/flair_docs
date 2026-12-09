@@ -12,11 +12,11 @@ You can animate a Flair Style's parameters over time with Unreal's Sequencer so 
    - Click and drag the desired Flair Style actor from the outliner to the sequencer panel.
    - Click `+ Add` in Sequencer, go to `Add Actor Track` and select the desired Flair Style actor.
 
-     ![Adding an actor track for a Flair Style](/media/unreal/artist-guide/sequencer/add-actor-track.png)
+     <figure class="aio-ui-highres"><img src="/media/unreal/artist-guide/sequencer/add-actor-track.png" alt="Adding an actor track for a Flair Style" /></figure>
 
 2. On the style's binding, click **+ Track** and choose **Flair Parameters**.
 
-   ![The Flair Parameters track](/media/unreal/artist-guide/sequencer/flair-parameters-track.png)
+   <figure class="aio-ui-highres"><img src="/media/unreal/artist-guide/sequencer/flair-parameters-track.png" alt="The Flair Parameters track" /></figure>
 
 3. Pick the parameter you want to animate. Parameters are organized into the same **groups and order** you see in the Details panel, so they're easy to find.
 4. A track is added with a starting key at the current playhead position.

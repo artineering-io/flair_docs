@@ -15,7 +15,7 @@ To begin your style authoring journey, make sure to load the `_base` preset and 
 2. In the **Details panel**, find **Flair→Effect Layers**
 3. Click **+** to add an element
 
-   ![Adding an effect layer to a FlairStyle actor](/media/unreal/technical-artist-guide/add-layer.png)
+   <figure class="aio-ui-highres"><img src="/media/unreal/technical-artist-guide/add-layer.png" alt="Adding an effect layer to a FlairStyle actor" /></figure>
 
 4. Pick an existing `FlairEffectLayer` asset from the dropdown, for example:
    1. Flair_Beauty
@@ -24,7 +24,7 @@ To begin your style authoring journey, make sure to load the `_base` preset and 
 
 By adding these three effect layers, Flair has spawned two custom scene textures `Flair_Ctrl_Edge` and `Flair_Offset_Threshold` and all the post-process materials defined by these layers, as it can be seen in the _User Scene Texture Debug_ display.
 
-![The User Scene Texture Debug display](/media/unreal/technical-artist-guide/mix-and-match/ust-debug.png)
+<figure class="aio-ui-highres"><img src="/media/unreal/technical-artist-guide/mix-and-match/ust-debug.png" alt="The User Scene Texture Debug display" /></figure>
 
 :::tip
 You can toggle the User Scene Texture Debug display with the following CVAR: `r.PostProcessing.UserSceneTextureDebug`. The default is to show the trace when there are errors or unused inputs.
@@ -44,6 +44,6 @@ Feel free to add other effect layers like `Flair_AO`, `Flair_Canvas` + `Flair_Ca
 
 Keep in mind that the order of effect layers matters as effects are computed from top to bottom. You can reorder each layer by dragging them on the left side, and the right arrow can help to _Insert_, _Delete_, or _Duplicate_ an Effect Layer.
 
-![Reordering effect layers](/media/unreal/technical-artist-guide/mix-and-match/reorder.png)
+<figure class="aio-ui-highres"><img src="/media/unreal/technical-artist-guide/mix-and-match/reorder.png" alt="Reordering effect layers" /></figure>
 
 You just created your own lines style! You can use all of the existing Flair effect layers to compose a style, but you can go beyond when you [create a Flair Effect Layer](/unreal/technical-artist-guide/effect-layers/create/) yourself.

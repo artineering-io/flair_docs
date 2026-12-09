@@ -7,7 +7,7 @@ sidebar:
 
 The _NoiseFX_ tool simplifies the procedural control of effects on selected objects. It lives in the **Flair FX** window, opened by clicking on the `NFX` shelf icon.
 
-<figure>
+<figure class="aio-ui-highres">
 <img src="/media/unreal/artist-guide/noisefx/window.png" alt="The NoiseFX tool in Unreal Engine" />
 <figcaption>NoiseFX of the Lines style</figcaption>
 </figure>
@@ -63,7 +63,7 @@ Modifying noise is simple, select the object with the materials that you wish to
 
 The NoiseFX tool abstracts various material parameters and simplifies the toggling and modifying thereof in the Material Details panel.
 
-![NoiseFX parameters in the Material Details panel](/media/unreal/artist-guide/noisefx/material-details.png)
+<figure class="aio-ui-highres"><img src="/media/unreal/artist-guide/noisefx/material-details.png" alt="NoiseFX parameters in the Material Details panel" /></figure>
 
 The parameters are found within each material when opening the `~ Flair FX` group in the Material Details.
 
