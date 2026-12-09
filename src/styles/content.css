@@ -1,436 +1,458 @@
 /* Content classes used by pages migrated from the old docs site (docs.artineering.io). */
 
-/* Generic figure rules skip components marked not-content (as Starlight's own content styles do),
-   so home-page blocks and future components style their figures themselves. */
-.sl-markdown-content figure:not(:where(.not-content *)) {
-	margin-inline: auto;
-}
-.sl-markdown-content figure img:not(:where(.not-content *)),
-.sl-markdown-content figure video:not(:where(.not-content *)) {
-	display: block;
-	margin-inline: auto;
-	max-width: 100%;
-	height: auto;
-}
-/* Starlight spaces a block only when it follows another element, so a figure placed after a list item's
-   plain text (the steps on the Uninstall and Installation pages) would touch that text. */
-.sl-markdown-content li > figure:not(:where(.not-content *)) {
-	margin-top: 1rem;
-}
-.sl-markdown-content figcaption:not(:where(.not-content *)) {
-	/* Starlight's sibling gap (1rem) would push the caption away from its image. */
-	margin-top: 0.25rem;
-	font-size: var(--sl-text-sm);
-	font-style: italic;
-	text-align: center;
-	color: var(--sl-color-gray-3);
-}
-.sl-markdown-content figure.aio-ui img,
-.sl-markdown-content figure.aio-ui-highres img {
-	border-radius: 5px;
-}
-.sl-markdown-content figure.aio-ui-highres img {
-	max-width: 100%;
-	height: auto;
-}
-.sl-markdown-content figure.aio-window img {
-	box-shadow: 0 4px 20px -5px rgb(0 0 0 / 0.5);
-}
-.sl-markdown-content figure.aio-ui-mac img {
-	border-radius: 30px;
-}
+.sl-markdown-content {
+	/* Generic figure rules skip components marked not-content (as Starlight's own content styles do),
+	   so home-page blocks and future components style their figures themselves. */
+	figure:not(:where(.not-content *)) {
+		margin-inline: auto;
+	}
+	figure img:not(:where(.not-content *)),
+	figure video:not(:where(.not-content *)) {
+		display: block;
+		margin-inline: auto;
+		max-width: 100%;
+		height: auto;
+	}
+	/* Starlight spaces a block only when it follows another element, so a figure placed after a list item's
+	   plain text (the steps on the Uninstall and Installation pages) would touch that text. */
+	li > figure:not(:where(.not-content *)) {
+		margin-top: 1rem;
+	}
+	figcaption:not(:where(.not-content *)) {
+		/* Starlight's sibling gap (1rem) would push the caption away from its image. */
+		margin-top: 0.25rem;
+		font-size: var(--sl-text-sm);
+		font-style: italic;
+		text-align: center;
+		color: var(--sl-color-gray-3);
+	}
+	figure {
+		&.aio-ui img,
+		&.aio-ui-highres img {
+			border-radius: 5px;
+		}
+		&.aio-ui-highres img {
+			max-width: 100%;
+			height: auto;
+		}
+		&.aio-window img {
+			box-shadow: 0 4px 20px -5px rgb(0 0 0 / 0.5);
+		}
+		&.aio-ui-mac img {
+			border-radius: 30px;
+		}
+	}
 
-/* Tables span the content width where there's room. Starlight shrinks them to their content so they
-   can scroll sideways, which is still what happens on phones. */
-@media (min-width: 50rem) {
-	.sl-markdown-content table:not(:where(.not-content *)) {
-		display: table;
+	/* Tables span the content width where there's room. Starlight shrinks them to their content so they
+	   can scroll sideways, which is still what happens on phones. */
+	table:not(:where(.not-content *)) {
+		@media (min-width: 50rem) {
+			display: table;
+			width: 100%;
+		}
+	}
+
+	/* Side-by-side figures and videos. */
+	.d-flex {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 1rem;
+		justify-content: space-around;
+
+		> * {
+			flex: 1 1 280px;
+			margin-top: 0;
+		}
+		/* Images with a fixed height keep their proportions instead of stretching to the row. */
+		> img[style^="height"] {
+			flex: 0 1 auto;
+		}
+		&.bottom {
+			align-items: flex-end;
+		}
+	}
+
+	.float-right {
+		@media (min-width: 50rem) {
+			float: right;
+			margin-inline-start: 1rem;
+			max-width: 50%;
+			margin-bottom: 1rem;
+		}
+	}
+	.float-left {
+		@media (min-width: 50rem) {
+			float: left;
+			margin-inline-end: 1rem;
+		}
+	}
+
+	/* An icon beside its text, centered vertically on the text; icons share one column width so the text lines up. */
+	.icon-row {
+		display: flex;
+		align-items: center;
+		gap: 1rem;
+
+		figure {
+			flex: none;
+			display: flex;
+			justify-content: center;
+			width: 64px;
+			margin: 0;
+		}
+		img {
+			max-height: 32px;
+		}
+		p {
+			margin: 0;
+		}
+	}
+
+	/* A callout starts below any floated figure, so it keeps its full width. */
+	.starlight-aside {
+		clear: both;
+	}
+
+	.video-embed iframe {
 		width: 100%;
+		aspect-ratio: 16 / 9;
+		border: 0;
+	}
+
+	.release-log video {
+		max-height: 300px;
+	}
+
+	/* "New in Flair 1.2" and "Art-directable" markers next to headings. The tags sit at the right end of the
+	   heading line above them, as on the old site. The pull-up is half the heading line plus half the tag.
+	   On narrow screens a long heading would run under them, so there they stay on their own line below it. */
+	.new-label,
+	.pill-link {
+		display: inline-block;
+		padding: 0.1em 0.6em;
+		border-radius: 1em;
+		font-size: var(--sl-text-xs);
+		text-transform: uppercase;
+		text-decoration: none;
+		margin-top: 0.5rem;
+
+		@media (min-width: 30rem) {
+			float: right;
+			margin-top: -1.7rem;
+		}
+	}
+	.new-label {
+		background-color: var(--sl-color-green-low);
+		color: var(--sl-color-green-high);
+		display: table; /* Its own line, with the text starting below it. */
+
+		/* The old site prefixed the version with "New: ". */
+		&::before {
+			content: "New: ";
+		}
+	}
+	.pill-link {
+		background-color: var(--sl-color-accent-low);
+		color: var(--sl-color-accent-high);
+
+		/* Starlight skips its gap after a link, so the block after the tag gets it back. */
+		+ * {
+			margin-top: 1rem;
+		}
+	}
+	@media (min-width: 30rem) {
+		/* Inside a paragraph (tag line followed by text), the paragraph's own top gap has to be pulled up as well. */
+		p > .new-label:first-child {
+			margin-top: -2.7rem;
+		}
+		/* First in the page, there's no heading above it in this panel; pulling it up would cross the hairline. */
+		> p:first-child > .new-label:first-child {
+			margin-top: 0;
+		}
+	}
+
+	/* FAQ entries. */
+	details summary {
+		font-weight: 600;
+		cursor: pointer;
+	}
+
+	/* Maya API command flags: name, type and mode in one row. */
+	.maya-api-flag {
+		display: flex;
+		justify-content: space-between;
+		gap: 0.5rem;
+		padding: 0.2rem 0.4rem;
+		background-color: var(--sl-color-gray-6);
+		margin-top: 0.6rem;
+
+		&.api-header {
+			background-color: var(--sl-color-gray-5);
+			font-weight: 600;
+		}
+		> * {
+			margin: 0;
+		}
+		.sl-heading-wrapper,
+		.flag-title {
+			min-width: 60%;
+		}
+		p {
+			width: 120px;
+			padding-inline-start: 0.4rem;
+			border-inline-start: 3px solid var(--sl-color-bg);
+		}
+	}
+	.api-cmds {
+		.maya-api-flag {
+			font-size: 0.85rem;
+
+			h4 {
+				font-size: 0.85rem; /* Not em: Starlight sizes the heading wrapper, which em would follow. */
+				line-height: 1.5;
+			}
+			p:first-of-type {
+				font-style: italic;
+			}
+			p:last-of-type {
+				font-weight: 600;
+			}
+			&.api-header {
+				margin-bottom: -0.6rem;
+			}
+		}
+		/* A flag's description, below its row. */
+		> :is(p, ul, blockquote) {
+			font-size: 0.8rem;
+			margin-block: 0.2rem;
+			margin-inline-start: 1.5rem;
+		}
+	}
+
+	/* The Python API pages: "module" and "function" labels in headings, as small badges. */
+	.api {
+		kbd {
+			font-size: 0.7rem;
+			padding: 4px;
+			border-radius: 5px;
+			font-family: var(--__sl-font);
+		}
+		h1 kbd {
+			background-color: var(--sl-color-blue-low);
+			color: var(--sl-color-blue-high);
+		}
+		h2 kbd {
+			background-color: var(--sl-color-orange-low);
+			color: var(--sl-color-orange-high);
+		}
+		h3 kbd {
+			background-color: var(--sl-color-green-low);
+			color: var(--sl-color-green-high);
+		}
+		/* The module and function names in those headings, smaller than the heading text. */
+		:is(h1, h2, h3) code {
+			font-size: 0.65em;
+		}
+	}
+
+	/* Before/after sliders (public/scripts/before-after.js). Side by side until the script runs. */
+	.before-after {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+
+		> img {
+			flex: 1 1 280px;
+			min-width: 0;
+			margin: 0;
+		}
+		&.is-ready {
+			--position: 50%;
+			position: relative;
+			display: block;
+			overflow: hidden;
+			line-height: 0;
+			user-select: none;
+
+			> img {
+				display: block;
+				width: 100%;
+				max-width: none;
+			}
+			/* The before image sits on top of the after image and is cut off at the handle. */
+			> img:first-of-type {
+				position: absolute;
+				inset: 0;
+				height: 100%;
+				object-fit: cover;
+				clip-path: inset(0 calc(100% - var(--position)) 0 0);
+			}
+		}
+		input[type='range'] {
+			position: absolute;
+			inset: 0;
+			width: 100%;
+			height: 100%;
+			margin: 0;
+			opacity: 0;
+			cursor: ew-resize;
+
+			&:focus-visible ~ .before-after__handle::after {
+				outline: 2px solid var(--sl-color-accent-high);
+				outline-offset: 2px;
+			}
+		}
+		&:hover .before-after__label {
+			opacity: 1;
+		}
+	}
+	.before-after__handle {
+		position: absolute;
+		top: 0;
+		bottom: 0;
+		left: var(--position);
+		width: 3px;
+		transform: translateX(-50%);
+		background: white;
+		box-shadow: 0 0 6px rgb(0 0 0 / 0.5);
+		pointer-events: none;
+
+		&::after {
+			/* Small triangles: ◀ ▶ have emoji forms that Windows draws as blue buttons. */
+			content: '◂ ▸';
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			transform: translate(-50%, -50%);
+			padding: 0.5rem 0.4rem;
+			border: 3px solid white;
+			border-radius: 999px;
+			background: rgb(0 0 0 / 0.35);
+			color: white;
+			font-size: 1rem;
+			line-height: 1;
+			white-space: nowrap;
+		}
+	}
+	.before-after__label {
+		position: absolute;
+		top: 50%;
+		transform: translateY(-50%);
+		padding: 0.4rem 0.6rem;
+		border-radius: 3px;
+		background: rgb(0 0 0 / 0.5);
+		color: white;
+		font-size: var(--sl-text-xs);
+		line-height: 1.2;
+		text-transform: uppercase;
+		letter-spacing: 0.05em;
+		pointer-events: none;
+		opacity: 0;
+		transition: opacity 0.2s;
+	}
+	.before-after__label--start {
+		left: 0.75rem;
+	}
+	.before-after__label--end {
+		right: 0.75rem;
+	}
+
+	/* Small UI icons at the start of a list item (Unreal NoiseFX buttons). */
+	img.inline-icon {
+		display: inline;
+		height: 1.75rem;
+		width: auto;
+		margin: 0 0.4rem 0 0;
+		vertical-align: middle;
+	}
+
+	/* The dark "Back to ... Features" button at the top of each style page. */
+	.aio-btn {
+		display: block;
+		margin-top: 1rem;
+		padding: 0.5rem 1rem;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 5px;
+		background-color: var(--sl-color-black);
+		color: var(--sl-color-white);
+		font-weight: 600;
+		text-align: center;
+		text-decoration: none;
+		box-shadow: 0 1px 2px rgb(0 0 0 / 0.12), 0 3px 10px rgb(0 0 0 / 0.08);
+		transition: 0.2s;
+
+		&:hover {
+			background-color: var(--sl-color-white);
+			color: var(--sl-color-black);
+		}
 	}
 }
 
-/* Side-by-side figures and videos. */
-.sl-markdown-content .d-flex {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 1rem;
-	justify-content: space-around;
-}
-.sl-markdown-content .d-flex > * {
-	flex: 1 1 280px;
-	margin-top: 0;
-}
-/* Images with a fixed height keep their proportions instead of stretching to the row. */
-.sl-markdown-content .d-flex > img[style^="height"] {
-	flex: 0 1 auto;
-}
-.sl-markdown-content .d-flex.bottom {
-	align-items: flex-end;
-}
-
-@media (min-width: 50rem) {
-	.sl-markdown-content .float-right {
-		float: right;
-		margin-inline-start: 1rem;
-		max-width: 50%;
-		margin-bottom: 1rem;
+/* Mermaid diagrams */
+.sl-markdown-content {
+	/* Subgraph titles sit tight against the box's top border; move them down without resizing the box */
+	.cluster-label {
+		foreignObject {
+			overflow: visible;
+		}
+		.nodeLabel {
+			position: relative;
+			top: 10px;
+		}
 	}
-	.sl-markdown-content .float-left {
-		float: left;
-		margin-inline-end: 1rem;
+
+	/* Connector labels: more room around the text, centred on the arrow */
+	.edgeLabel {
+		foreignObject {
+			overflow: visible;
+		}
+		.labelBkg {
+			padding: 3px 8px;
+			position: relative;
+			left: -8px;
+			top: -3px;
+			border-radius: 4px;
+			/* Solid, in the diagram's own background, so the arrow doesn't show through and no gray box appears on top of it */
+			background: color-mix(in srgb, var(--sl-color-bg), black 2%) !important;
+
+			/* The text inside paints its own gray, which would sit on top of the label background */
+			span,
+			p {
+				background: transparent !important;
+			}
+		}
 	}
-}
-
-/* An icon beside its text, centered vertically on the text; icons share one column width so the text lines up. */
-.sl-markdown-content .icon-row {
-	display: flex;
-	align-items: center;
-	gap: 1rem;
-}
-.sl-markdown-content .icon-row figure {
-	flex: none;
-	display: flex;
-	justify-content: center;
-	width: 64px;
-	margin: 0;
-}
-.sl-markdown-content .icon-row img {
-	max-height: 32px;
-}
-.sl-markdown-content .icon-row p {
-	margin: 0;
-}
-
-/* A callout starts below any floated figure, so it keeps its full width. */
-.sl-markdown-content .starlight-aside {
-	clear: both;
-}
-
-.sl-markdown-content .video-embed iframe {
-	width: 100%;
-	aspect-ratio: 16 / 9;
-	border: 0;
-}
-
-.sl-markdown-content .release-log video {
-	max-height: 300px;
-}
-
-/* "New in Flair 1.2" and "Art-directable" markers next to headings. */
-.sl-markdown-content .new-label,
-.sl-markdown-content .pill-link {
-	display: inline-block;
-	padding: 0.1em 0.6em;
-	border-radius: 1em;
-	font-size: var(--sl-text-xs);
-	text-transform: uppercase;
-	text-decoration: none;
-}
-.sl-markdown-content .new-label {
-	background-color: var(--sl-color-green-low);
-	color: var(--sl-color-green-high);
-}
-.sl-markdown-content .pill-link {
-	background-color: var(--sl-color-accent-low);
-	color: var(--sl-color-accent-high);
-}
-/* The "Art-directable" and "Flair 1.2" tags sit at the right end of the heading line above it, as on the old site. The
-   pull-up is half the heading line plus half the tag. On narrow screens a long heading would run under
-   it, so there it stays on its own line below the heading. */
-.sl-markdown-content .pill-link,
-.sl-markdown-content .new-label {
-	margin-top: 0.5rem;
-}
-.sl-markdown-content .new-label {
-	display: table; /* Its own line, with the text starting below it. */
-}
-@media (min-width: 30rem) {
-	.sl-markdown-content .pill-link,
-	.sl-markdown-content .new-label {
-		float: right;
-		margin-top: -1.7rem;
-	}
-}
-/* The old site prefixed the version with "New: ". */
-.sl-markdown-content .new-label::before {
-	content: "New: ";
-}
-@media (min-width: 30rem) {
-	/* Inside a paragraph (tag line followed by text), the paragraph's own top gap has to be pulled up as well. */
-	.sl-markdown-content p > .new-label:first-child {
-		margin-top: -2.7rem;
-	}
-	/* First in the page, there's no heading above it in this panel; pulling it up would cross the hairline. */
-	.sl-markdown-content > p:first-child > .new-label:first-child {
-		margin-top: 0;
-	}
-}
-/* Starlight skips its gap after a link, so the block after the tag gets it back. */
-.sl-markdown-content .pill-link + * {
-	margin-top: 1rem;
-}
-
-/* FAQ entries. */
-.sl-markdown-content details summary {
-	font-weight: 600;
-	cursor: pointer;
-}
-
-/* Maya API command flags: name, type and mode in one row. */
-.sl-markdown-content .maya-api-flag {
-	display: flex;
-	justify-content: space-between;
-	gap: 0.5rem;
-	padding: 0.2rem 0.4rem;
-	background-color: var(--sl-color-gray-6);
-	margin-top: 0.6rem;
-}
-.sl-markdown-content .maya-api-flag.api-header {
-	background-color: var(--sl-color-gray-5);
-	font-weight: 600;
-}
-.sl-markdown-content .maya-api-flag > * {
-	margin: 0;
-}
-.sl-markdown-content .maya-api-flag .sl-heading-wrapper,
-.sl-markdown-content .maya-api-flag .flag-title {
-	min-width: 60%;
-}
-.sl-markdown-content .maya-api-flag p {
-	width: 120px;
-	padding-inline-start: 0.4rem;
-	border-inline-start: 3px solid var(--sl-color-bg);
-}
-.sl-markdown-content .api-cmds .maya-api-flag {
-	font-size: 0.85rem;
-}
-.sl-markdown-content .api-cmds .maya-api-flag h4 {
-	font-size: 0.85rem; /* Not em: Starlight sizes the heading wrapper, which em would follow. */
-	line-height: 1.5;
-}
-.sl-markdown-content .api-cmds .maya-api-flag p:first-of-type {
-	font-style: italic;
-}
-.sl-markdown-content .api-cmds .maya-api-flag p:last-of-type {
-	font-weight: 600;
-}
-.sl-markdown-content .api-cmds .maya-api-flag.api-header {
-	margin-bottom: -0.6rem;
-}
-/* A flag's description, below its row. */
-.sl-markdown-content .api-cmds > :is(p, ul, blockquote) {
-	font-size: 0.8rem;
-	margin-block: 0.2rem;
-	margin-inline-start: 1.5rem;
-}
-
-/* The Python API pages: "module" and "function" labels in headings, as small badges. */
-.sl-markdown-content .api kbd {
-	font-size: 0.7rem;
-	padding: 4px;
-	border-radius: 5px;
-	font-family: var(--__sl-font);
-}
-.sl-markdown-content .api h1 kbd {
-	background-color: var(--sl-color-blue-low);
-	color: var(--sl-color-blue-high);
-}
-.sl-markdown-content .api h2 kbd {
-	background-color: var(--sl-color-orange-low);
-	color: var(--sl-color-orange-high);
-}
-.sl-markdown-content .api h3 kbd {
-	background-color: var(--sl-color-green-low);
-	color: var(--sl-color-green-high);
-}
-
-/* The module and function names in those headings, smaller than the heading text. */
-.sl-markdown-content .api :is(h1, h2, h3) code {
-	font-size: 0.65em;
-}
-
-/* Before/after sliders (public/scripts/before-after.js). Side by side until the script runs. */
-.sl-markdown-content .before-after {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 0.5rem;
-}
-.sl-markdown-content .before-after > img {
-	flex: 1 1 280px;
-	min-width: 0;
-	margin: 0;
-}
-.sl-markdown-content .before-after.is-ready {
-	--position: 50%;
-	position: relative;
-	display: block;
-	overflow: hidden;
-	line-height: 0;
-	user-select: none;
-}
-.sl-markdown-content .before-after.is-ready > img {
-	display: block;
-	width: 100%;
-	max-width: none;
-}
-/* The before image sits on top of the after image and is cut off at the handle. */
-.sl-markdown-content .before-after.is-ready > img:first-of-type {
-	position: absolute;
-	inset: 0;
-	height: 100%;
-	object-fit: cover;
-	clip-path: inset(0 calc(100% - var(--position)) 0 0);
-}
-.sl-markdown-content .before-after input[type='range'] {
-	position: absolute;
-	inset: 0;
-	width: 100%;
-	height: 100%;
-	margin: 0;
-	opacity: 0;
-	cursor: ew-resize;
-}
-.sl-markdown-content .before-after__handle {
-	position: absolute;
-	top: 0;
-	bottom: 0;
-	left: var(--position);
-	width: 3px;
-	transform: translateX(-50%);
-	background: white;
-	box-shadow: 0 0 6px rgb(0 0 0 / 0.5);
-	pointer-events: none;
-}
-.sl-markdown-content .before-after__handle::after {
-	/* Small triangles: ◀ ▶ have emoji forms that Windows draws as blue buttons. */
-	content: '◂ ▸';
-	position: absolute;
-	top: 50%;
-	left: 50%;
-	transform: translate(-50%, -50%);
-	padding: 0.5rem 0.4rem;
-	border: 3px solid white;
-	border-radius: 999px;
-	background: rgb(0 0 0 / 0.35);
-	color: white;
-	font-size: 1rem;
-	line-height: 1;
-	white-space: nowrap;
-}
-.sl-markdown-content .before-after input[type='range']:focus-visible ~ .before-after__handle::after {
-	outline: 2px solid var(--sl-color-accent-high);
-	outline-offset: 2px;
-}
-.sl-markdown-content .before-after__label {
-	position: absolute;
-	top: 50%;
-	transform: translateY(-50%);
-	padding: 0.4rem 0.6rem;
-	border-radius: 3px;
-	background: rgb(0 0 0 / 0.5);
-	color: white;
-	font-size: var(--sl-text-xs);
-	line-height: 1.2;
-	text-transform: uppercase;
-	letter-spacing: 0.05em;
-	pointer-events: none;
-	opacity: 0;
-	transition: opacity 0.2s;
-}
-.sl-markdown-content .before-after:hover .before-after__label {
-	opacity: 1;
-}
-.sl-markdown-content .before-after__label--start {
-	left: 0.75rem;
-}
-.sl-markdown-content .before-after__label--end {
-	right: 0.75rem;
-}
-
-/* Small UI icons at the start of a list item (Unreal NoiseFX buttons). */
-.sl-markdown-content img.inline-icon {
-	display: inline;
-	height: 1.75rem;
-	width: auto;
-	margin: 0 0.4rem 0 0;
-	vertical-align: middle;
-}
-
-/* The dark "Back to ... Features" button at the top of each style page. */
-.sl-markdown-content .aio-btn {
-	display: block;
-	margin-top: 1rem;
-	padding: 0.5rem 1rem;
-	border: 1px solid var(--sl-color-gray-5);
-	border-radius: 5px;
-	background-color: var(--sl-color-black);
-	color: var(--sl-color-white);
-	font-weight: 600;
-	text-align: center;
-	text-decoration: none;
-	box-shadow: 0 1px 2px rgb(0 0 0 / 0.12), 0 3px 10px rgb(0 0 0 / 0.08);
-	transition: 0.2s;
-}
-.sl-markdown-content .aio-btn:hover {
-	background-color: var(--sl-color-white);
-	color: var(--sl-color-black);
-}
-
-/* Mermaid subgraph titles sit tight against the box's top border; move them down without resizing the box */
-.sl-markdown-content .cluster-label foreignObject {
-	overflow: visible;
-}
-.sl-markdown-content .cluster-label .nodeLabel {
-	position: relative;
-	top: 10px;
-}
-
-/* Mermaid connector labels: more room around the text, centred on the arrow */
-.sl-markdown-content .edgeLabel foreignObject {
-	overflow: visible;
-}
-.sl-markdown-content .edgeLabel .labelBkg {
-	padding: 3px 8px;
-	position: relative;
-	left: -8px;
-	top: -3px;
-	border-radius: 4px;
-	/* Solid, in the diagram's own background, so the arrow doesn't show through and no gray box appears on top of it */
-	background: color-mix(in srgb, var(--sl-color-bg), black 2%) !important;
 }
 :root[data-theme='dark'] .sl-markdown-content .edgeLabel .labelBkg {
 	background: color-mix(in srgb, var(--sl-color-bg), white 2%) !important;
 }
-/* The text inside paints its own gray, which would sit on top of the label background */
-.sl-markdown-content .edgeLabel .labelBkg span,
-.sl-markdown-content .edgeLabel .labelBkg p {
-	background: transparent !important;
-}
 
 /* Light theme: boxes are a soft teal, the Flair Style Actor box takes the Flair blue and nodes a light blue-gray */
-:root[data-theme='light'] .sl-markdown-content g.cluster path:nth-of-type(1) {
-	stroke: hsl(185, 22%, 95%);
-}
-:root[data-theme='light'] .sl-markdown-content g.cluster path:nth-of-type(2) {
-	stroke: hsl(185, 22%, 66%);
-}
-:root[data-theme='light'] .sl-markdown-content g.cluster[id$='-FS'] path:nth-of-type(1) {
-	stroke: var(--sl-color-accent-low);
-}
-:root[data-theme='light'] .sl-markdown-content g.cluster[id$='-FS'] path:nth-of-type(2) {
-	stroke: var(--sl-color-accent);
-}
-:root[data-theme='light'] .sl-markdown-content .rough-node path:nth-of-type(1) {
-	stroke: hsl(210, 25%, 92%);
-}
-:root[data-theme='light'] .sl-markdown-content .rough-node path:nth-of-type(2) {
-	stroke: hsl(210, 15%, 62%);
+:root[data-theme='light'] .sl-markdown-content {
+	g.cluster {
+		path:nth-of-type(1) {
+			stroke: hsl(185, 22%, 95%);
+		}
+		path:nth-of-type(2) {
+			stroke: hsl(185, 22%, 66%);
+		}
+	}
+	.rough-node {
+		path:nth-of-type(1) {
+			stroke: hsl(210, 25%, 92%);
+		}
+		path:nth-of-type(2) {
+			stroke: hsl(210, 15%, 62%);
+		}
+	}
 }
 
-/* Dark theme: the Flair Style Actor box takes a deep Flair blue */
-:root[data-theme='dark'] .sl-markdown-content g.cluster[id$='-FS'] path:nth-of-type(1) {
-	stroke: var(--sl-color-accent-low);
-}
-:root[data-theme='dark'] .sl-markdown-content g.cluster[id$='-FS'] path:nth-of-type(2) {
-	stroke: var(--sl-color-accent);
+/* Both themes: the Flair Style Actor box takes the Flair blue (a deep one in dark) */
+:root[data-theme] .sl-markdown-content g.cluster[id$='-FS'] {
+	path:nth-of-type(1) {
+		stroke: var(--sl-color-accent-low);
+	}
+	path:nth-of-type(2) {
+		stroke: var(--sl-color-accent);
+	}
 }

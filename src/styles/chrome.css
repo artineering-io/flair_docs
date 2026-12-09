@@ -32,10 +32,11 @@
 	--sl-color-asides-text-accent: hsl(190, 60%, 70%);
 	--sl-color-asides-border: #007493;
 	background-color: hsl(193, 60%, 14%);
-}
-:root[data-theme='light'] .starlight-aside--tip {
-	--sl-color-asides-text-accent: hsl(193, 100%, 22%);
-	background-color: hsl(193, 60%, 90%);
+
+	:root[data-theme='light'] & {
+		--sl-color-asides-text-accent: hsl(193, 100%, 22%);
+		background-color: hsl(193, 60%, 90%);
+	}
 }
 
 header.header {
@@ -52,33 +53,37 @@ site-search button[data-open-modal] {
 }
 .sidebar-content {
 	font-size: 0.875rem;
-}
-.sidebar-content a {
-	border-radius: 6px;
-	padding-block: 0.3rem;
-}
-.sidebar-content a:hover {
-	color: var(--sl-color-white);
-	background: var(--sl-color-gray-6);
-}
-/* A tinted row with an accent bar instead of Starlight's solid accent fill, which shouts. */
-.sidebar-content a[aria-current='page'],
-.sidebar-content a[aria-current='page']:hover {
-	background: var(--sl-color-accent-low);
-	color: var(--sl-color-accent-high);
-	font-weight: 700;
-	box-shadow: inset 2px 0 0 var(--sl-color-accent);
-}
-:root[data-theme='light'] .sidebar-content a[aria-current='page'] {
-	color: var(--sl-color-accent);
-}
-.sidebar-content .large {
-	font-size: 0.9rem;
-	font-weight: 700;
-	color: var(--sl-color-white);
-}
-.sidebar-content summary {
-	border-radius: 6px;
+
+	a {
+		border-radius: 6px;
+		padding-block: 0.3rem;
+
+		&:hover {
+			color: var(--sl-color-white);
+			background: var(--sl-color-gray-6);
+		}
+		/* A tinted row with an accent bar instead of Starlight's solid accent fill, which shouts. */
+		&[aria-current='page'],
+		&[aria-current='page']:hover {
+			background: var(--sl-color-accent-low);
+			color: var(--sl-color-accent-high);
+			font-weight: 700;
+			box-shadow: inset 2px 0 0 var(--sl-color-accent);
+		}
+		&[aria-current='page'] {
+			:root[data-theme='light'] & {
+				color: var(--sl-color-accent);
+			}
+		}
+	}
+	.large {
+		font-size: 0.9rem;
+		font-weight: 700;
+		color: var(--sl-color-white);
+	}
+	summary {
+		border-radius: 6px;
+	}
 }
 
 /* "On this page": a small label and quieter links, so it reads as navigation rather than content. */
@@ -91,13 +96,15 @@ site-search button[data-open-modal] {
 starlight-toc a {
 	font-size: 0.82rem;
 	color: var(--sl-color-gray-3);
-}
-starlight-toc a[aria-current='true'] {
-	color: var(--sl-color-accent-high);
-	font-weight: 700;
-}
-:root[data-theme='light'] starlight-toc a[aria-current='true'] {
-	color: var(--sl-color-accent);
+
+	&[aria-current='true'] {
+		color: var(--sl-color-accent-high);
+		font-weight: 700;
+
+		:root[data-theme='light'] & {
+			color: var(--sl-color-accent);
+		}
+	}
 }
 
 /* Starlight grows the right column with the window; pin it to the sidebar width and give the
@@ -126,25 +133,32 @@ main {
 	min-height: calc(100vh - var(--sl-nav-height) - var(--sl-mobile-toc-height));
 	/* Starlight pads the bottom by 3vh through this variable; the panel below sets the spacing instead. */
 	--sl-main-pad: 0;
-}
-main > .content-panel:last-child {
-	flex-grow: 1;
-	display: flex;
-	flex-direction: column;
-	/* Lines "Last updated" up with "Thanks for using Flair", which the sidebar keeps its 1rem gap
-	   plus a 1px spacer above the bottom edge. */
-	padding-bottom: calc(1rem + 1px);
-}
-main > .content-panel:last-child > .sl-container {
-	flex-grow: 1;
-	display: flex;
-	flex-direction: column;
-	/* A flex item with auto side margins shrinks to its content; keep it full width. */
-	width: 100%;
-}
-main > .content-panel:last-child footer {
-	margin-top: auto;
-	gap: 1.25rem;
+
+	> .content-panel:last-child {
+		flex-grow: 1;
+		display: flex;
+		flex-direction: column;
+		/* Lines "Last updated" up with "Thanks for using Flair", which the sidebar keeps its 1rem gap
+		   plus a 1px spacer above the bottom edge. */
+		padding-bottom: calc(1rem + 1px);
+
+		> .sl-container {
+			flex-grow: 1;
+			display: flex;
+			flex-direction: column;
+			/* A flex item with auto side margins shrinks to its content; keep it full width. */
+			width: 100%;
+		}
+		footer {
+			margin-top: auto;
+			gap: 1.25rem;
+
+			/* "Last updated" is metadata, like "Thanks for using Flair", so it gets the same size. */
+			.meta {
+				font-size: 0.8rem;
+			}
+		}
+	}
 }
 /* Prev/next links: quiet text below a hairline, above the "Last updated" line. */
 .pagination-links {
@@ -156,30 +170,28 @@ main > .content-panel:last-child footer {
 	padding-top: 1rem;
 	border-top: 1px solid var(--sl-color-hairline);
 	font-size: var(--sl-text-sm);
-}
-.pagination-links a {
-	flex: 0 1 auto;
-	width: auto;
-	padding: 0;
-	border: 0;
-	box-shadow: none;
-	color: var(--sl-color-gray-3);
-}
-.pagination-links a:hover {
-	color: var(--sl-color-white);
-}
-.pagination-links .link-title {
-	font-size: var(--sl-text-base);
-	font-weight: 600;
-	color: var(--sl-color-text-accent);
-}
-/* A lone "next" link (first page of a chain) stays on the right. */
-.pagination-links a[rel='next']:only-child {
-	margin-inline-start: auto;
-}
-/* "Last updated" is metadata, like "Thanks for using Flair", so it gets the same size. */
-main > .content-panel:last-child footer .meta {
-	font-size: 0.8rem;
+
+	a {
+		flex: 0 1 auto;
+		width: auto;
+		padding: 0;
+		border: 0;
+		box-shadow: none;
+		color: var(--sl-color-gray-3);
+
+		&:hover {
+			color: var(--sl-color-white);
+		}
+		/* A lone "next" link (first page of a chain) stays on the right. */
+		&[rel='next']:only-child {
+			margin-inline-start: auto;
+		}
+	}
+	.link-title {
+		font-size: var(--sl-text-base);
+		font-weight: 600;
+		color: var(--sl-color-text-accent);
+	}
 }
 
 /* Pagefind's filter panel, hidden: the sidebar host switcher sets the filter instead. */
