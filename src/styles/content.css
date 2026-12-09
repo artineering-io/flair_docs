@@ -375,3 +375,62 @@
 	background-color: var(--sl-color-white);
 	color: var(--sl-color-black);
 }
+
+/* Mermaid subgraph titles sit tight against the box's top border; move them down without resizing the box */
+.sl-markdown-content .cluster-label foreignObject {
+	overflow: visible;
+}
+.sl-markdown-content .cluster-label .nodeLabel {
+	position: relative;
+	top: 10px;
+}
+
+/* Mermaid connector labels: more room around the text, centred on the arrow */
+.sl-markdown-content .edgeLabel foreignObject {
+	overflow: visible;
+}
+.sl-markdown-content .edgeLabel .labelBkg {
+	padding: 3px 8px;
+	position: relative;
+	left: -8px;
+	top: -3px;
+	border-radius: 4px;
+	/* Solid, in the diagram's own background, so the arrow doesn't show through and no gray box appears on top of it */
+	background: color-mix(in srgb, var(--sl-color-bg), black 2%) !important;
+}
+:root[data-theme='dark'] .sl-markdown-content .edgeLabel .labelBkg {
+	background: color-mix(in srgb, var(--sl-color-bg), white 2%) !important;
+}
+/* The text inside paints its own gray, which would sit on top of the label background */
+.sl-markdown-content .edgeLabel .labelBkg span,
+.sl-markdown-content .edgeLabel .labelBkg p {
+	background: transparent !important;
+}
+
+/* Light theme: boxes are a soft teal, the Flair Style Actor box takes the Flair blue and nodes a light blue-gray */
+:root[data-theme='light'] .sl-markdown-content g.cluster path:nth-of-type(1) {
+	stroke: hsl(185, 22%, 95%);
+}
+:root[data-theme='light'] .sl-markdown-content g.cluster path:nth-of-type(2) {
+	stroke: hsl(185, 22%, 66%);
+}
+:root[data-theme='light'] .sl-markdown-content g.cluster[id$='-FS'] path:nth-of-type(1) {
+	stroke: var(--sl-color-accent-low);
+}
+:root[data-theme='light'] .sl-markdown-content g.cluster[id$='-FS'] path:nth-of-type(2) {
+	stroke: var(--sl-color-accent);
+}
+:root[data-theme='light'] .sl-markdown-content .rough-node path:nth-of-type(1) {
+	stroke: hsl(210, 25%, 92%);
+}
+:root[data-theme='light'] .sl-markdown-content .rough-node path:nth-of-type(2) {
+	stroke: hsl(210, 15%, 62%);
+}
+
+/* Dark theme: the Flair Style Actor box takes a deep Flair blue */
+:root[data-theme='dark'] .sl-markdown-content g.cluster[id$='-FS'] path:nth-of-type(1) {
+	stroke: var(--sl-color-accent-low);
+}
+:root[data-theme='dark'] .sl-markdown-content g.cluster[id$='-FS'] path:nth-of-type(2) {
+	stroke: var(--sl-color-accent);
+}
