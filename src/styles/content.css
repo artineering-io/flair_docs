@@ -30,7 +30,8 @@
 	border-radius: 5px;
 }
 .sl-markdown-content figure.aio-ui-highres img {
-	width: 65%;
+	max-width: 100%;
+	height: auto;
 }
 .sl-markdown-content figure.aio-window img {
 	box-shadow: 0 4px 20px -5px rgb(0 0 0 / 0.5);

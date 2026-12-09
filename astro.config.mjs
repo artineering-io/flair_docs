@@ -6,6 +6,7 @@ import { satteri } from '@astrojs/markdown-satteri';
 import mermaid from 'astro-mermaid';
 import icon from 'astro-icon';
 import { include, reloadIncludingPages } from './src/plugins/include.mjs';
+import { highresImages } from './src/plugins/highres-images.mjs';
 
 /** A sidebar group listing every page in a docs folder. */
 const folder = (label, directory) => ({
@@ -79,7 +80,7 @@ export default defineConfig({
 	// Windows (WinNAT) sometimes reserves the range around Astro's default 4321.
 	server: { port: 4400 },
 	// Astro's default Markdown processor, with <Include> for effects shared between style pages.
-	markdown: { processor: satteri({ mdastPlugins: [include] }) },
+	markdown: { processor: satteri({ mdastPlugins: [include], hastPlugins: [highresImages] }) },
 	integrations: [
 		reloadIncludingPages,
 		// Must come before Starlight, so mermaid code blocks become diagrams before Starlight's
