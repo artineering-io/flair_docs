@@ -21,6 +21,10 @@ const { title, columns } = Astro.props;
 		padding-top: 0.15em;
 		color: var(--sl-color-white);
 	}
+	/* Directly under the hero there's no previous section to separate from. */
+	section:first-child h2 {
+		margin-top: 0;
+	}
 	.grid {
 		display: grid;
 		grid-template-columns: repeat(var(--columns), 1fr);
