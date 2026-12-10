@@ -48,7 +48,7 @@ Each parameter in the `Parameters` array is a `FFlairParameterInfo` struct with 
 
 One of the core principles of Flair Effect Layer parameters is if they are exposed or unexposed, as this changes how they are interpreted internally and what kind of configurations are available for the parameter.
 
-- **Exposed**: Appears per-actor on the FlairStyle. Artists tweak it per level or per shot, and can **animate it in Sequencer**, where parameters appear in the same groups and UI order as the Details panel (see [Animating in Sequencer](/unreal/artist-guide/sequencer/)).
+- **Exposed**: Appears per-actor on the FlairStyle. Artists tweak it per level or per shot, and can **animate it in Sequencer**, where parameters appear in the same groups and UI order as the Details panel (see [Animating in Sequencer](/unreal/artist-guide/art-direction/sequencer/)).
 - **Unexposed**: Does _not_ appear in the FlairStyle. The `Default Value` acts as a layer-level override, applied to all FlairStyles referencing this layer. Useful for internal thresholds, fixed iteration counts, or any parameter that should be consistent across the production. Unexposed parameters are slightly cheaper than exposed ones (no per-actor lookup).
 
 ### Runtime properties

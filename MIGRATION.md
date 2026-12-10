@@ -45,12 +45,12 @@ Every old `/flair/<path>/` maps to `/maya/<path>/`, except:
 | Installation | `/unreal/setup/installation/` |
 | Artist Guide | `/unreal/artist-guide/` |
 | ├ Getting Started with Flair for Unreal | `/unreal/artist-guide/getting-started/` |
-| ├ Breakdown - Artist's Perspective | `/unreal/artist-guide/breakdown/` |
-| ├ Create a Flair Style Actor | `/unreal/artist-guide/create-style-actor/` |
-| ├ Using Presets to save/load styles | `/unreal/artist-guide/style-presets/` |
-| ├ Breaking down the Flair Style Actor | `/unreal/artist-guide/style-actor/` |
-| ├ NoiseFX | `/unreal/artist-guide/noisefx/` |
-| ├ Animating in Sequencer | `/unreal/artist-guide/sequencer/` |
+| ├ Breakdown - Artist's Perspective | `/unreal/artist-guide/basics/breakdown/` |
+| ├ Create a Flair Style Actor | `/unreal/artist-guide/flair-style/create-style-actor/` |
+| ├ Using Presets to save/load styles | `/unreal/artist-guide/flair-style/style-presets/` |
+| ├ Breaking down the Flair Style Actor | `/unreal/artist-guide/flair-style/style-actor/` |
+| ├ NoiseFX | `/unreal/artist-guide/art-direction/noisefx/` |
+| ├ Animating in Sequencer | `/unreal/artist-guide/art-direction/sequencer/` |
 | └ Tips and Best Practices | `/unreal/artist-guide/tips/` |
 | Technical Artist Guide | `/unreal/technical-artist-guide/` |
 | ├ Breakdown - Technical Artist's Perspective | `/unreal/technical-artist-guide/breakdown/` |

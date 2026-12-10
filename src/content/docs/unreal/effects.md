@@ -3,7 +3,7 @@ title: Effects
 description: The effects in Flair for Unreal Engine and their effect layers.
 ---
 
-Each effect comes from one or more effect layers in `/Flair/Effects`. Add them to the **Effect Layers** of a Flair Style actor; their parameters then appear under **Parameters** in the actor's Details panel. See [Breaking down the Flair Style Actor](/unreal/artist-guide/style-actor/) for how both work.
+Each effect comes from one or more effect layers in `/Flair/Effects`. Add them to the **Effect Layers** of a Flair Style actor; their parameters then appear under **Parameters** in the actor's Details panel. See [Breaking down the Flair Style Actor](/unreal/artist-guide/flair-style/style-actor/) for how both work.
 
 | Effect | Effect layers |
 | --- | --- |

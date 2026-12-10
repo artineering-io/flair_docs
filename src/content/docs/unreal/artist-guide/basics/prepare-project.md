@@ -127,4 +127,4 @@ Remember that you can define which mesh receives decals for further control, wit
 The `NFX` tool works on decals too: select the Decal Actor to art-direct its material.
 :::
 
-With your project prepared, it's time to get to know the [Flair Shelf](/unreal/artist-guide/flair-shelf/).
+With your project prepared, it's time to get to know the [Flair Shelf](/unreal/artist-guide/basics/flair-shelf/).

@@ -5,7 +5,7 @@ sidebar:
   order: 6
 ---
 
-The FlairStyle actor allows to control the entire style it represents. It is the main building block of Flair for Unreal Engine and the one in charge of compositing and rendering all the effects according to the set parameters. Make sure to [create a Flair Style Actor](/unreal/artist-guide/create-style-actor/) to follow along.
+The FlairStyle actor allows to control the entire style it represents. It is the main building block of Flair for Unreal Engine and the one in charge of compositing and rendering all the effects according to the set parameters. Make sure to [create a Flair Style Actor](/unreal/artist-guide/flair-style/create-style-actor/) to follow along.
 
 When selecting a FlairStyle actor either using the `PARAM` shelf button or normally through the viewport/outliner, the details panel will show two important sections under the _Flair_ category.
 
@@ -16,7 +16,7 @@ As an artist, you will mainly work with the _Parameters_. However, it is importa
 
 <figure class="aio-ui-highres">
 <img src="/media/unreal/artist-guide/style-actor/flair-category.png" alt="The Flair category in the Details panel of a FlairStyle actor" />
-<figcaption>The Details panel of a FlairStyle actor. Clicking on <code>Style</code> will open the <a href="/unreal/artist-guide/style-presets/">style presets</a>.</figcaption>
+<figcaption>The Details panel of a FlairStyle actor. Clicking on <code>Style</code> will open the <a href="/unreal/artist-guide/flair-style/style-presets/">style presets</a>.</figcaption>
 </figure>
 
 ## Parameters
@@ -43,7 +43,7 @@ Slider parameters often support values beyond the initial slider range, so do no
 Same parameter in two layers? The topmost wins.
 :::
 
-Exposed parameters can also be **animated over time** in Unreal's Sequencer, which you can learn more at [Animating in Sequencer](/unreal/artist-guide/sequencer/).
+Exposed parameters can also be **animated over time** in Unreal's Sequencer, which you can learn more at [Animating in Sequencer](/unreal/artist-guide/art-direction/sequencer/).
 
 ### Parameter Types
 
@@ -83,4 +83,4 @@ Multiple FlairStyle actors can reference the same effect layer, enabling reuse.
 
 For the most part, you won't need to touch the Effect Layers once they have been configured by the style authors. But you can learn more about them in the [Technical Artist Guide](/unreal/technical-artist-guide/).
 
-Now that you know how to modify style parameters, how do we art-direct them? Let's introduce [NoiseFX](/unreal/artist-guide/noisefx/).
+Now that you know how to modify style parameters, how do we art-direct them? Let's introduce [NoiseFX](/unreal/artist-guide/art-direction/noisefx/).

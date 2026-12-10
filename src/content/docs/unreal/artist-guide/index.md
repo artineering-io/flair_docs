@@ -33,24 +33,24 @@ Flair for Unreal Engine is in active development with its modular effect layer f
 
 From scratch.
 
-1. [Prepare Your Project](/unreal/artist-guide/prepare-project/) - Add support for Flair
-2. [Flair Shelf](/unreal/artist-guide/flair-shelf/) - The entry point for working with Flair
-3. [Artist Breakdown](/unreal/artist-guide/breakdown/) - An artist's overview of Flair components
+1. [Prepare Your Project](/unreal/artist-guide/basics/prepare-project/) - Add support for Flair
+2. [Flair Shelf](/unreal/artist-guide/basics/flair-shelf/) - The entry point for working with Flair
+3. [Artist Breakdown](/unreal/artist-guide/basics/breakdown/) - An artist's overview of Flair components
 
 ### Flair Style
 
 For setting up the style and its effects.
 
-4. [Create a Flair Style Actor](/unreal/artist-guide/create-style-actor/) - Add some Flair
-5. [Style Presets](/unreal/artist-guide/style-presets/) - Save and load styles quickly
-6. [Flair Style Actor Breakdown](/unreal/artist-guide/style-actor/) - Learn all its features
+4. [Create a Flair Style Actor](/unreal/artist-guide/flair-style/create-style-actor/) - Add some Flair
+5. [Style Presets](/unreal/artist-guide/flair-style/style-presets/) - Save and load styles quickly
+6. [Flair Style Actor Breakdown](/unreal/artist-guide/flair-style/style-actor/) - Learn all its features
 
 ### Art-direction Tools
 
 For fine-grained control of effects.
 
-7. [NoiseFX](/unreal/artist-guide/noisefx/) - Control styles per material
-8. [Animating in Sequencer](/unreal/artist-guide/sequencer/) - Animate styles
+7. [NoiseFX](/unreal/artist-guide/art-direction/noisefx/) - Control styles per material
+8. [Animating in Sequencer](/unreal/artist-guide/art-direction/sequencer/) - Animate styles
 
 ### Best Practices
 

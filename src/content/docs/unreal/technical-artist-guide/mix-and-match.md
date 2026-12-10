@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-Within a FlairStyle actor you have the Parameters and the Effect Layers thereof (see [Create a Flair Style Actor](/unreal/artist-guide/create-style-actor/) and [Breaking down the Flair Style Actor](/unreal/artist-guide/style-actor/) from the artist's guide).
+Within a FlairStyle actor you have the Parameters and the Effect Layers thereof (see [Create a Flair Style Actor](/unreal/artist-guide/flair-style/create-style-actor/) and [Breaking down the Flair Style Actor](/unreal/artist-guide/flair-style/style-actor/) from the artist's guide).
 
 The effect layers define the FlairStyle actor and compose the style, so they are the building blocks of any Flair style. In its simplest form, each effect layer contains post-process materials that produce an effect. Many effects together render a style.
 

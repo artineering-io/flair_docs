@@ -27,4 +27,4 @@ More shelf buttons will appear as we develop new tools and features.
 Double-clicking tool buttons will reload them in case they disappear or start acting funky.
 :::
 
-Now it's time to learn the [Artist Breakdown](/unreal/artist-guide/breakdown/).
+Now it's time to learn the [Artist Breakdown](/unreal/artist-guide/basics/breakdown/).

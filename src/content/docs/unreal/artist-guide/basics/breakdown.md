@@ -36,4 +36,4 @@ From an artist's perspective, Flair for Unreal Engine currently consists of only
 - The **Flair Style Actor** lives in your level and holds the **style parameters and effect layers** that define the style.
 - **NoiseFX** has the **controls to art-direct effects per material**. The Flair Style Actor defines which controls it offers.
 
-The heart of Flair within Unreal Engine lies in the Flair Style actor, so it's time to [create a Flair Style actor](/unreal/artist-guide/create-style-actor/).
+The heart of Flair within Unreal Engine lies in the Flair Style actor, so it's time to [create a Flair Style actor](/unreal/artist-guide/flair-style/create-style-actor/).

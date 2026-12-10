@@ -77,4 +77,4 @@ At the bottom-right of the preset window you will find two additional buttons:
 
 <figure class="aio-ui-highres"><img src="/media/unreal/artist-guide/style-presets/buttons.png" alt="The Refresh and Delete buttons" /></figure>
 
-Now that we know how to quickly load styles, it's time to start [Breaking down the Flair Style Actor](/unreal/artist-guide/style-actor/).
+Now that we know how to quickly load styles, it's time to start [Breaking down the Flair Style Actor](/unreal/artist-guide/flair-style/style-actor/).
