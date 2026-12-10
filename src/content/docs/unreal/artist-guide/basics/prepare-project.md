@@ -13,7 +13,20 @@ When using Flair for the first time (e.g., editing a Flair Style actor), you mig
 
 ## Material setup
 
-Each **Master Material** needs a **Flair Slab**: a material function in front of the material's outputs that renders the data Flair requires.
+Each **Master Material** needs a **Flair Slab**: a material function that renders the data Flair requires to stylize.
+
+### The Flair Slab
+
+A **Flair Slab** sits in front of the _Substrate Slab_ or _Material Output_ and is in charge of rendering the right data on each pass. There are three kinds, each also available in `(Legacy)` variants for materials without Substrate:
+
+- **Opaque** - For Opaque and Masked materials
+- **Translucent** - For translucent materials
+- **Decal** - For decal materials
+
+<figure class="aio-ui-highres">
+<img src="/media/unreal/artist-guide/prepare-project/flair-slab.png" alt="Flair Slab in front of the Substrate Slab" />
+<figcaption>The Flair Slab will automatically know what to render depending on the current Flair render pass.</figcaption>
+</figure>
 
 ### Insert Flair Slabs automatically
 
@@ -29,48 +42,14 @@ Flair tries to pick the right Flair slab for each material and wires it in. It s
 After the automatic insertion, the materials are left modified but unsaved. Make sure to save them to keep their edits.
 :::
 
-Depending on how your master materials are set up, you might need to adjust them or [insert the slab by hand](#insert-a-flair-slab-by-hand), as the automatic insertion can fail under certain conditions. You'll need to do that if:
-
-- The Output Log states that it failed while inserting it.
-- An actor's right-click menu has no **Flair** entry.
+If a slab doesn't get inserted, see [Troubleshooting](#troubleshooting).
 
 ### Remove Flair Slabs automatically
 
 You can remove Flair slabs automatically too by choosing `Remove Flair Slabs` through the same right-click menus that insert them. This restores your original connections. Slabs don't change the look when not using Flair, but they cost some performance, so remove them if you stop using Flair in a project.
 
 :::tip
-That's it! The sections below only apply in case automatic Flair slab insertion failed or in case you are using Translucent or Decal materials. Feel free to skip ahead to the [Artist Breakdown](/unreal/artist-guide/basics/breakdown/) of Flair.
-:::
-
-### Insert a Flair Slab by hand
-
-Open your Master Material and add the corresponding **Flair Slab** material function in front of the _Substrate Slab_ or _Material Output_. Not all inputs need to be connected to the slab, but **all outputs of the slab need to be connected** onto the material for Flair to work properly. The only exception is the **Normal** output of decal slabs (see [Decal materials](#decal-materials)).
-
-<figure class="aio-ui-highres">
-<img src="/media/unreal/artist-guide/prepare-project/flair-slab.png" alt="Flair Slab in front of the Substrate Slab" />
-<figcaption>The Flair Slab will automatically know what to render depending on the current Flair render pass.</figcaption>
-</figure>
-
-There are nine Flair slabs to choose from: three kinds, separated by how Unreal Engine renders them, each with a Substrate, a `(Legacy)` and a `MatAttr (Legacy)` variant.
-
-- **Opaque** - For opaque master materials without blending (Opaque, Masked)
-- **Translucent** - For translucent master materials (TranslucentGreyTransmittance, Additive, etc), and for opaque ones that use **Opacity** with a lit shading model other than Default Lit, such as Single Layer Water.
-- **Decal** - For decal materials.
-
-<figure class="aio-ui-highres">
-<img src="/media/unreal/artist-guide/prepare-project/slab-options.png" alt="Flair Slab options in the Material Editor" />
-<figcaption>Flair Slab options in the Material Editor.</figcaption>
-</figure>
-
-If you are not using Substrate Slabs, use the respective `(Legacy)` variants (or `MatAttr (Legacy)` to connect through a single MaterialAttributes pin), otherwise use the normal Flair slab variants.
-
-<figure class="aio-ui-highres">
-<img src="/media/unreal/artist-guide/prepare-project/slab-opaque-legacy.png" alt="Opaque Flair slab on a legacy material" />
-<figcaption>Connecting an opaque Flair slab onto a legacy material using the MaterialAttributes pin.</figcaption>
-</figure>
-
-:::tip
-Refer to the Master Materials in `/Flair/Materials/MasterMaterials` to inspect how Flair slabs are connected.
+That's it! [Translucent](#translucent-materials) and [decal](#decal-materials) materials need a few settings of their own, and if a slab wasn't inserted, see [Troubleshooting](#troubleshooting). Otherwise, skip ahead to the [Artist Breakdown](/unreal/artist-guide/basics/breakdown/) of Flair.
 :::
 
 ### Translucent materials
@@ -81,12 +60,7 @@ For Flair to stylize translucent materials, they need to render before depth of 
 
 If you leave it on the default _After DOF_, translucent objects draw on top of the Flair effects, for example over the canvas.
 
-<figure class="aio-ui-highres">
-<img src="/media/unreal/artist-guide/prepare-project/slab-translucent-legacy.png" alt="Translucent Flair slab on a legacy material" />
-<figcaption>Connecting a translucent Flair slab onto a legacy material.<br />Note that some inputs are left unconnected, but all outputs are still connected.</figcaption>
-</figure>
-
-If your translucent material uses refraction (e.g. glass), also add these lines to your project's `Config/DefaultEngine.ini`, under `[/Script/Engine.RendererSettings]`:
+If your translucent material uses refraction (e.g. glass), also set these console variables (cvars) in your project's `Config/DefaultEngine.ini`, under `[/Script/Engine.RendererSettings]`:
 
 ```ini
 r.Translucency.StandardSeparated=1
@@ -98,9 +72,10 @@ The first line fixes refraction on desktop, the second on mobile. Without them, 
 - A smaller, darker core inside the glass that changes with the glass color.
 - The glass tint looking distorted along with the background behind it.
 
-:::tip
-The desktop setting has no effect when MSAA is enabled.
-:::
+<figure class="aio-ui-highres">
+<img src="/media/unreal/artist-guide/prepare-project/slab-translucent-legacy.png" alt="Translucent Flair slab on a legacy material" />
+<figcaption>How a translucent Flair slab is connected in a legacy material.<br />Note that some inputs are left unconnected, but all outputs are still connected.</figcaption>
+</figure>
 
 ### Decal materials
 
@@ -111,16 +86,16 @@ For the **Decal** slab to work, the material needs to be configured as a decal:
 - **Material → Material Domain:** _**Deferred Decal**_
 - **Material → Blend Mode:** _**TranslucentGray**_
 
-Connect your opacity to the slab's **Coverage** input (**Opacity** in Legacy). With Substrate, pass the slab's outputs through a _Substrate Slab_ into **Substrate Convert To Decal**.
+Connect your opacity to the Flair slab's **Coverage** input (**Opacity** in Legacy). With Substrate, also pass the _Substrate Slab_ output through a **Substrate Convert To Decal**.
 
 <figure class="aio-ui-highres">
 <img src="/media/unreal/artist-guide/prepare-project/slab-decal.png" alt="Decal Flair slab on a substrate decal material" />
-<figcaption>Connecting a decal Flair slab onto a substrate material.</figcaption>
+<figcaption>How a decal Flair slab is connected in a Substrate material.</figcaption>
 </figure>
 
 <figure class="aio-ui-highres">
 <img src="/media/unreal/artist-guide/prepare-project/slab-decal-legacy.png" alt="Decal Flair slab on a legacy decal material" />
-<figcaption>Connecting a decal Flair slab onto a legacy material.</figcaption>
+<figcaption>How a decal Flair slab is connected in a legacy material.</figcaption>
 </figure>
 
 Only connect the slab's **Normal**, input and output, if your decal has a normal map. Keep in mind that a connected Normal replaces the normals of every surface the decal covers.
@@ -129,6 +104,37 @@ Remember that you can define which mesh receives decals for further control, wit
 
 :::tip
 The `NFX` tool works on decals too: select the Decal Actor to art-direct its material.
+:::
+
+## Troubleshooting
+
+Depending on how your master materials are set up, you might need to adjust them or [insert the slab by hand](#insert-a-flair-slab-by-hand), as the automatic insertion can fail under certain conditions. You'll need to do that if:
+
+- The Output Log states that it failed while inserting it.
+- An actor's right-click menu has no **Flair** entry.
+
+### Insert a Flair Slab by hand
+
+Open your Master Material and add the [Flair Slab](#the-flair-slab) that matches it in front of the _Substrate Slab_ or _Material Output_. Not all inputs need to be connected to the slab, but **all outputs of the slab need to be connected** onto the material for Flair to work properly. The only exception is the **Normal** output of decal slabs (see [Decal materials](#decal-materials)).
+
+There are nine Flair slabs to choose from: the three kinds, separated by how Unreal Engine renders them, each with a Substrate, a `(Legacy)` and a `MatAttr (Legacy)` variant.
+
+<figure class="aio-ui-highres">
+<img src="/media/unreal/artist-guide/prepare-project/slab-options.png" alt="Flair Slab options in the Material Editor" />
+<figcaption>Flair Slab options in the Material Editor.</figcaption>
+</figure>
+
+If you are not using Substrate Slabs, use the respective `(Legacy)` variants (or `MatAttr (Legacy)` to connect through a single MaterialAttributes pin), otherwise use the normal Flair slab variants.
+
+Use the **Translucent** slab for TranslucentGreyTransmittance, Additive and other translucent materials, and also for opaque ones that use **Opacity** with a lit shading model other than Default Lit, such as Single Layer Water.
+
+<figure class="aio-ui-highres">
+<img src="/media/unreal/artist-guide/prepare-project/slab-opaque-legacy.png" alt="Opaque Flair slab on a legacy material" />
+<figcaption>How an opaque Flair slab is connected in a legacy material, using the MaterialAttributes pin.</figcaption>
+</figure>
+
+:::tip
+Refer to the Master Materials in `/Flair/Materials/MasterMaterials` to inspect how Flair slabs are connected.
 :::
 
 With your project prepared, it's time for the [Artist Breakdown](/unreal/artist-guide/basics/breakdown/) of Flair.
