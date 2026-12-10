@@ -15,11 +15,46 @@ The most commonly used Flair tools can be found in the Flair shelf, which can be
 
 There are five buttons in the shelf:
 
-1. **`DOCS`** - Opens up the browser with this documentation
-2. **`STYLE`** - Opens up the Style Presets window
-3. **`PARAM`** - Selects the most relevant Flair Style actor to show its parameters.<br />Prioritizes the currently selected style, then the unbound style with the most effect layers, then the closest to the viewport camera. If no Flair Style exists in the level, one is auto-created.
-4. **`MAT`** - Opens the Material Editor window with the materials assigned on the selected actor
-5. **`NFX`** - Opens the NoiseFX window
+<div class="icon-row large">
+<figure>
+<img src="/media/unreal/artist-guide/flair-shelf/docs.png" alt="DOCS" />
+</figure>
+
+Opens up the browser with this documentation
+
+</div>
+<div class="icon-row large">
+<figure>
+<img src="/media/unreal/artist-guide/flair-shelf/style.png" alt="STYLE" />
+</figure>
+
+Opens up the Style Presets window
+
+</div>
+<div class="icon-row large">
+<figure>
+<img src="/media/unreal/artist-guide/flair-shelf/param.png" alt="PARAM" />
+</figure>
+
+Selects the most relevant Flair Style actor to show its parameters.<br />Prioritizes the currently selected style, then the unbound style with the most effect layers, then the closest to the viewport camera. If no Flair Style exists in the level, one is auto-created.
+
+</div>
+<div class="icon-row large">
+<figure>
+<img src="/media/unreal/artist-guide/flair-shelf/mat.png" alt="MAT" />
+</figure>
+
+Opens the Material Editor window with the materials assigned on the selected actor
+
+</div>
+<div class="icon-row large">
+<figure>
+<img src="/media/unreal/artist-guide/flair-shelf/nfx.png" alt="NFX" />
+</figure>
+
+Opens the NoiseFX window
+
+</div>
 
 More shelf buttons will appear as we develop new tools and features.
 

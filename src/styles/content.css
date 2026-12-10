@@ -103,6 +103,10 @@
 		img {
 			max-height: 32px;
 		}
+		/* Icons with a name drawn inside need more height to stay readable. */
+		&.large img {
+			max-height: 48px;
+		}
 		p {
 			margin: 0;
 		}
