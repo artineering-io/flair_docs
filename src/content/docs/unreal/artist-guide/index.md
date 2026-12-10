@@ -33,8 +33,8 @@ Flair for Unreal Engine is in active development with its modular effect layer f
 
 From scratch.
 
-1. [Prepare Your Project](/unreal/artist-guide/basics/prepare-project/) - Add support for Flair
-2. [Flair Shelf](/unreal/artist-guide/basics/flair-shelf/) - The entry point for working with Flair
+1. [Flair Shelf](/unreal/artist-guide/basics/flair-shelf/) - The entry point for working with Flair
+2. [Prepare Your Project](/unreal/artist-guide/basics/prepare-project/) - Add support for Flair
 3. [Artist Breakdown](/unreal/artist-guide/basics/breakdown/) - An artist's overview of Flair components
 
 ### Flair Style

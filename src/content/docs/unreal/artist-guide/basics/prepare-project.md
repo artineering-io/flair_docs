@@ -2,7 +2,7 @@
 title: Prepare Your Project for Flair
 sidebar:
   label: Prepare Your Project
-  order: 1
+  order: 2
 ---
 
 This guide assumes you have [installed Flair for Unreal Engine](/unreal/setup/installation/) and goes through all the steps to set up your project.
@@ -37,6 +37,10 @@ Depending on how your master materials are set up, you might need to adjust them
 ### Remove Flair Slabs automatically
 
 You can remove Flair slabs automatically too by choosing `Remove Flair Slabs` through the same right-click menus that insert them. This restores your original connections. Slabs don't change the look when not using Flair, but they cost some performance, so remove them if you stop using Flair in a project.
+
+:::tip
+That's it! The sections below only apply in case automatic Flair slab insertion failed or in case you are using Translucent or Decal materials. Feel free to skip ahead to the [Artist Breakdown](/unreal/artist-guide/basics/breakdown/) of Flair.
+:::
 
 ### Insert a Flair Slab by hand
 
@@ -127,4 +131,4 @@ Remember that you can define which mesh receives decals for further control, wit
 The `NFX` tool works on decals too: select the Decal Actor to art-direct its material.
 :::
 
-With your project prepared, it's time to get to know the [Flair Shelf](/unreal/artist-guide/basics/flair-shelf/).
+With your project prepared, it's time for the [Artist Breakdown](/unreal/artist-guide/basics/breakdown/) of Flair.

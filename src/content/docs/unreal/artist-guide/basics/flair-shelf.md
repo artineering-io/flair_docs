@@ -1,7 +1,7 @@
 ---
 title: Flair Shelf
 sidebar:
-  order: 2
+  order: 1
 ---
 
 The most commonly used Flair tools can be found in the Flair shelf, which can be opened by clicking on:
@@ -27,4 +27,4 @@ More shelf buttons will appear as we develop new tools and features.
 Double-clicking tool buttons will reload them in case they disappear or start acting funky.
 :::
 
-Now it's time to learn the [Artist Breakdown](/unreal/artist-guide/basics/breakdown/).
+Next, [prepare your project](/unreal/artist-guide/basics/prepare-project/) for Flair.
