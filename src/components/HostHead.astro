@@ -20,6 +20,11 @@ import { HOSTS, HOST_TAB_LABELS, HOST_TABS_STORAGE_KEY, STORAGE_KEY } from '../l
 	is:inline
 	define:vars={{ hosts: HOSTS, key: STORAGE_KEY, tabsKey: HOST_TABS_STORAGE_KEY, tabLabels: HOST_TAB_LABELS }}
 >
+	// Dark unless the reader has picked a theme; the shelf icons are drawn for dark backgrounds.
+	// Starlight stores "Auto" as an empty string, on every page load, so only first-time readers get this.
+	try {
+		if (localStorage.getItem('starlight-theme') === null) localStorage.setItem('starlight-theme', 'dark');
+	} catch {}
 	const section = location.pathname.split('/')[1];
 	let host = hosts.includes(section) ? section : null;
 	try {
