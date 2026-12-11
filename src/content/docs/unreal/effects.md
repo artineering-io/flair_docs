@@ -16,3 +16,7 @@ Each effect comes from one or more effect layers in `/Flair/Effects`. Add them t
 | Sketch Lines | `Flair_Line_Sketch`, part of the Sketch add-on in `/Game/FlairStyles/Sketch/Effects` |
 
 The [Mix-and-Match Flair Effect Layers](/unreal/technical-artist-guide/mix-and-match/) walkthrough builds a lines style from the line layers.
+
+And that's all folks! You've gone through the entire documentation and are now ready to start Flairing as the developers intended ;).
+
+Thorough, human-made documentation takes time to write, so thank you for reading this far. If you wish for us to go deeper into any feature topic, please let us know!

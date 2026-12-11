@@ -1,53 +1,57 @@
 ---
-title: Flair for Unreal Engine - Technical Artist Guide
+title: Technical Artist Guide
 description: The technical artist guide to authoring Flair styles with effect layers in Unreal Engine.
 sidebar:
   label: Overview
 ---
 
-The technical artist guide to authoring Flair styles with effect layers in Unreal Engine. This documentation builds upon the [Artist Guide](/unreal/artist-guide/), so make sure to review the artist documentation first for better understanding.
+This technical artist guide covers authoring Flair styles and is a *recommended read for anyone* building their own looks in Flair for Unreal Engine.
 
-:::note[For Artists]
-If you're just using Flair to stylize scenes (loading presets, adjusting parameters, NoiseFX), see the [Artist Guide](/unreal/artist-guide/).
-:::
+It builds upon the [Artist Guide](/unreal/artist-guide/), so review that first. If you're just using Flair to stylize scenes (loading presets, adjusting parameters, NoiseFX), the Artist Guide is all you need.
 
-## Why a technical artist guide?
+## What can you author with Flair?
 
-Authoring styles can quickly become technical, so we did not want to overwhelm artists with the technicalities of Flair. This guide documents how to build the styles and tools that artists use, by mix-and-matching effects using effect layers, writing your own Post-Process Materials and defining the controls that artists will have available during production.
+Flair styles are built from effect layers. You can mix and match them, write your own Post-Process Materials and define the controls that artists have available during production.
 
 **Key features:**
 
 - Define a Flair style with Flair Effect Layers
 - Create Flair Effect Layers
-  - Render Passes
-  - Post Process Materials (PPMs)
-  - Material parameter collections (MPCs)
-  - Exposed/Unexposed Parameters
-  - Control Definitions
+  - Render passes
+  - Post-Process Materials (PPMs)
+  - Material Parameter Collections (MPCs)
+  - Exposed and unexposed parameters
+  - Control definitions
 - Create Flair PPMs
 
 Artists interact with your curated result using style presets, style parameters and art-direction tools such as NoiseFX. You decide what they can touch and how it's presented to them!
 
 ## Learning Journey
 
-- [Flair for Unreal Breakdown - Technical Artist's Perspective](/unreal/technical-artist-guide/breakdown/)
-- [Mix-and-Match Flair Effect Layers](/unreal/technical-artist-guide/mix-and-match/)
+### The Basics
+
+How a style fits together.
+
+1. [Breakdown](/unreal/technical-artist-guide/breakdown/) - A technical artist's overview of Flair components
+2. [Mix-and-Match](/unreal/technical-artist-guide/mix-and-match/) - Build a style from existing effect layers
 
 ### Flair Effect Layers
 
-- [Create a Flair Effect Layer](/unreal/technical-artist-guide/effect-layers/create/)
-- [Breaking down the Flair Effect Layer](/unreal/technical-artist-guide/effect-layers/breakdown/)
-- [Effect Layer Parameters](/unreal/technical-artist-guide/effect-layers/parameters/)
-- [Control Definitions](/unreal/technical-artist-guide/effect-layers/control-definitions/)
-- [Custom Render Passes](/unreal/technical-artist-guide/effect-layers/render-passes/)
-- [Iterative Effect Layers](/unreal/technical-artist-guide/effect-layers/iterative/)
-- [Seamless Textures](/unreal/technical-artist-guide/effect-layers/seamless-textures/)
+For creating your own effects.
 
-### Flair Post-Process Materials
+3. [Create a Flair Effect Layer](/unreal/technical-artist-guide/effect-layers/create/) - Start a new effect
+4. [Flair Effect Layer Breakdown](/unreal/technical-artist-guide/effect-layers/breakdown/) - Learn all its features
+5. [Effect Layer Parameters](/unreal/technical-artist-guide/effect-layers/parameters/) - Decide what artists can adjust
+6. [Control Definitions](/unreal/technical-artist-guide/effect-layers/control-definitions/) - Set up the NoiseFX controls
+7. [Custom Render Passes](/unreal/technical-artist-guide/effect-layers/render-passes/) - Gather extra scene data
+8. [Iterative Effect Layers](/unreal/technical-artist-guide/effect-layers/iterative/) - Loop materials as needed
+9. [Seamless Textures](/unreal/technical-artist-guide/effect-layers/seamless-textures/) - Tile textures without visible repetition
 
-- [Create a Flair PPM](/unreal/technical-artist-guide/ppms/create/)
-- [Authoring Flair PPMs](/unreal/technical-artist-guide/ppms/authoring/)
+### Post-Process Materials
 
-And that's all folks! You've gone through the entire documentation now are ready to start Flairing as the developers intended ;).
+For writing the effects themselves.
 
-Thorough, human-made documentation takes time to write, so thank you for reading this far. If you wish for us to go deeper into any feature topic, please let us know!
+10. [Create a Flair PPM](/unreal/technical-artist-guide/ppms/create/) - Set up a material for post-processing
+11. [Authoring Flair PPMs](/unreal/technical-artist-guide/ppms/authoring/) - Avoid common pitfalls
+
+Now that you've reached the end of the Technical Artist Guide, browse the [Effects](/unreal/effects/) that ship with Flair.
