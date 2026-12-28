@@ -393,6 +393,36 @@
 }
 
 /* Mermaid diagrams */
+/* Starlight isolates the content column, which would keep an enlarged diagram under the header */
+.main-pane:has(pre.mermaid.is-zoomed) {
+	isolation: auto;
+}
+
+.sl-markdown-content pre.mermaid {
+	cursor: zoom-in;
+
+	/* Enlarged by diagram-zoom.js: covers the window and scrolls when the diagram is bigger */
+	&.is-zoomed {
+		position: fixed;
+		inset: 0;
+		z-index: 1000;
+		display: flex;
+		justify-content: flex-start !important;
+		margin: 0 !important;
+		padding: 1rem;
+		overflow: auto;
+		border-radius: 0;
+		background: var(--sl-color-bg) !important;
+		cursor: zoom-out;
+
+		svg {
+			/* Centres the diagram, and unlike justify-content keeps every edge reachable by scrolling */
+			margin: auto;
+			flex-shrink: 0;
+		}
+	}
+}
+
 .sl-markdown-content {
 	/* Subgraph titles sit tight against the box's top border; move them down without resizing the box */
 	.cluster-label {

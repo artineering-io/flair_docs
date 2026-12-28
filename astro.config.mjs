@@ -112,6 +112,7 @@ export default defineConfig({
 			head: [
 				{ tag: 'script', attrs: { src: '/scripts/ui-screenshots.js', defer: true } },
 				{ tag: 'script', attrs: { src: '/scripts/before-after.js', defer: true } },
+				{ tag: 'script', attrs: { src: '/scripts/diagram-zoom.js', defer: true } },
 			],
 			sidebar: [
 				{ label: 'Unreal Engine', items: unrealSidebar },
