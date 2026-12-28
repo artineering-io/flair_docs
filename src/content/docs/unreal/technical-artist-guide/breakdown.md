@@ -36,6 +36,8 @@ subgraph AT["<b>Art-direction Tools</b>"]
     end
 end
 
+SM["Material Instances<br>Flair Slab"]
+
 subgraph O["<b>Output</b>"]
     direction TB
     IMG["Scene Textures<br>User Scene Textures (UST)"]
@@ -49,30 +51,18 @@ end
     UX --> MPC
     SP --> MPC
     RP --> PPM
-    AT -.-> RP
+    AT -.-> SM
+    SM --> RP
     MPC --> PPM
     MPC --> RP
     PPM --> O
-
-style PRE fill:#f2fcfe,stroke:#333,stroke-width:1px
-style EL fill:#ffefba,stroke:#333,stroke-width:1px
-style P fill:#fffde4,stroke:#333,stroke-width:1px
-style PPM fill:#fffde4,stroke:#333,stroke-width:1px
-style MPC fill:#fffde4,stroke:#333,stroke-width:1px
-style CD fill:#fffde4,stroke:#333,stroke-width:1px
-style RP fill:#fffde4,stroke:#333,stroke-width:1px
-style NFX fill:#f2fcfe,stroke:#333,stroke-width:1px
-style SP fill:#f2fcfe,stroke:#333,stroke-width:1px
-style O fill:#fef2fc,stroke:#333,stroke-width:1px
 ```
 
-From a technical artist's perspective, Flair for Unreal Engine consists of four elements.
+From a technical artist's perspective, Flair for Unreal Engine consists of four elements:
 
 - The **Style Presets** containing **parameter values and effect layer references** of a Flair style. Presets are saved in plain-text _.json_ files, making them revision-friendly and platform agnostic.
 - The **Flair Style Actor** containing **parameters and effect layers** defining the style within a level. Effect layers are the building blocks of a style and the most important concept within Flair.
-- The **Art-direction Tools**, defined from each effect layer's control definitions, in charge of modifying the render passes controlling the style.
-- The **Output**, which can be to custom User Scene Textures (UST) or overriding Scene Textures.
+- The **Art-direction Tools**, whose controls come from each effect layer's control definitions. NoiseFX stores its settings in your material instances, and the control passes turn them into buffers that the post-process materials read.
+- The **Output** of the post-process materials, which either replaces the scene image or goes into a User Scene Texture (UST) that later materials read.
 
-Hopefully by the end of this guide, you'll have a clear understanding on how everything works and can confidently expand upon and even create your own Flair styles.
-
-The heart of Flair within Unreal Engine lies in the FlairStyle actor and how it's effect layers entirely define the style, so it's time to [create a Flair Effect Layer](/unreal/technical-artist-guide/effect-layers/create/).
+The heart of Flair within Unreal Engine lies in the Flair Style actor, whose effect layers entirely define the style, so it's time to [create a Flair Effect Layer](/unreal/technical-artist-guide/effect-layers/create/).
