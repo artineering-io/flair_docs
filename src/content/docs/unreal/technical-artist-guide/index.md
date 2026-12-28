@@ -32,7 +32,7 @@ Artists interact with your curated style using presets, parameters and art-direc
 
 Build a style, then see how it fits together.
 
-1. [Mix-and-Match](/unreal/technical-artist-guide/mix-and-match/) - Build a style from existing effect layers
+1. [Mix-and-Match Effects](/unreal/technical-artist-guide/mix-and-match/) - Build a style from existing effect layers
 2. [Technical Breakdown](/unreal/technical-artist-guide/breakdown/) - A technical artist's overview of Flair components
 
 ### Flair Effect Layers
