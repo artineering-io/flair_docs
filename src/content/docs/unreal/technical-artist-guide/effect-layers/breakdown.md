@@ -16,23 +16,23 @@ When opening a Flair Effect Layer asset, the details panel will show up with all
 
 ## Effect Name
 
-The "nice" or "ui" descriptive name of the effect layer
+The descriptive name of the effect layer, as shown in the UI.
 
 ## Iterative Effect
 
-If the effect layer should show the iterative options. Iterative effect layers contain PPMs that iterate over themselves (ping-pong rendering), allowing to compute PPMs in a loop. This is an advanced concept documented in [Iterative Effect Layers](/unreal/technical-artist-guide/effect-layers/iterative/).
+Enables the iterative options, including the **Iteration Parameter Name** that passes the iteration index to your materials. Iterative effect layers contain PPMs that run in a loop, each pass reading the previous one's result (ping-pong rendering). This is an advanced concept documented in [Iterative Effect Layers](/unreal/technical-artist-guide/effect-layers/iterative/).
 
 ## Prerequisites
 
-Everything that must be computed _before_ this effect layer runs is grouped here — the render passes it needs, and any other effect layers it depends on.
+Everything that must be computed _before_ this effect layer runs, i.e., the render passes it needs and any other effect layers it depends on.
 
 ### Render Passes
 
-References the Blueprint subclasses of `FlairRenderPass` that should be rendered to produce or control the effect. You can define your own [Custom Render Passes](/unreal/technical-artist-guide/effect-layers/render-passes/) to be rendered with Flair
+References the Blueprint subclasses of `FlairRenderPass` that should be rendered to produce or control the effect. You can define your own [Custom Render Passes](/unreal/technical-artist-guide/effect-layers/render-passes/) to be rendered with Flair. Flair will automatically de-duplicate render passes referenced by multiple effect layers within the Flair Style.
 
 <figure class="aio-ui-highres">
 <img src="/media/unreal/technical-artist-guide/effect-layers/breakdown/render-passes.png" alt="Render pass prerequisites of an effect layer" />
-<figcaption>This effect layer needs the Flair_EdgeCtrlPass to art-direct the edge.</figcaption>
+<figcaption>This example effect layer needs the <code>Flair_EdgeCtrl_Thresholds_Pass</code> to art-direct the edge.</figcaption>
 </figure>
 
 ### Effect Layers
@@ -41,10 +41,10 @@ References other effect layers that must be computed before this one. Use this w
 
 <figure class="aio-ui-highres">
 <img src="/media/unreal/technical-artist-guide/effect-layers/breakdown/prerequisites.png" alt="Effect layer prerequisites" />
-<figcaption>This effect layer needs the Flair_Beauty effect layer to run as a prerequisite</figcaption>
+<figcaption>This example effect layer needs the Flair_Beauty effect layer to run as a prerequisite.</figcaption>
 </figure>
 
-When you add this layer to a FlairStyle, Flair automatically inserts any listed prerequisite layers that aren't already above it. This works transitively: if a prerequisite has its own prerequisites, those get inserted too, all the way down.
+When you add a layer to a Flair Style actor, Flair automatically inserts any listed prerequisite layers that aren't already above it. This works transitively: if a prerequisite has its own prerequisites, those get inserted too, all the way down.
 
 A few things to keep in mind:
 
@@ -59,7 +59,7 @@ References the PPMs that are used to generate the effect. You can add as many as
 
 <figure class="aio-ui-highres">
 <img src="/media/unreal/technical-artist-guide/effect-layers/breakdown/ppms.png" alt="Post-process materials of an effect layer" />
-<figcaption>All the PPMs for the line dilation effect layer. The arrows around the <code>Flair_Line_Dilation</code> effect layer represent an iterative material.</figcaption>
+<figcaption>All the PPMs for the line dilation effect layer. The arrows around <code>Flair_Line_Dilation</code> mark an iterative material.</figcaption>
 </figure>
 
 PPMs are represented with different icons depending on what type of PPM materials they are.
@@ -77,20 +77,20 @@ PPMs are represented with different icons depending on what type of PPM material
 
 ## Material Parameter Collections (MPCs)
 
-References the MPCs that are needed for the effect. The MPCs' scalar and vector parameters are name-matched and pushed to surface materials during parameter updates. This links the FlairStyle parameter system to surface materials e.g., 3D noise frequency/phase for NoiseFX.
+References the MPCs that are needed for the effect. Layer parameters that match an MPC's scalar or vector parameter names are written into that collection, which surface materials read. This links the style's parameters to surface materials, e.g., 3D noise frequency/phase for NoiseFX. A collection is shared by everything in the level, so it holds one value for all styles.
 
 <figure class="aio-ui-highres">
 <img src="/media/unreal/technical-artist-guide/effect-layers/breakdown/mpcs.png" alt="Material parameter collections of an effect layer" />
-<figcaption>The <code>Flair_Line_Sketch</code> effect uses the <code>Flair_Feature_Noise</code> MPC to control the dynamic fractalized noise within surface materials that is needed to offset the sketch lines.</figcaption>
+<figcaption>The <code>Flair_Line_Sketch</code> effect within the Flair add-ons uses the <code>Flair_MPC</code> collection to control the dynamic fractalized noise within surface materials that is needed to offset the sketch lines.</figcaption>
 </figure>
 
 ## Fetch Parameters
 
-The `Fetch Parameters` button auto-discovers all available parameters within referenced PPMs and MPCs so that they can be defined and exposed within the FlairStyle.
+The `Fetch Parameters` button auto-discovers all available parameters within referenced PPMs and MPCs so that they can be defined and exposed within the Flair Style actor.
 
 <figure class="aio-ui-highres"><img src="/media/unreal/technical-artist-guide/effect-layers/breakdown/fetch-parameters.png" alt="The Fetch Parameters button" /></figure>
 
-This button does a lot and comes quite in handy to avoid defining each effect parameter individually.
+This button does a lot and comes quite in handy to avoid defining each effect parameter individually. Fetching also runs automatically when you change the layer's materials or MPCs.
 
 1. Scans all materials for scalar, vector, texture, and static switch parameters
 2. Scans all MPCs for scalar and vector parameters
@@ -99,7 +99,7 @@ This button does a lot and comes quite in handy to avoid defining each effect pa
 5. **Auto-detects Enum type** when a scalar parameter has an enum control type set on the material
 6. **Auto-detects Color type** for vector parameters with color/tint/hue-related names
 7. Updates `SourceName` on all parameters (visible as tooltip on hover in the collapsed row)
-8. Refreshes orphan status on all parameters
+8. Marks parameters that no material or MPC has anymore as **[orphaned]**
 
 ## Parameters
 
