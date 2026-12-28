@@ -8,24 +8,24 @@ sidebar:
 
 This artist guide covers all the basics and is a *recommended read for everyone* using Flair for Unreal Engine.
 
-Technical artists that want to author effect layers, write post-process materials, setup custom render passes or define custom controls can dig deeper within the [Technical Artist Guide](/unreal/technical-artist-guide/).
+Technical artists who want to customize Flair by authoring effect layers, writing Post-Process Materials, setting up custom render passes or defining custom controls can dig deeper in the [Technical Artist Guide](/unreal/technical-artist-guide/).
 
 ## What is Flair for Unreal Engine?
 
-Flair is a post-processing framework for Unreal Engine that lets you create **stylized rendering effects** directly inside the editor. It works as a layer-based system on top of UE's post-process pipeline, giving artists control over the look of their scenes without writing shaders (though you still can if needed :).
+Flair is a post-processing framework for Unreal Engine that lets you create **stylized rendering effects** directly inside the editor. It works as a layer-based system on top of UE's post-process pipeline, giving artists control over the look of their scenes without writing shaders, though you still can if needed :)
 
 **Key features:**
 
 - Layer-based style composition
-- Art-direction in real-time
+- Art-direction
   - Style presets
   - Style parameters
   - Per-material control with NoiseFX
-  - Animate style parameters over time in Sequencer
+  - Style parameter animation in Sequencer
 - Canvas texture support for paper/surface effects
 - No shader authoring required for day-to-day use
 
-Flair for Unreal Engine is in active development with its modular effect layer framework. However, that doesn't mean that you cannot use Flair for Unreal Engine already in your projects. The modular architecture has been established so new updates will either be aesthetic, bring new styles, new tools, better UX or optimizations under the hood.
+Flair for Unreal Engine is in active development, but you can already use it in your projects. Its modular effect layer framework is in place, so updates will refine the look or bring new styles, new tools, a better user experience and optimizations under the hood.
 
 ## Learning Journey
 
@@ -58,4 +58,4 @@ To nail things down.
 
 9. [Tips and Best Practices](/unreal/artist-guide/tips/) - Go beyond!
 
-Now that you've reached the end of the Artist Guide, it's time to go deeper into the Flair framework to author your own effects and create your own Flair styles: [Technical Artist Guide](/unreal/technical-artist-guide/).
+Once you're through the Artist Guide, it's time to go deeper and author your own effects and Flair styles with the [Technical Artist Guide](/unreal/technical-artist-guide/).

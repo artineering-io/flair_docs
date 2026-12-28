@@ -28,8 +28,8 @@ const unrealSidebar = [
 		collapsed: true,
 		items: [
 			'unreal/technical-artist-guide',
-			'unreal/technical-artist-guide/breakdown',
 			'unreal/technical-artist-guide/mix-and-match',
+			'unreal/technical-artist-guide/breakdown',
 			folder('Effect Layers', 'unreal/technical-artist-guide/effect-layers'),
 			folder('Post-Process Materials', 'unreal/technical-artist-guide/ppms'),
 		],

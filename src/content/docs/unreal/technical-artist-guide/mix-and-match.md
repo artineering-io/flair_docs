@@ -2,7 +2,7 @@
 title: Mix-and-Match Flair Effect Layers
 sidebar:
   label: Mix-and-Match
-  order: 2
+  order: 1
 ---
 
 Within a FlairStyle actor you have the Parameters and the Effect Layers thereof (see [Create a Flair Style Actor](/unreal/artist-guide/flair-style/create-style-actor/) and [Breaking down the Flair Style Actor](/unreal/artist-guide/flair-style/style-actor/) from the artist's guide).
@@ -46,4 +46,4 @@ Keep in mind that the order of effect layers matters as effects are computed fro
 
 <figure class="aio-ui-highres"><img src="/media/unreal/technical-artist-guide/mix-and-match/reorder.png" alt="Reordering effect layers" /></figure>
 
-You just created your own lines style! You can use all of the existing Flair effect layers to compose a style, but you can go beyond when you [create a Flair Effect Layer](/unreal/technical-artist-guide/effect-layers/create/) yourself.
+You just created your own lines style! You can compose a style from all of the existing Flair effect layers, and later create your own. But first, let's see how the pieces fit together in the [Technical Breakdown](/unreal/technical-artist-guide/breakdown/).

@@ -1,8 +1,8 @@
 ---
-title: Flair for Unreal Breakdown - Technical Artist's Perspective
+title: Technical Breakdown
 sidebar:
-  label: Breakdown
-  order: 1
+  label: Technical Breakdown
+  order: 2
 ---
 
 ```mermaid
@@ -75,4 +75,4 @@ From a technical artist's perspective, Flair for Unreal Engine consists of four 
 
 Hopefully by the end of this guide, you'll have a clear understanding on how everything works and can confidently expand upon and even create your own Flair styles.
 
-The heart of Flair within Unreal Engine lies in the FlairStyle actor and how it's effect layers entirely define the style, so it's time to [Mix-and-Match Flair Effect Layers](/unreal/technical-artist-guide/mix-and-match/).
+The heart of Flair within Unreal Engine lies in the FlairStyle actor and how it's effect layers entirely define the style, so it's time to [create a Flair Effect Layer](/unreal/technical-artist-guide/effect-layers/create/).
