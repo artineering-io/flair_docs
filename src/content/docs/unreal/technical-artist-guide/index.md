@@ -43,7 +43,7 @@ For creating your own effects.
 4. [Flair Effect Layer Breakdown](/unreal/technical-artist-guide/effect-layers/breakdown/) - Learn all its features
 5. [Effect Layer Parameters](/unreal/technical-artist-guide/effect-layers/parameters/) - Decide what artists can adjust globally
 6. [Control Definitions](/unreal/technical-artist-guide/effect-layers/control-definitions/) - Set up the art-direction tools
-7. [Custom Render Passes](/unreal/technical-artist-guide/effect-layers/render-passes/) - Gather extra scene data
+7. [Render Passes](/unreal/technical-artist-guide/effect-layers/render-passes/) - Gather extra scene data
 8. [Iterative Effect Layers](/unreal/technical-artist-guide/effect-layers/iterative/) - Loop PPMs as needed
 9. [Seamless Textures](/unreal/technical-artist-guide/effect-layers/seamless-textures/) - Tile textures without visible repetition
 

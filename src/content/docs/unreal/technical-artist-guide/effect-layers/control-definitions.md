@@ -41,14 +41,14 @@ There are currently 4 control targets with 3 channels each, giving **12 control 
 | **Edge Control** | Edge | Width | Transition |
 | **Abstraction Control** | Abstraction | Detail | Blending |
 
-### Labels
+### Name and Labels
 
 - **Effect:** The name of the control, used by art-direction tools and to de-duplicate controls across layers
 - **Description:** A short description of the control, for art-direction tools to show
 - **Increase/Decrease Label:** Names for the two directions of the control
 - **Noise Label:** Name for the control's noise option (e.g., "Turbulence")
 
-### Behaviour and Order
+### Range and Order
 
 - **Only Positive:** tells art-direction tools that the control takes positive values only. It doesn't clamp, so use `max(value, 0)` if your effect can't take negatives.
 - **UIOrder:** Sort order in art-direction tools (lower values appear first). Use gaps (e.g., 10, 20, 30) to allow future insertions without renumbering.
@@ -57,7 +57,7 @@ There are currently 4 control targets with 3 channels each, giving **12 control 
 Flair reserves **1 to 99** within the UIOrder for your own control definitions so they appear above Flair's controls.
 :::
 
-## Connecting a Control to Your Effect
+## Connecting to Your Effect
 
 A control definition describes a control, but it doesn't wire it up. For the effect to respond, the layer also needs:
 
@@ -82,11 +82,11 @@ Once the control render pass has been referenced, the Flair Slab writes the cont
 - `{Control}NFX`: static switch that enables the noise, e.g. `PigmentationNFX`
 - `{Control}{Attribute}NFX`: its settings, where `{Attribute}` is `Scale`, `Intensity`, `Phase`, `Shift` or `Type`, e.g. `ApplicationIntensityNFX`
 
-## Shared Control Definitions
+## Shared Controls
 
 Layers that define a control with the same **Effect** name (ignoring case) share it, so artists see a single control. The Flair Style actor gathers the controls of all enabled layers and sorts them by `UIOrder`.
 
 - **Same Effect name:** the first enabled layer in the stack defines the control.
 - **Different names, same Target and Channel:** both controls are listed, and drive the same parameters.
 
-Now that you know how to set up control definitions, let's render what they control with [Custom Render Passes](/unreal/technical-artist-guide/effect-layers/render-passes/).
+Now that you know how to set up control definitions, let's render what they control with [Render Passes](/unreal/technical-artist-guide/effect-layers/render-passes/).
