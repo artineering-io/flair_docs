@@ -79,7 +79,7 @@ These settings only change how artists see the parameter, and are shown when **E
 - **Group:** Group name for organizing parameters in the Details panel. Falls back to the Effect Layer Name. Groups with the same name are merged across layers.
 - **UI Order**: Sort order within the Details panel (lower values appear first). Groups are sorted by the minimum UI Order of their parameters. Parameters within a group are sorted by UI Order. Use gaps (e.g., 10, 20, 30) to allow future insertions without renumbering.
 
-:::note
+:::note[UI Ordering]
 Flair reserves **1 to 2000** within the UI Order for your own parameters so they appear above Flair's parameters.
 :::
 
