@@ -1,22 +1,28 @@
 ---
-title: Custom Render Passes
+title: Render Passes
 sidebar:
   label: Render Passes
   order: 5
 ---
 
-Custom Render passes provide additional scene data beyond the default UE render. They are implemented as **Blueprint subclasses** of `FlairRenderPass` (a custom `ASceneCapture2D`).
+Render passes capture extra scene data beyond the default Unreal render. Each is a Blueprint subclass of `FlairRenderPass`, and the Flair Style actor spawns and manages the ones its effect layers reference.
 
-- Render passes are defined as **Blueprint subclasses** of `FlairRenderPass`
-- They are **auto-spawned** by the FlairStyle when referenced by an effect layer
-- For bounded volumes, passes **activate/deactivate** automatically based on camera position
-- Spawned passes appear in the **Scene Outliner** for inspection (camera frustum is hidden)
+Flair comes with these passes:
 
-In summary, render passes are Blueprint assets that are automatically managed by the FlairStyle actor when referenced.
+| Index | Pass | Variant with Base Color | Used for |
+|---|---|---|---|
+| 2 | `Flair_PigmentCtrl_Pass` | | [Art-direction controls](/unreal/technical-artist-guide/effect-layers/control-definitions/) |
+| 3 | `Flair_DistortionCtrl_Pass` | `Flair_DistortionCtrl_FeatureNoise_Pass` | Art-direction controls, plus Feature Noise |
+| 4 | `Flair_EdgeCtrl_Pass` | `Flair_EdgeCtrl_Thresholds_Pass` | Art-direction controls, plus edge thresholds |
+| 5 | `Flair_AbstractionCtrl_Pass` | | Art-direction controls |
+| 6 | `Flair_Custom1_Pass` | | [Your own data](#ready-made-custom-passes) |
+| 7 | `Flair_Custom2_Pass` | | Your own data |
 
-## Referencing a Render Pass within a Flair Effect Layer
+A [variant](#pass-variants) shares its pass's index and also writes the Base Color texture, so reference it only when an effect reads that data.
 
-To reference a render pass, open the Flair Effect Layer that requires it and, go to the Render Passes array and add an element to it.
+## Referencing a Pass
+
+To reference a render pass, open the Flair Effect Layer that requires it, go to the **Render Passes** array and add an element to it.
 
 <figure class="aio-ui-highres"><img src="/media/unreal/technical-artist-guide/effect-layers/render-passes/add-element.png" alt="Adding a render pass element to an effect layer" /></figure>
 
@@ -24,90 +30,113 @@ Once you add an element, select your control or custom render pass.
 
 <figure class="aio-ui-highres"><img src="/media/unreal/technical-artist-guide/effect-layers/render-passes/select-pass.png" alt="Selecting a render pass" /></figure>
 
-Once referenced, the FlairStyle actor will manage the render passes:
+Once referenced, the Flair Style actor will manage the render passes:
 
 - **Auto-spawned** when the effect layer is enabled → no manual placement needed
   - Spawned passes are **transient** and not saved with the level
-  - Spawned passes are **attached** to the FlairStyle actor, listed in the Outliner for inspection
+  - Spawned passes are **attached** to the Flair Style actor, listed in the Outliner for inspection
 - **Merged by Render Pass index** → one capture is spawned per index, whether that is the same pass referenced by two layers or two variants of the same pass
-- **Activated/deactivated** automatically on bounded FlairStyles with zero overhead
-- **Activated/deactivated** when the FlairStyle actor is hidden.
+- **Paused when not needed:** passes pause when the Flair Style actor is disabled, hidden in the editor (itself, its layer or its level), set to a **Blend Weight** of 0, or bounded with the camera outside it.
 
-## CustomPass1 and CustomPass2
+## Ready-made Custom Passes
 
-We have prepared two custom passes that you can use at any point, without having to create your own Render Pass from scratch. These have already been setup and can be referenced directly in the Flair Effect Layer.
+Flair includes two custom passes that are already set up: reference `Flair_Custom1_Pass` or `Flair_Custom2_Pass` in your Flair Effect Layer.
 
-To specify what they render, just modify the _Flair_CustomRenderPass_ material functions available in `/Flair/Materials/_Functions`
+The _Flair_CustomRenderPass_ material functions in `/Flair/Materials/_Functions` define what every material with a Flair Slab renders into them. Both render black by default and only take positive values (an Unreal limitation).
 
 <figure class="aio-ui-highres"><img src="/media/unreal/technical-artist-guide/effect-layers/render-passes/custom-pass-functions.png" alt="The Flair_CustomRenderPass material functions" /></figure>
 
-These functions render to User Scene Textures called _Flair_CustomPass1_ and _Flair_CustomPass2_ respectively. These can in turn be read directly by your own PPMs.
+These functions render to User Scene Textures (UST) called _Flair_CustomPass1_ and _Flair_CustomPass2_ respectively. These can in turn be read directly by your own PPMs.
 
-## Creating a Render Pass from Scratch
+To give a custom pass its own [post-process materials](#pass-post-processing), duplicate `Flair_Custom1_Pass` from `/Flair/RenderPasses` into your project and add the PPMs to this new copy. The copy keeps index 6, so it still renders what `Flair_CustomRenderPass1` defines, and you don't need to modify `Flair_RenderPasses`.
 
-If you do not want to use the ready-made custom render passes, you can create your own.
+### Defining Their Output
+
+Use your own copy of these functions instead of editing Flair's, as updating Flair overwrites any changes to its content.
+
+1. Duplicate `Flair_CustomRenderPass1` from `/Flair/Materials/_Functions` into `/Game/FlairStyles/Custom/Materials`, where updates won't overwrite it
+2. Close the editor and add these lines to your project's `Config/DefaultEngine.ini`. If the file already has a `[CoreRedirects]` section, add only the second line to it.
+
+   ```ini
+   [CoreRedirects]
+   +PackageRedirects=(OldName="/Flair/Materials/_Functions/Flair_CustomRenderPass1",NewName="/Game/FlairStyles/Custom/Materials/Flair_CustomRenderPass1")
+   ```
+
+3. Open the project and edit your copy. All materials with a Flair Slab now use it, in the editor and in packaged games.
+
+For the second pass, repeat with `Flair_CustomRenderPass2`. To go back to Flair's version, remove the line and restart the editor.
+
+:::caution[Watch out for Performance]
+Materials compute these functions in every pass, including the main render, so [keep them light](#keeping-passes-light).
+:::
+
+If something goes wrong:
+
+- **Materials fail to compile with "Missing Material Function":** `NewName` doesn't match the path of your copy. Update it if you move or rename the function.
+- **Opening Flair's function shows your copy:** this is expected while the redirect is active.
+
+## Creating a Pass
+
+Create your own pass when the two ready-made ones aren't enough.
 
 1. Create a **Blueprint subclass** of `FlairRenderPass`
 2. Configure the FlairRenderPass Blueprint with:
-   - **Flair → Render Pass:** the index of the render pass. Materials branch on `ViewProperty: Post Process Volume User Flags` within the material to render different data per pass. Index 1 is reserved, indices 2 to 5 are taken by the control passes (Pigment, Distortion, Edge and Abstraction), and variants share the index of the pass they vary. The custom render passes use index 6 and 7. You can either reuse these or use higher indexes i.e., 8, 9… up to 15. Indices must stay below 16.
-   - **Pass Info → UST Base Color / UST Normal / UST Scene Color:** which User Scene Texture each output writes to. Only fill in the ones that will be read and leave the rest empty.
-   - Scene Capture → `Primitive Render Mode` or `Use ShowOnly List` depending on your needs
-3. Reference the Blueprint class in the effect layer's **Render Passes** array as [explained before](#referencing-a-render-pass-within-a-flair-effect-layer).
+   - **Flair → Render Pass:** the index that materials use to tell passes apart. Use **8 to 15**: 1 is reserved, 2–5 are the control passes and 6–7 the custom passes.
+   - **Pass Info → UST Base Color / UST Normal / UST Scene Color:** which User Scene Texture each output writes to. Only fill in the ones that will be read and leave the rest empty (UST Normal is currently unused in Flair).
+   - Scene Capture → `Primitive Render Mode` → `Render Scene Primitives` or `Use ShowOnly List` depending on your needs
+3. Reference the Blueprint class in the effect layer's **Render Passes** array as [explained before](#referencing-a-pass).
 
-While the render pass asset has been setup, we need to configure the surface materials to render data onto the User Scene Texture too. This can be done by modifying the main `Flair_RenderPasses` material function found in `/Flair/Materials/_Functions`.
-
-When opened, locate the _Flair_Switch_ node and add an input element. The index number must correlate with your FlairRenderPass Blueprint's Render Pass index for things to work.
-
-:::tip
-When a pass writes a **UST Base Color**, materials see its index plus 16 (e.g. 19 instead of 3). `Flair_RenderPasses` removes the extra 16 with an _Fmod_ before the _Flair_Switch_, so you connect your pass at its normal index. If you read `Post Process Volume User Flags` in your own materials, add the same _Fmod_ by 16.
+:::danger[Destructive]
+You will be modifying nodes that are part of the Flair plugin, so updating Flair will overwrite your changes. Keep a note of the inputs you add and what they connect to, and add them again after an update.
 :::
 
-<div class="d-flex">
-<figure class="aio-ui-highres">
-<img src="/media/unreal/technical-artist-guide/effect-layers/render-passes/flair-switch.png" alt="The Flair_Switch node within Flair_RenderPasses" />
-<figcaption>The Flair_Switch node within Flair_RenderPasses</figcaption>
-</figure>
+Next, tell your surface materials what to render in the new pass. This can be done by modifying the main `Flair_RenderPasses` material function found in `/Flair/Materials/_Functions`.
+
+A Flair pass can write two sets of data at once (MRT, multiple render targets), so `Flair_RenderPasses` has **two** _Flair Switch_ nodes that use the same indices:
+
+| Switch writes to | Bit-depth | Used for | Example |
+|---|---|---|---|
+| **UST Scene Color** | 16-bit [0...inf] | The pass's main data | Distortion and Edge controls |
+| **UST Base Color** | 8-bit [0...1] | Related extra data | Feature Noise (Distortion), Thresholds (Edge) |
+
+Open it, find the _Flair Switch_ node for the texture your pass writes and add an input: its **Index** must match your pass's **Render Pass** number, so pass 8 is `Index [8]`. Every input must be connected.
+
+<div class="d-flex center">
 <figure class="aio-ui-highres">
 <img src="/media/unreal/technical-artist-guide/effect-layers/render-passes/flair-switch-add.png" alt="Adding a new pass to the Flair_Switch node" />
 <figcaption>Adding a new pass to the Flair_Switch node</figcaption>
 </figure>
+<figure class="aio-ui-highres">
+<img src="/media/unreal/technical-artist-guide/effect-layers/render-passes/flair-switch.png" alt="The Flair_Switch node within Flair_RenderPasses" />
+<figcaption>The Flair Switch node requires a connection to the new input</figcaption>
+</figure>
 </div>
 
-The new input will appear on the Flair Switch and you can proceed to connect whatever needs to be rendered in your new Render Pass.
+Connect what your pass should render to the new input, keeping within the range in the table above.
 
-:::caution
-We'd still recommend using the `Flair_CustomPass` material functions instead as the Flair_RenderPasses function might change with future updates.
-:::
+## Keeping Passes Light
 
-Every input of the _Flair_Switch_ is computed in every view, including the main render: material Switch and If nodes calculate all their inputs and only pick one at the end. If your pass needs expensive work, put it in a _Custom_ node that returns early outside your pass:
+Every input of both _Flair Switch_ nodes is computed in every view, including the main render: material Switch and If nodes calculate all their inputs and only pick one at the end. This applies to your own inputs and to the ready-made custom passes. If a pass needs expensive work, put it in a _Custom_ node that returns early outside that pass. Use 6 for `Flair_Custom1_Pass`, 7 for `Flair_Custom2_Pass`, or your own pass's index:
 
 ```hlsl
-// Only compute this in render pass 8
-[branch] if ((View.PostVolumeUserFlags % 16) != 8) {
+// Only compute this in Flair_Custom1_Pass (index 6)
+[branch] if ((View.PostVolumeUserFlags % 16) != 6) {
     return 0.0;
 }
 // expensive work here
 ```
 
-While additional render passes are quite fast to render, if performance is of outmost importance, feel free to butcher the `Flair_Switch` to have as little render passes as needed. However, be aware that you might have to rewire/recreate your changes to the `FlairRenderPasses` material function after a Flair update.
+## Pass Post-Processing
 
-## Adding Post-Process Materials to a Render Pass
-
-A render pass can also carry its own post-process materials. Any material listed in the render pass Blueprint's **Post Process Materials** array is automatically inserted at the **front** of the FlairStyle's post-process stack, before every effect layer material.
+A render pass can also carry its own post-process materials. Any material listed in the render pass Blueprint's **Post Process Materials** array is automatically inserted at the **front** of the Flair Style actor's post-process stack, before every effect layer material.
 
 This is useful for _composite_ or _decode_ passes: a material that reads the data your pass rendered into its User Scene Texture and resolves it before the effect layers consume it.
 
 To use it:
 
-1. Open your `FlairRenderPass` Blueprint and go to **Class Defaults**.
+1. Open your `FlairRenderPass` Blueprint class. Values set on a pass placed in a level are ignored.
 2. Find **Flair → Post Process Materials** and add your composite/decode material(s).
-3. Reference the pass in an effect layer's Render Passes array as usual.
-
-:::caution
-Set these in the Blueprint's **Class Defaults**, not on a pass instance you drag into a level for debugging. Flair reads the materials from the class defaults, so per-instance values are ignored by design.
-:::
-
-Like the passes themselves, these materials are **deduplicated by material asset**, so the same material listed by two different passes is only added once. They follow the render pass declaration order.
+3. Reference the pass in an effect layer's **Render Passes** array as usual.
 
 ## Pass Variants
 
@@ -116,10 +145,9 @@ A render pass can write up to three User Scene Textures, but most effect layers 
 To avoid this, create a **variant** of your pass that only writes the textures that are needed.
 
 1. Right-click your render pass Blueprint → **Duplicate**, so the variant starts with the same **Render Pass** index and settings
-2. In **Class Defaults**, clear the **Pass Info** UST names that are not needed
+2. Open the copy and clear the **Pass Info** UST names that are not needed
 3. Remove any **Post Process Materials** that read the textures you cleared
-4. Leave the **Render Pass** index untouched and change nothing else
-5. Reference the variant in the effect layers that only need those outputs
+4. Reference the variant in the effect layers that only need those outputs
 
 Passes sharing a Render Pass index are merged into a single capture that writes whichever textures the referenced variants ask for. Referencing only the lean variant renders one texture, referencing both renders both, always from one capture.
 
@@ -127,13 +155,11 @@ Passes sharing a Render Pass index are merged into a single capture that writes 
 Variants sharing an index can only differ in their UST names and Post Process Materials. If you need different Scene Capture settings, such as a ShowOnly list or a different `Primitive Render Mode`, use a different Render Pass index instead.
 :::
 
-If two variants of the same index write different texture names to the same slot, the first one is used and a warning names both passes.
+## Debugging Passes
 
-### Checking your work
+Set `r.PostProcessing.UserSceneTextureDebug 1` to always show the overlay, and set it back to `2` once you are done.
 
-Set `r.PostProcessing.UserSceneTextureDebug 1` in the console to always show the overlay, and set it back to `2` once you are done.
-
-- Yellow **Unused Output**: a texture is written but nothing reads it. Clear its name from the variant.
-- Red **Missing Input**: a texture is read but nothing writes it. Either reference a variant that writes it, or you cleared a name but kept the material that reads it.
+- Yellow **Unused Output**: a pass writes a texture that nothing reads. Clear its name in **Pass Info**, or use a [variant](#pass-variants) without it.
+- Red **Missing Input**: a material reads a texture that nothing writes. Check that the effect layer references a pass that writes it, and that the texture names match.
 
 Now that you know how to create your own render passes, let's learn how to do [Iterative Effect Layers](/unreal/technical-artist-guide/effect-layers/iterative/)!
