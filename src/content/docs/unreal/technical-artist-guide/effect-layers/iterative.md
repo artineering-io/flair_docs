@@ -25,12 +25,12 @@ Once a Flair Effect Layer has been defined as iterative, the **Iterative Context
 <figure class="aio-ui-highres"><img src="/media/unreal/technical-artist-guide/effect-layers/iterative/iterative-context.png" alt="Iterative context options of a PPM" /></figure>
 
 - **Iterative Context:** makes this material part of the iterative sequence
-- **Final Pass:** marks the material that reads the result of the iterations and ends the sequence. Its iteration parameter holds the number of iterations that ran.
+- **Final Pass:** marks the material that reads the result of the iterations and ends the sequence. Its iteration parameter holds the number of iterations that ran, which can be `0`, so guard any division by it.
 - **Iterations:** number of iterations (ping-pong passes) to perform. With `0`, the material is skipped and the final pass reads your starting data unchanged.
 - **Iterations Parameter Link:** sets the number of iterations from a scalar parameter, so you can change it without editing the layer. If that parameter uses a **Variant**, enter its full name (`Name` + `Variant`, e.g. `IterationsEdge`). A linked parameter **can't be keyed in Sequencer**, so it won't appear in the parameter track picker (see [Animating in Sequencer](/unreal/artist-guide/art-direction/sequencer/)).
 
 :::note
-Always end an iterative sequence with a **Final Pass**, even if it only copies the result.
+Follow each iterative material with its own **Final Pass**, even if it only copies the result.
 :::
 
 When **Iterations** is above 1, the material's icon changes. Keep the iterations as low as possible to maximize performance.
