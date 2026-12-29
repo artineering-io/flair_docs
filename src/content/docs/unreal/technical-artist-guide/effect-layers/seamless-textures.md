@@ -4,33 +4,32 @@ sidebar:
   order: 7
 ---
 
-Texture parameters within a Flair Effect Layer have the ability to become seamless through stochastic sampling over gaussianized versions thereof. This is used to create seamless canvases within Flair, but can be extrapolated to other uses, as well.
+Texture parameters in a Flair Effect Layer can be made seamless, so they cover the screen without visible tiling. Flair uses this for its canvases. The texture is read as a **height map** from its red channel, so it isn't meant for color textures.
 
-## Setup
+Both the Flair Effect Layer and the PPMs that read the texture need some setup.
 
-To setup support for seamless textures, both the Flair Effect Layer and the PPMs reading them need to be configured accordingly.
-
-### On the Flair Effect Layer
+## Making a Texture Seamless
 
 Fetch or create a texture parameter and enable `Seamless`.
 
 <figure class="aio-ui-highres"><img src="/media/unreal/technical-artist-guide/effect-layers/seamless-textures/seamless-parameter.png" alt="A seamless texture parameter" /></figure>
 
-This will preprocess the texture to create a gaussianized version thereof and its look-up-table (LUT). These new textures are stored under `/Flair/Cache/Canvases` as follows:
+Set the parameter's **Texture Picker Path** to the folder with your source textures, so artists don't see the processed ones.
 
-- `<SourceName>_Processed` — gaussianized version
+Flair then preprocesses the texture into a gaussianized version (its values reshaped into a bell curve, so patches blend without losing contrast) and a look-up table (LUT) that reverses it. Both are stored in `/Flair/Cache/Canvases`:
+
+- `<SourceName>_Processed` — gaussianized slopes (red, green) and height (blue)
 - `<SourceName>_InvLUT` — inverse LUT
 
-To avoid confusion from artists, you can set the `Texture Picker Path` to show only the original textures and not the processed ones. This keeps the cache's hidden.
+Flair only creates these when they don't exist yet. If you change the source texture, delete both so they're created again. Give each source texture a unique name, as textures with the same name share these files.
 
-### On the Post-Process Materials
+## Reading It in Your Material
 
-The material needs to read from the new textures instead of the original ones too. Please refer to `Flair_Canvas_Synthesis` to generate the seamless gaussianized version of the texture and `Flair_Canvas_Restore` to restore the seamless texture to its original un-gaussianized values.
+Your material needs to read the processed textures instead of the original. Add texture parameters named `_<Name>_Processed` and `_<Name>_InvLUT`, where `<Name>` is your texture parameter's name, and Flair fills them in.
 
-Both of these materials can be found under `/Flair/Materials/Canvas`.
+For an example, see these two materials in `/Flair/Materials/Canvas`:
 
-In `Flair_Canvas_Synthesis` you will notice an unconnected Canvas Texture node, this node is only meant to fetch the parameter within the Flair Effect Layer. For the actual synthesis, we read from `_CanvasTexture_Processed` instead (note the `_` prefix that declares it "private").
+- `Flair_Canvas_Synthesis` makes the seamless texture from `_CanvasTexture_Processed`. Its unconnected **Canvas Texture** node is only there so the parameter can be fetched into the layer.
+- `Flair_Canvas_Restore` uses `_CanvasTexture_InvLUT` to turn the result back into the original range of values.
 
-In `Flair_Canvas_Restore` we read from the synthetized UST and from the `_CanvasTexture_InvLUT` to restore the histogram of the original canvas texture.
-
-We are entering PPM authoring territory now, and while this guide is not meant to teach how to use the UE material editor, it is meant to facilitate working with Flair, so let's [create a Flair PPM](/unreal/technical-artist-guide/ppms/create/).
+Next, [create a Flair PPM](/unreal/technical-artist-guide/ppms/create/). This guide doesn't teach the Unreal material editor, only what you need to work with Flair.

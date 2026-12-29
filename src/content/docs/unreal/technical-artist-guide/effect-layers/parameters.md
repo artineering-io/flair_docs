@@ -64,7 +64,8 @@ Parameters with the same Name share **one value**, even across effect layers. To
 
 **Texture-specific:**
 
-- **Seamless**: if true, it preprocesses textures and derives parameters for texture synthesis automatically. Internal name: `bSeamless`
+- **Seamless**: prepares the texture so it can be [made seamless](/unreal/technical-artist-guide/effect-layers/seamless-textures/). Internal name: `bSeamless`
+- **Texture Picker Path** (exposed textures only): limits what artists can pick to the textures in this folder, e.g. `/Flair/Textures/Canvases`. Leave it empty to allow any texture.
 
 **Bool-specific:**
 
