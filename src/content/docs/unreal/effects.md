@@ -10,10 +10,16 @@ Each effect comes from one or more effect layers in `/Flair/Effects`. Add them t
 | Ambient Occlusion | `Flair_AO` |
 | Atmosphere | `Flair_Atmosphere_Tint` |
 | Bleeding | `Flair_Bleeding_2Pass`, `Flair_Bleeding_4Pass` |
-| Edge Darkening | `Flair_Edge_Darkening` |
+| Blur | `Flair_Blur` |
+| Canvas | `Flair_Canvas`, `Flair_Canvas_Shading`, `Flair_Canvas_Distortion`, `Flair_Canvas_Override` |
+| Edge Darkening | `Flair_Edge_Detection`, `Flair_Edge_Darkening` |
 | Lines | `Flair_Line_Detection`, `Flair_Line_Dilation`, `Flair_Line_Drawing` |
-| Pigment | `Flair_Pigment_Density` |
+| Pigment | `Flair_Pigment_Density`, `Flair_Pigment_Saturation`, `Flair_Pigment_Variation` |
 | Sketch Lines | `Flair_Line_Sketch`, part of the Sketch add-on in `/Game/FlairStyles/Sketch/Effects` |
+
+Some layers need others, such as `Flair_Beauty`, which keeps a copy of the rendered image. Flair inserts them for you when you add a layer.
+
+`Flair_Override_Albedo` replaces the base colors, and `Flair_Inspector` helps you [troubleshoot User Scene Textures](/unreal/technical-artist-guide/ppms/authoring/).
 
 The [Mix-and-Match Flair Effect Layers](/unreal/technical-artist-guide/mix-and-match/) walkthrough builds a lines style from the line layers.
 
