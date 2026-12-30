@@ -1,5 +1,6 @@
 ---
 title: Create a Flair Effect Layer
+description: Create your own Flair Effect Layer, the reusable data asset behind every stylized effect in Flair for Unreal Engine.
 sidebar:
   label: Create
   order: 1

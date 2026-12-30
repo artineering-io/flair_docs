@@ -1,5 +1,6 @@
 ---
 title: Control Definitions
+description: Define the art-direction controls of your Flair effects, so artists can adjust them per material with NoiseFX.
 sidebar:
   order: 4
 ---

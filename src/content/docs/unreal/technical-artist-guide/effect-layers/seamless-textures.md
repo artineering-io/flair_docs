@@ -1,5 +1,6 @@
 ---
 title: Seamless Textures
+description: Make height textures such as canvas and paper tile without visible repetition in Flair for Unreal Engine.
 sidebar:
   order: 7
 ---

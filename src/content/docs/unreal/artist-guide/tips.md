@@ -1,6 +1,6 @@
 ---
 title: Tips and Best Practices
-description: Habits that make working with Flair easier.
+description: "Tips for working with Flair in Unreal Engine: finding a starting preset, versioning presets and saving materials."
 sidebar:
   order: 9
 ---

@@ -1,5 +1,6 @@
 ---
 title: Authoring Flair PPMs
+description: "Avoid common pitfalls in Unreal Engine post-process materials: outputs, naming, Custom nodes and debugging USTs."
 sidebar:
   label: Authoring
   order: 2

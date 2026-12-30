@@ -1,6 +1,6 @@
 ---
 title: Style Presets
-description: Save and load styles.
+description: Load, save and share Flair style presets in Unreal Engine to switch the stylized look of your scene in one click.
 sidebar:
   order: 5
 ---

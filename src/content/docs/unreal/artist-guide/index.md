@@ -1,6 +1,6 @@
 ---
 title: Artist Guide
-description: The artist guide to using Flair's stylized rendering framework in Unreal Engine.
+description: "Learn to stylize Unreal Engine scenes with Flair: style presets, parameters, NoiseFX and animation in Sequencer."
 sidebar:
   label: Overview
   order: 0

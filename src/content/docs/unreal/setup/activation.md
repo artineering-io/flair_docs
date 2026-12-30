@@ -1,6 +1,6 @@
 ---
 title: Activation
-description: Activate your Flair license in Unreal Engine.
+description: Activate and manage your Flair license in Unreal Engine, including studio seats, offline use and render farms.
 sidebar:
   order: 2
 ---

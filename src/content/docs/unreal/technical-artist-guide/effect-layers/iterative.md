@@ -1,5 +1,6 @@
 ---
 title: Iterative Effect Layers
+description: Loop post-process materials in Unreal Engine with Flair's iterative effect layers and ping-pong rendering.
 sidebar:
   label: Iterative Layers
   order: 6

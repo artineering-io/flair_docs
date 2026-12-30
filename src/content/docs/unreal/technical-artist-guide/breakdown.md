@@ -1,5 +1,6 @@
 ---
 title: Technical Breakdown
+description: "How Flair for Unreal Engine fits together: style presets, Flair Slabs, effect layers, art-direction tools and output."
 sidebar:
   label: Technical Breakdown
   order: 2

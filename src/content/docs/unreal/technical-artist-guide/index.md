@@ -1,6 +1,6 @@
 ---
 title: Technical Artist Guide
-description: The technical artist guide to authoring Flair styles with effect layers in Unreal Engine.
+description: Author your own Flair styles in Unreal Engine with effect layers, render passes and post-process materials.
 sidebar:
   label: Overview
 ---

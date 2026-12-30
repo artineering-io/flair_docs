@@ -1,5 +1,6 @@
 ---
 title: Artist Breakdown
+description: See how style presets, the Flair Style actor and NoiseFX work together to stylize your Unreal Engine scenes.
 sidebar:
   label: Artist Breakdown
   order: 3

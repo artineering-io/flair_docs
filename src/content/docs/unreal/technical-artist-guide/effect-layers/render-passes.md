@@ -1,5 +1,6 @@
 ---
 title: Render Passes
+description: Capture extra scene data in Unreal Engine with Flair render passes, and create custom passes for your own effects.
 sidebar:
   label: Render Passes
   order: 5

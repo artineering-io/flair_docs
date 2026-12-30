@@ -1,5 +1,6 @@
 ---
 title: Create a Flair PPM
+description: Create and configure an Unreal Engine post-process material for Flair, then add it to a Flair Effect Layer.
 sidebar:
   label: Create
   order: 1

@@ -1,5 +1,6 @@
 ---
 title: Prepare Your Project for Flair
+description: Set up your Unreal Engine project for Flair by adding Flair Slabs to opaque, translucent and decal materials.
 sidebar:
   label: Prepare Your Project
   order: 2

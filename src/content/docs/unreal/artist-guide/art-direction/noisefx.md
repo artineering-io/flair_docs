@@ -1,6 +1,6 @@
 ---
 title: NoiseFX
-description: Art-direct effects procedurally per material.
+description: Art-direct stylized effects per material in Unreal Engine with procedural noise, using Flair's NoiseFX tool.
 sidebar:
   order: 7
 ---

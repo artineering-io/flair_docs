@@ -1,6 +1,6 @@
 ---
 title: Installation
-description: Install Flair for Unreal Engine into your project.
+description: Install Flair for Unreal Engine on Windows, macOS or Linux, with system requirements and optional plugins.
 sidebar:
   order: 1
 ---

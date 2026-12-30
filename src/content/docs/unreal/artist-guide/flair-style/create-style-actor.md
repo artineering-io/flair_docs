@@ -1,5 +1,6 @@
 ---
 title: Create a Flair Style Actor
+description: Add a Flair Style actor to your Unreal Engine level and choose between a bounded and an unbound stylized look.
 sidebar:
   label: Create
   order: 4

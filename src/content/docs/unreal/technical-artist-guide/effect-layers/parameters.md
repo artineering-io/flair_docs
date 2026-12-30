@@ -1,5 +1,6 @@
 ---
 title: Effect Layer Parameters
+description: Expose material parameters to artists in Unreal Engine, and set their defaults, ranges and grouping in Flair.
 sidebar:
   label: Parameters
   order: 3

@@ -1,6 +1,6 @@
 ---
 title: Animating in Sequencer
-description: Animate a Flair Style's parameters over time.
+description: Animate Flair style parameters in Unreal Engine's Sequencer so your stylized look evolves across a shot.
 sidebar:
   order: 8
 ---

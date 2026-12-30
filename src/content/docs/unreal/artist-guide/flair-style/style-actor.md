@@ -1,6 +1,6 @@
 ---
 title: Breaking down the Flair Style Actor
-description: The parameters and effect layers of a Flair Style.
+description: Adjust a stylized look through the parameters and effect layers of the Flair Style actor in Unreal Engine.
 sidebar:
   label: Breakdown
   order: 6

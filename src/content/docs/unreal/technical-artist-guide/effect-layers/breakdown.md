@@ -1,5 +1,6 @@
 ---
 title: Breaking down the Flair Effect Layer
+description: Every property of a Flair Effect Layer, from render passes and post-process materials to parameters and controls.
 sidebar:
   label: Breakdown
   order: 2

@@ -1,5 +1,6 @@
 ---
 title: Mix-and-Match Flair Effect Layers
+description: Build a stylized line rendering look in Unreal Engine by combining ready-made Flair Effect Layers.
 sidebar:
   label: Mix-and-Match Effects
   order: 1

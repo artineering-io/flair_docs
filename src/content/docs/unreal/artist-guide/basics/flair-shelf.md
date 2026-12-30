@@ -1,5 +1,6 @@
 ---
 title: Flair Shelf
+description: Open the Flair shelf in Unreal Engine to reach style presets, your Flair Style actor, materials, NoiseFX and the documentation.
 sidebar:
   order: 1
 ---
