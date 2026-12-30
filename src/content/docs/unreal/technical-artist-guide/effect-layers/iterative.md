@@ -14,7 +14,7 @@ Iterative effect layers let you loop Post-Process Materials as many times as an 
 
 ## Making a layer iterative
 
-By setting a Flair Effect Layer as an **Iterative Effect**, new options will appear and post-process materials gain additional properties for ping-pong rendering.
+When you mark a Flair Effect Layer as an **Iterative Effect**, new options appear and its post-process materials gain additional properties for ping-pong rendering.
 
 If a material needs to know which iteration it's on, give it a scalar parameter called `Iteration`, which counts up from `0`. You can change that name in **Iteration Parameter Name**.
 

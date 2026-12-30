@@ -32,7 +32,7 @@ Each element of the `Control Definitions` array has these settings:
 
 #### Control schema
 
-There are currently 4 control targets with 3 channels each, giving **12 control slots** per style. The targets are named by intent, so that following this schema lets art direction carry across styles:
+There are currently 4 control targets with 3 channels each, giving **12 control slots** per style. The targets are named by intent, so following this schema lets art direction carry across styles:
 
 | Target | R | G | B |
 | --- | --- | --- | --- |

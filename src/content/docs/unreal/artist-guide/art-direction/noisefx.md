@@ -18,7 +18,7 @@ To apply NoiseFX, select objects and drag a slider for the effect you want to co
 
 From top to bottom, these are the different elements of the NoiseFX tool.
 
-## Header
+## Header buttons
 
 On top, you will find the _NoiseFX header_ and three buttons:
 
@@ -64,7 +64,7 @@ To the right of the preview icon, you will find two buttons.
 <img src="/media/unreal/artist-guide/noisefx/noisefx-reset.png" alt="Reset" />
 </figure>
 
-This button resets the NoiseFX values for that effect, allowing to start anew or completely remove its influence. This button is smaller than the Reset _ALL_ NoiseFX button at the top-right of the window.
+This button resets the NoiseFX values for that effect, so you can start over or remove its influence completely. This button is smaller than the Reset _ALL_ NoiseFX button at the top-right of the window.
 
 </div>
 
@@ -73,7 +73,7 @@ This button resets the NoiseFX values for that effect, allowing to start anew or
 <img src="/media/unreal/artist-guide/noisefx/toggle.png" alt="Toggle" />
 </figure>
 
-This button toggles the NoiseFX on/off to visualize the influence that the noise makes for the style.
+This button toggles the NoiseFX on/off to visualize the noise's influence on the style.
 
 </div>
 
@@ -98,7 +98,7 @@ Select the objects you want to modify and drag one of the four sliders. They are
 - **Shift** - Shifts the noise towards positive or negative values.  
 Leave **Noise** at zero to use it on its own, for more or less of an effect everywhere.
 
-## Internal workings
+## Where settings are stored
 
 The NoiseFX tool abstracts various material parameters and simplifies the toggling and modifying thereof in the Material Details panel.
 

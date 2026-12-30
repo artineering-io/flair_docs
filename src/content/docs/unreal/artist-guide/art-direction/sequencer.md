@@ -25,7 +25,7 @@ Track channels use the same friendly parameter names you see in the Details pane
 ## Key your animation
 
 - Scrub to a time, then change the value next to the parameter **in Sequencer** to add a key. Changes in the Details panel don't add keys.
-- As you move the playhead, the Style updates **live** in the viewport so you can see the result while you work.
+- As you move the playhead, the style updates **live** in the viewport so you can see the result while you work.
 - To animate more parameters, repeat step 2. They all go on the same **Flair Parameters** track.
 
 ## Values restore automatically

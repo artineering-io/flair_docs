@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-Flair Effect Layers are quite powerful as they contain much more than just a collection of Post-Process Materials (PPMs), they contain everything to make and control an effect. Make sure to [create a Flair Effect Layer](/unreal/technical-artist-guide/effect-layers/create/) to follow along.
+Flair Effect Layers are quite powerful: they contain much more than a collection of Post-Process Materials (PPMs), namely everything to make and control an effect. Make sure to [create a Flair Effect Layer](/unreal/technical-artist-guide/effect-layers/create/) to follow along.
 
 <figure class="aio-ui-highres">
 <img src="/media/unreal/technical-artist-guide/effect-layers/breakdown/empty-layer.png" alt="An empty Flair Effect Layer" />
@@ -119,4 +119,4 @@ The list of definitions within this layer with its control name, target, channel
 <figcaption>The control definitions from the <code>Flair_Line_Dilation</code> effect layer.</figcaption>
 </figure>
 
-All these properties can be defined within an effect layer to generate and fully control an effect. With this foundation, let's dive deeper into the most used property [Effect Layer Parameters](/unreal/technical-artist-guide/effect-layers/parameters/).
+All these properties can be defined within an effect layer to generate and fully control an effect. With this foundation, let's dive deeper into the most used property: [Effect Layer Parameters](/unreal/technical-artist-guide/effect-layers/parameters/).

@@ -30,7 +30,7 @@ A Flair Style actor you place yourself is **bounded**: its effects only apply wh
 
 | Mode | Behavior |
 | --- | --- |
-| **Unbound** | Affects the entire scene. Simplest setup recommended for most use cases. |
+| **Unbound** | Affects the entire scene. The simplest setup, recommended for most cases. |
 | **Bounded** | Affects only the area inside the volume. Supports **blend radius** for smooth transitions. |
 
 **Blend Weight** is the style's master switch. At `0`, the style is off.

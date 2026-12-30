@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-Flair Effect Layers are the building blocks of a Flair style, and are derived from a `UDataAsset`. As such, they are reusable assets that only contain the data defining the effect layer, which is interpreted by every Flair Style actor referencing it.
+Flair Effect Layers are the building blocks of a Flair style, and are stored as data assets. As such, they are reusable assets that only contain the data defining the effect layer, which is interpreted by every Flair Style actor referencing it.
 
 Flair contains its base effect layers in `/Flair/Effects` and add-ons bring their own in `/Game/FlairStyles/<AddOn>/Effects`.
 
@@ -18,7 +18,7 @@ The Flair Effect Layer is created directly from the **Content Browser** via the 
 3. Choose **Flair Effect Layer** and name the asset
    <figure class="aio-ui-highres"><img src="/media/unreal/technical-artist-guide/effect-layers/create/create-menu.png" alt="The Flair submenu of the Content Browser" /></figure>
 
-This creates a new `UFlairEffectLayer` data asset in the folder, ready to hold everything a post-processing effect needs.
+This creates a new Flair Effect Layer asset in the folder, ready to hold everything a post-processing effect needs.
 
 Once saved, the Flair Effect Layer can be added to any Flair Style actor.
 

@@ -32,7 +32,7 @@ We recommend fetching them, and prefixing the parameters you don't want fetched 
 <figcaption>An empty parameter element.</figcaption>
 </figure>
 
-A parameter is **orphaned** when none of the referenced PPMs or MPCs has its `Name`. It's highlighted in orange so that it can be easily tracked to rename or delete it. **Source Name** shows which PPMs and MPCs define each parameter, which helps when tracking one down.
+A parameter is **orphaned** when none of the referenced PPMs or MPCs has its `Name`. It's highlighted in orange so you can find it and rename or delete it. **Source Name** shows which PPMs and MPCs define each parameter, which helps when tracking one down.
 
 Collapsed elements show each parameter's name and default value.
 
@@ -88,10 +88,6 @@ Flair reserves **1 to 2000** within the UI Order for your own parameters so they
 
 - **Vector Dimension**: Number of channels shown for Vector parameters (default: Vec2)
 - **Vector Labels:** Custom labels for vector channels (comma-separated, e.g., "U,V" or "R,G,B"). Falls back to X,Y,Z,W
-
-**Texture-specific:**
-
-- **Texture Picker**: Content path filter for the texture picker. When specified, only textures under this path are shown (e.g., "/Flair/Textures/Canvases"). When empty, the picker is unrestricted.
 
 **Scalar-specific**:
 

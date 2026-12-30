@@ -66,7 +66,7 @@ Use your own copy of these functions instead of editing Flair's, as updating Fla
 
 For the second pass, repeat with `Flair_CustomRenderPass2`. To go back to Flair's version, remove the line and restart the editor.
 
-:::caution[Watch out for Performance]
+:::caution[Performance]
 Materials compute these functions in every pass, including the main render, so [keep them light](#keeping-passes-light).
 :::
 
@@ -84,7 +84,7 @@ Create your own pass when the two ready-made ones aren't enough.
    - **Flair → Render Pass:** the index that materials use to tell passes apart. Use **8 to 15**: 1 is reserved, 2–5 are the control passes and 6–7 the custom passes.
    - **Pass Info → UST Base Color / UST Normal / UST Scene Color:** which User Scene Texture each output writes to. Only fill in the ones that will be read and leave the rest empty (UST Normal is currently unused in Flair).
    - Scene Capture → `Primitive Render Mode` → `Render Scene Primitives` or `Use ShowOnly List` depending on your needs
-3. Reference the Blueprint class in the effect layer's **Render Passes** array as [explained before](#referencing-a-pass).
+3. Reference the Blueprint class in the effect layer's **Render Passes** array as [explained above](#referencing-a-pass).
 
 :::danger[Destructive]
 You will be modifying nodes that are part of the Flair plugin, so updating Flair will overwrite your changes. Keep a note of the inputs you add and what they connect to, and add them again after an update.

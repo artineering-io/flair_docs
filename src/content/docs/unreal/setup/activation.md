@@ -24,7 +24,7 @@ You can open the picker again at any time from the [License Manager](#license-ma
 ### With a license key
 You activate your Flair license key by choosing `With a license key`, entering the **activation key** and clicking on `Activate`.
 
-The activation key is sent to you via email shortly after [making your purchase](https://artineering.io/software/flair#pricing), unless you purchased via [Fab](https://www.fab.com/listings/###) which comes pre-activated. Activating a key needs an internet connection, as the key is checked with our license server before it is saved.
+The activation key is sent to you via email shortly after [making your purchase](https://artineering.io/software/flair#pricing), unless you purchased via Fab which comes pre-activated. Activating a key needs an internet connection, as the key is checked with our license server before it is saved.
 
 If the key is valid, you will be prompted with the [**End-User-License Agreement (EULA)**](#end-user-license-agreements-eulas), which must be accepted to use Flair. This happens only when you enter a key.
 
@@ -67,7 +67,7 @@ Until then, the option is shown but disabled in the activation picker. [**Get in
 ### Free version
 You activate the free version of Flair by choosing `Free version` and clicking on `Activate`.
 
-This will prompt the [**End-User-License Agreement (EULA)**](#end-user-license-agreements-eulas), which must be accepted to use Flair. The free version has every feature of Flair, but the viewport, renders and cooked games are watermarked.
+This shows the [**End-User License Agreement (EULA)**](#end-user-license-agreements-eulas), which must be accepted to use Flair. The free version has every feature of Flair, but the viewport, renders and cooked games are watermarked.
 
 Once you've accepted it, Flair won't ask you again. To activate a license later, open the [License Manager](#license-manager).
 
@@ -150,6 +150,7 @@ By doing so, you agree to the EULA of that license. Make sure whoever is account
 
 The EULAs for each license can be found below:
 - [Flair Studio EULA](https://artineering.io/legal/flair-studio-eula)
+- Flair Individual EULA (coming soon)
 - Flair Game EULA (coming soon)
 - [Flair Community EULA](https://artineering.io/legal/flair-community-eula)
 - [Flair Free EULA](https://artineering.io/legal/flair-free-eula)

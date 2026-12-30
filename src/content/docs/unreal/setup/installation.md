@@ -13,9 +13,11 @@ sidebar:
 | Linux | Rocky 9+ (RHEL 9), Unreal Engine 5.8+ | 8 GB | 16 GB |
 | macOS | macOS 15+ | n/a | 24 GB |
 
+Packaging for mobile requires **Unreal Engine 5.8 or newer**.
+
 ## Installation
 
-1. Download Flair for Unreal, and the style add-ons.
+1. Download Flair for Unreal Engine and any style add-ons.
 2. Close your UE project.
 3. Extract the Flair plugin into the project's `Plugins/` folder.
 4. If you downloaded add-ons, extract them from the `FlairStyles (YYYY-MM-DD).zip` bundle into the project's `Content/` folder, so you end up with `Content/FlairStyles/<AddOn>/`.

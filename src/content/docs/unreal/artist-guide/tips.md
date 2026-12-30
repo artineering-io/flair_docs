@@ -5,7 +5,7 @@ sidebar:
   order: 9
 ---
 
-Here are some of the hottest Tips and Best Practices we recommend:
+A few habits we recommend:
 
 - Use [style presets](/unreal/artist-guide/flair-style/style-presets/) to quickly switch between looks and find a good starting point
 - Experiment with the Flair Style parameters and save presets of interesting results

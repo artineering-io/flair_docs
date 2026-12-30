@@ -17,7 +17,7 @@ To render at a lower resolution, set **Post-Process Material → User Texture Di
 
 ### Output format
 
-A properly configured Flair PPM renders to four channels (RGBA). However, the alpha channel is clamped between 0…1 by UE (even in PPMs).
+A properly configured Flair PPM renders to four channels (RGBA). However, the alpha channel is clamped to 0…1 by UE (even in PPMs).
 
 - RGB [-inf...inf]
 - A [0...1]
@@ -33,7 +33,7 @@ Turn **Post-Process Material → Is Blendable** off for materials that write to 
 ## Naming conventions
 
 - Use **PascalCase** for all parameter names (e.g., `BleedIntensity`, `EdgeWidth`, `CanvasColor`).
-- Prefix private parameters with `_` to exclude them from Flair parameter management e.g., `_InternalThreshold`.
+- Prefix private parameters with `_` to exclude them from Flair parameter management, e.g., `_InternalThreshold`.
 - Parameters with the same name share one control, even across materials. To set them separately, give them distinct names (e.g., `EdgeBlurIntensity` and `FillBlurIntensity`).
 - Iterative PPM instances use `_A` and `_B` suffixes, placed in the same folder as the base material. See [Iterative Effect Layers](/unreal/technical-artist-guide/effect-layers/iterative/) to learn more.
 
@@ -55,7 +55,7 @@ Epic Games recommends using the node graph whenever possible, as it stays compat
 
 The resolution you see can differ from that of Unreal's internal buffers, so use the right one.
 
-_ScreenResolution_ is the node that provides the Visible Resolution plug that even respects "Constrain Aspect Ratio" within cameras. In UE HLSL equivalent: `View.ViewSizeAndInvSize.xy`
+The **ScreenResolution** node's **Visible Resolution** output even respects a camera's **Constrain Aspect Ratio**. Its HLSL equivalent is: `View.ViewSizeAndInvSize.xy`
 
 ### Visualize User Scene Textures (USTs)
 
@@ -83,7 +83,7 @@ vis UST.Flair_ThresholdOffset uv2 sat
 
 To disable the visualization, just type `vis 0`.
 
-To learn more, the only official documentation about the command is available through `vis help`.
+The only official documentation for the command is `vis help`.
 
 ### Best practices for working with custom nodes
 
