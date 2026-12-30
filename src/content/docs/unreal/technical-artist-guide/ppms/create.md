@@ -19,7 +19,7 @@ You can create a **Flair Post-Process Material**, which comes preconfigured:
 
 The new material is a copy of `/Flair/Materials/PPM_FlairBase`. The only setting left to configure is **Post-Process Material → User Scene Texture**: name the texture your material writes to, or leave it empty to write to the scene color.
 
-## Configuring a Material Manually
+## Configuring a material manually
 
 To set up your own material instead, create a normal Unreal material and change these settings:
 
@@ -30,7 +30,7 @@ To set up your own material instead, create a normal Unreal material and change 
 - **Post-Process Material → Output Alpha:** True
 - **Post-Process Material → Disable Pre Exposure Scale:** True
 
-## Adding It to an Effect Layer
+## Adding it to an effect layer
 
 Add your material to the **Post-Process Materials** array of a Flair Effect Layer.
 

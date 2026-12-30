@@ -16,7 +16,7 @@ Each parameter gets its value from a three-tier cascade, where each level overri
 2. **Effect layer:** its `Default Value` overrides the material. It's also where exposed parameters start.
 3. **Flair Style actor:** the artist's value overrides the effect layer (exposed parameters only).
 
-## Creating a Parameter
+## Creating a parameter
 
 Create effect layer parameters automatically with the `Fetch Parameters` button ([documented in the breakdown](/unreal/technical-artist-guide/effect-layers/breakdown/#fetch-parameters)), which reads them from the PPMs and MPCs referenced by the layer, or add array elements by hand.
 
@@ -36,23 +36,23 @@ A parameter is **orphaned** when none of the referenced PPMs or MPCs has its `Na
 
 Collapsed elements show each parameter's name and default value.
 
-## Parameter Configuration
+## Parameter configuration
 
 Each element of the `Parameters` array has these settings:
 
-### Name and Variant
+### Name and variant
 
 - **Name:** the material parameter to drive, matching its name in the PPM or MPC (convention: PascalCase).
 - **Variant:** an optional suffix to control same-named parameters separately.
 
 Parameters with the same Name share **one value**, even across effect layers. To separate them, give each layer's parameter its own Variant: `LightingBlend` with `Edge` and `Line` becomes `LightingBlendEdge` and `LightingBlendLine`. Variants won't separate PPMs within the same layer.
 
-### Exposed vs. Unexposed
+### Exposed vs. unexposed
 
 - **Exposed** (`bExposed`): Appears on each Flair Style actor. Artists tweak it per level or per shot, and can [animate it in Sequencer](/unreal/artist-guide/art-direction/sequencer/) (except textures and iteration counts).
 - **Unexposed**: Hidden from artists. Its `Default Value` applies to every Flair Style actor using the layer, unless another enabled layer exposes the same parameter. Good for thresholds and iteration counts that should stay fixed.
 
-### Type and Default Value
+### Type and default value
 
 - **Type:** Scalar, Vector, Color, Texture, Enum, or Bool
 - **Default Value:** Type-specific default value (overridden if exposed). Internal name: `DefaultValue`
@@ -98,7 +98,7 @@ Flair reserves **1 to 2000** within the UI Order for your own parameters so they
 - **Min/Max**: hard limits. To remove one, set **Min Value** above **Soft Min Value**, or **Max Value** below **Soft Max Value**.
 - **SoftMin/SoftMax**: slider drag range (users can type values beyond this range)
 
-## Shared Parameters
+## Shared parameters
 
 Layers that define a parameter with the same Name and Variant share it, so artists see a single setting that drives them all.
 

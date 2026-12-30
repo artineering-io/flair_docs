@@ -32,8 +32,8 @@ graph LR
 
 From an artist's perspective, Flair for Unreal Engine currently consists of only three elements:
 
-- A **Style Preset** can **load or save** the details of a **Flair Style Actor**, including its style parameters and effect layers.
-- The **Flair Style Actor** lives in your level and holds the **style parameters and effect layers** that define the style.
-- **NoiseFX** has the **controls to art-direct effects per material**. The Flair Style Actor defines which controls it offers.
+- A **Style Preset** can **load or save** the details of a **Flair Style actor**, including its style parameters and effect layers.
+- The **Flair Style actor** lives in your level and holds the **style parameters and effect layers** that define the style.
+- **NoiseFX** has the **controls to art-direct effects per material**. The Flair Style actor defines which controls it offers.
 
 The heart of Flair within Unreal Engine lies in the Flair Style actor, so it's time to [create a Flair Style actor](/unreal/artist-guide/flair-style/create-style-actor/).

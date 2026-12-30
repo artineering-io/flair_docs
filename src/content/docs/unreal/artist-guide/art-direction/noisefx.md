@@ -49,7 +49,7 @@ Reset _ALL_ button, which resets every effect listed in the window, on the selec
 
 </div>
 
-## NoiseFX Widgets
+## NoiseFX widgets
 
 Each style has different effects, therefore, the noise widgets (sections) will vary depending on the currently loaded style. Each widget handles a specific effect within the style e.g., _Lighting_, _Pigment turbulence_, _Color bleeding_.
 
@@ -106,6 +106,6 @@ The NoiseFX tool abstracts various material parameters and simplifies the toggli
 
 The parameters are found within each material when opening the `~ Flair FX` group in the Material Details.
 
-Style authors use **Control Definitions** within each Flair Effect layer to define which NoiseFX widgets will be available for artists to use. You can learn how to create your own definitions in the [Technical Artist Guide](/unreal/technical-artist-guide/).
+Style authors use **Control Definitions** within each Flair Effect Layer to define which NoiseFX widgets will be available for artists to use. You can learn how to create your own definitions in the [Technical Artist Guide](/unreal/technical-artist-guide/).
 
 Next, let's look at [Animating in Sequencer](/unreal/artist-guide/art-direction/sequencer/).

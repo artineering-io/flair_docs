@@ -69,7 +69,7 @@ From a technical artist's perspective, Flair for Unreal Engine consists of five 
 
 - The **Style Presets** containing **parameter values and effect layer references** of a Flair style. Presets are saved in plain-text _.json_ files, making them revision-friendly and platform agnostic.
 - The [**Flair Slab**](/unreal/artist-guide/basics/prepare-project/#the-flair-slab), a material function in each of your master materials that **renders the data Flair needs to stylize** on each render pass.
-- The **Flair Style Actor** containing **parameters and effect layers** defining the style within a level. Effect layers are the building blocks of a style and the most important concept within Flair.
+- The **Flair Style actor** containing **parameters and effect layers** defining the style within a level. Effect layers are the building blocks of a style and the most important concept within Flair.
 - The **Art-direction Tools**, whose controls come from each effect layer's control definitions. NoiseFX stores its settings in your material instances, and the control passes turn them into buffers that the post-process materials read.
 - The **Output** of the post-process materials, which either replaces the scene image or goes into a User Scene Texture (UST) that later materials read.
 

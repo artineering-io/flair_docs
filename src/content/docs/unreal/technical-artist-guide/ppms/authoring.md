@@ -30,14 +30,14 @@ On mobile the default is 11/11/10-bit, with no negative values and no alpha. Set
 
 Turn **Post-Process Material → Is Blendable** off for materials that write to the scene color. Otherwise, an effect used by two overlapping Flair Styles only runs once. A **Flair Post-Process Material** already has it off.
 
-## Naming Conventions
+## Naming conventions
 
 - Use **PascalCase** for all parameter names (e.g., `BleedIntensity`, `EdgeWidth`, `CanvasColor`).
 - Prefix private parameters with `_` to exclude them from Flair parameter management e.g., `_InternalThreshold`.
 - Parameters with the same name share one control, even across materials. To set them separately, give them distinct names (e.g., `EdgeBlurIntensity` and `FillBlurIntensity`).
 - Iterative PPM instances use `_A` and `_B` suffixes, placed in the same folder as the base material. See [Iterative Effect Layers](/unreal/technical-artist-guide/effect-layers/iterative/) to learn more.
 
-## Tips and Tricks
+## Tips and tricks
 
 ### Node-based vs custom node
 

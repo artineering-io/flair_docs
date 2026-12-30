@@ -2,7 +2,7 @@
 title: Breaking down the Flair Style Actor
 description: The parameters and effect layers of a Flair Style.
 sidebar:
-  label: Style Actor Breakdown
+  label: Breakdown
   order: 6
 ---
 
@@ -51,7 +51,7 @@ You can also set parameters from Blueprint, with **Set Scalar Parameter**, **Set
 
 Most exposed parameters can also be **animated over time** in Unreal's Sequencer. Learn more at [Animating in Sequencer](/unreal/artist-guide/art-direction/sequencer/).
 
-### Parameter Types
+### Parameter types
 
 | Type | Control | Description |
 | --- | --- | --- |

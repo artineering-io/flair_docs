@@ -6,7 +6,7 @@ sidebar:
 
 Control definitions configure the art-direction controls available to [NoiseFX](/unreal/artist-guide/art-direction/noisefx/) and future tools. They are authored on Flair Effect Layers and gathered by the Flair Style actor to populate the art-direction tools.
 
-## Creating a Control Definition
+## Creating a control definition
 
 Add an element to the `Control Definitions` array of a Flair Effect Layer.
 
@@ -19,18 +19,18 @@ Add an element to the `Control Definitions` array of a Flair Effect Layer.
 
 Collapsed elements show each control's Effect name, Target and Channel.
 
-## Control Configuration
+## Control configuration
 
 Each element of the `Control Definitions` array has these settings:
 
-### Target and Channel
+### Target and channel
 
 - **Target:** Pigment, Distortion, Edge or Abstraction
 - **Channel:** R, G, or B within the control target. Alpha is reserved for blending, so don't read it as a fourth control.
 
 **Target** and **Channel** decide which control slot it drives, whatever its **Effect** name is.
 
-#### Control Schema
+#### Control schema
 
 There are currently 4 control targets with 3 channels each, giving **12 control slots** per style. The targets are named by intent, so that following this schema lets art direction carry across styles:
 
@@ -41,14 +41,14 @@ There are currently 4 control targets with 3 channels each, giving **12 control 
 | **Edge Control** | Edge | Width | Transition |
 | **Abstraction Control** | Abstraction | Detail | Blending |
 
-### Name and Labels
+### Name and labels
 
 - **Effect:** The name of the control, used by art-direction tools and to de-duplicate controls across layers
 - **Description:** A short description of the control, for art-direction tools to show
 - **Increase/Decrease Label:** Names for the two directions of the control
 - **Noise Label:** Name for the control's noise option (e.g., "Turbulence")
 
-### Range and Order
+### Range and order
 
 - **Only Positive:** tells art-direction tools that the control takes positive values only. It doesn't clamp, so use `max(value, 0)` if your effect can't take negatives.
 - **UIOrder:** Sort order in art-direction tools (lower values appear first). Use gaps (e.g., 10, 20, 30) to allow future insertions without renumbering.
@@ -57,7 +57,7 @@ There are currently 4 control targets with 3 channels each, giving **12 control 
 Flair reserves **1 to 99** within the UIOrder for your own control definitions so they appear above Flair's controls.
 :::
 
-## Connecting to Your Effect
+## Connecting to your effect
 
 A control definition describes a control, but it doesn't wire it up. For the effect to respond, the layer also needs:
 
@@ -82,7 +82,7 @@ Once the control render pass has been referenced, the Flair Slab writes the cont
 - `{Control}NFX`: static switch that enables the noise, e.g. `PigmentationNFX`
 - `{Control}{Attribute}NFX`: its settings, where `{Attribute}` is `Scale`, `Intensity`, `Phase`, `Shift` or `Type`, e.g. `ApplicationIntensityNFX`
 
-## Shared Controls
+## Shared controls
 
 Layers that define a control with the same **Effect** name (ignoring case) share it, so artists see a single control. The Flair Style actor gathers the controls of all enabled layers and sorts them by `UIOrder`.
 

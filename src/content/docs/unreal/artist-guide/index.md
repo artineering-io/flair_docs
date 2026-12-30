@@ -27,7 +27,7 @@ Flair is a post-processing framework for Unreal Engine that lets you create **st
 
 Flair for Unreal Engine is in active development, but you can already use it in your projects. Its modular effect layer framework is in place, so updates will refine the look or bring new styles, new tools, a better user experience and optimizations under the hood.
 
-## Learning Journey
+## Learning journey
 
 ### The Basics
 
@@ -52,7 +52,7 @@ For fine-grained control of effects.
 7. [NoiseFX](/unreal/artist-guide/art-direction/noisefx/) - Control styles per material
 8. [Animating in Sequencer](/unreal/artist-guide/art-direction/sequencer/) - Animate styles
 
-### Best Practices
+### Best practices
 
 To nail things down.
 

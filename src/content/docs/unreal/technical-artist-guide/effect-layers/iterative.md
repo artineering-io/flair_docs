@@ -12,13 +12,13 @@ Iterative effect layers let you loop Post-Process Materials as many times as an 
 <figcaption>A new iterative effect that has been defined.</figcaption>
 </figure>
 
-## Making a Layer Iterative
+## Making a layer iterative
 
 By setting a Flair Effect Layer as an **Iterative Effect**, new options will appear and post-process materials gain additional properties for ping-pong rendering.
 
 If a material needs to know which iteration it's on, give it a scalar parameter called `Iteration`, which counts up from `0`. You can change that name in **Iteration Parameter Name**.
 
-## Iterative Material Settings
+## Iterative material settings
 
 Once a Flair Effect Layer has been defined as iterative, the **Iterative Context** option appears under each PPM. When enabled, the PPM participates in the iteration and new options appear underneath.
 
@@ -40,7 +40,7 @@ When **Iterations** is above 1, the material's icon changes. Keep the iterations
 <figcaption>An iterative PPM material</figcaption>
 </figure>
 
-## Creating Ping-pong Instances
+## Creating ping-pong instances
 
 PPMs can't read and write the same User Scene Texture (UST), so iterations alternate between two, UST_A and UST_B. This is known as ping-pong rendering.
 

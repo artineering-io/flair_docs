@@ -28,7 +28,7 @@ This opens a similar window to the one you find in Flair for Maya, though the pr
 <figure class="aio-ui-highres"><img src="/media/unreal/artist-guide/style-presets/window.png" alt="The style presets window" />
 <figcaption>The style presets tool</figcaption></figure>
 
-## Loading a Preset
+## Loading a preset
 
 1. Browse or filter the preset list
 2. Choose your **load options**:
@@ -41,7 +41,7 @@ This opens a similar window to the one you find in Flair for Maya, though the pr
 
 Unexposed parameters keep the value set by their effect layer. Flair names any it skipped in the Output Log.
 
-## Saving a Preset
+## Saving a preset
 
 1. Set up your desired look
 2. Within the Preset Browser, type a name in the **Save** field
@@ -49,7 +49,7 @@ Unexposed parameters keep the value set by their effect layer. Flair names any i
 
 This saves all effect layers and style parameters, and renders a thumbnail, so you can load them later.
 
-## Preset Locations
+## Preset locations
 
 Presets are read from these folders. If two presets share a name, the one higher in this table wins.
 
@@ -62,7 +62,7 @@ Presets are read from these folders. If two presets share a name, the one higher
 
 New presets are saved to the **Shared** folder if you set one, otherwise to **Project**.
 
-## Modifying Presets
+## Modifying presets
 
 Saving under an existing name replaces that preset without asking. Flair and add-on presets stay untouched: your copy is listed instead.
 

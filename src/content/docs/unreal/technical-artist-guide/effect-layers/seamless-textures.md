@@ -8,7 +8,7 @@ Texture parameters in a Flair Effect Layer can be made seamless, so they cover t
 
 Both the Flair Effect Layer and the PPMs that read the texture need some setup.
 
-## Making a Texture Seamless
+## Making a texture seamless
 
 Fetch or create a texture parameter and enable `Seamless`.
 
@@ -23,7 +23,7 @@ Flair then preprocesses the texture into a gaussianized version (its values resh
 
 Flair only creates these when they don't exist yet. If you change the source texture, delete both so they're created again. Give each source texture a unique name, as textures with the same name share these files.
 
-## Reading It in Your Material
+## Reading it in your material
 
 Your material needs to read the processed textures instead of the original. Add texture parameters named `_<Name>_Processed` and `_<Name>_InvLUT`, where `<Name>` is your texture parameter's name, and Flair fills them in.
 

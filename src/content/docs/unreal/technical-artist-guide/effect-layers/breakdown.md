@@ -14,11 +14,11 @@ Flair Effect Layers are quite powerful as they contain much more than just a col
 
 When opening a Flair Effect Layer asset, the details panel will show up with all relevant effect data.
 
-## Effect Name
+## Effect name
 
 The descriptive name of the effect layer, as shown in the UI.
 
-## Iterative Effect
+## Iterative effect
 
 Enables the iterative options, including the **Iteration Parameter Name** that passes the iteration index to your materials. Iterative effect layers contain PPMs that run in a loop, each pass reading the previous one's result (ping-pong rendering). This is an advanced concept documented in [Iterative Effect Layers](/unreal/technical-artist-guide/effect-layers/iterative/).
 
@@ -26,9 +26,9 @@ Enables the iterative options, including the **Iteration Parameter Name** that p
 
 Everything that must be computed _before_ this effect layer runs, i.e., the render passes it needs and any other effect layers it depends on.
 
-### Render Passes
+### Render passes
 
-References the Blueprint subclasses of `FlairRenderPass` that should be rendered to produce or control the effect. You can define your own [Custom Render Passes](/unreal/technical-artist-guide/effect-layers/render-passes/) to be rendered with Flair. Flair will automatically de-duplicate render passes referenced by multiple effect layers within the Flair Style.
+References the Blueprint subclasses of `FlairRenderPass` that should be rendered to produce or control the effect. You can define your own [Render Passes](/unreal/technical-artist-guide/effect-layers/render-passes/) to be rendered with Flair. Flair will automatically de-duplicate render passes referenced by multiple effect layers within the Flair Style.
 
 <figure class="aio-ui-highres">
 <img src="/media/unreal/technical-artist-guide/effect-layers/breakdown/render-passes.png" alt="Render pass prerequisites of an effect layer" />
@@ -84,7 +84,7 @@ References the MPCs that are needed for the effect. Layer parameters that match 
 <figcaption>The <code>Flair_Line_Sketch</code> effect within the Flair add-ons uses the <code>Flair_MPC</code> collection to control the dynamic fractalized noise within surface materials that is needed to offset the sketch lines.</figcaption>
 </figure>
 
-## Fetch Parameters
+## Fetch parameters
 
 The `Fetch Parameters` button auto-discovers all available parameters within referenced PPMs and MPCs so that they can be defined and exposed within the Flair Style actor.
 
@@ -110,7 +110,7 @@ The list of managed parameters within this layer with defaults, types, metadata 
 <figcaption>The parameters managed by the <code>Flair_Line_Dilation</code> effect layer.</figcaption>
 </figure>
 
-## Control Definitions
+## Control definitions
 
 The list of definitions within this layer with its control name, target, channel and metadata to populate art-direction tools such as NoiseFX. We cover all options in [Control Definitions](/unreal/technical-artist-guide/effect-layers/control-definitions/).
 

@@ -26,7 +26,7 @@ Flair styles are built from effect layers, which are fully customizable building
 
 Artists interact with your curated style using presets, parameters and art-direction tools such as [NoiseFX](/unreal/artist-guide/art-direction/noisefx/). You decide what they can use and how it's presented to them.
 
-## Learning Journey
+## Learning journey
 
 ### The Basics
 
@@ -35,7 +35,7 @@ Build a style, then see how it fits together.
 1. [Mix-and-Match Effects](/unreal/technical-artist-guide/mix-and-match/) - Build a style from existing effect layers
 2. [Technical Breakdown](/unreal/technical-artist-guide/breakdown/) - A technical artist's overview of Flair components
 
-### Flair Effect Layers
+### Effect Layers
 
 For creating your own effects.
 
@@ -47,7 +47,7 @@ For creating your own effects.
 8. [Iterative Effect Layers](/unreal/technical-artist-guide/effect-layers/iterative/) - Loop PPMs as needed
 9. [Seamless Textures](/unreal/technical-artist-guide/effect-layers/seamless-textures/) - Tile textures without visible repetition
 
-### Post-Process Materials (PPMs)
+### Post-Process Materials
 
 For creating your own PPMs.
 

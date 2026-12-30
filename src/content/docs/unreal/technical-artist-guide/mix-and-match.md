@@ -47,4 +47,4 @@ Keep in mind that the order of effect layers matters as effects are computed fro
 
 <figure class="aio-ui-highres"><img src="/media/unreal/technical-artist-guide/mix-and-match/reorder.png" alt="Reordering effect layers" /></figure>
 
-You just created your own lines style! You can compose a style from all of the existing Flair effect layers, and later create your own. But first, let's see how the pieces fit together in the [Technical Breakdown](/unreal/technical-artist-guide/breakdown/).
+You just created your own lines style! You can compose a style from all of the existing Flair Effect Layers, and later create your own. But first, let's see how the pieces fit together in the [Technical Breakdown](/unreal/technical-artist-guide/breakdown/).

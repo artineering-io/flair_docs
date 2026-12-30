@@ -20,7 +20,7 @@ Flair comes with these passes:
 
 A [variant](#pass-variants) shares its pass's index and also writes the Base Color texture, so reference it only when an effect reads that data.
 
-## Referencing a Pass
+## Referencing a pass
 
 To reference a render pass, open the Flair Effect Layer that requires it, go to the **Render Passes** array and add an element to it.
 
@@ -38,7 +38,7 @@ Once referenced, the Flair Style actor will manage the render passes:
 - **Merged by Render Pass index** → one capture is spawned per index, whether that is the same pass referenced by two layers or two variants of the same pass
 - **Paused when not needed:** passes pause when the Flair Style actor is disabled, hidden in the editor (itself, its layer or its level), set to a **Blend Weight** of 0, or bounded with the camera outside it.
 
-## Ready-made Custom Passes
+## Ready-made custom passes
 
 Flair includes two custom passes that are already set up: reference `Flair_Custom1_Pass` or `Flair_Custom2_Pass` in your Flair Effect Layer.
 
@@ -50,7 +50,7 @@ These functions render to User Scene Textures (UST) called _Flair_CustomPass1_ a
 
 To give a custom pass its own [post-process materials](#pass-post-processing), duplicate `Flair_Custom1_Pass` from `/Flair/RenderPasses` into your project and add the PPMs to this new copy. The copy keeps index 6, so it still renders what `Flair_CustomRenderPass1` defines, and you don't need to modify `Flair_RenderPasses`.
 
-### Defining Their Output
+### Defining their output
 
 Use your own copy of these functions instead of editing Flair's, as updating Flair overwrites any changes to its content.
 
@@ -75,7 +75,7 @@ If something goes wrong:
 - **Materials fail to compile with "Missing Material Function":** `NewName` doesn't match the path of your copy. Update it if you move or rename the function.
 - **Opening Flair's function shows your copy:** this is expected while the redirect is active.
 
-## Creating a Pass
+## Creating a pass
 
 Create your own pass when the two ready-made ones aren't enough.
 
@@ -114,7 +114,7 @@ Open it, find the _Flair Switch_ node for the texture your pass writes and add a
 
 Connect what your pass should render to the new input, keeping within the range in the table above.
 
-## Keeping Passes Light
+## Keeping passes light
 
 Every input of both _Flair Switch_ nodes is computed in every view, including the main render: material Switch and If nodes calculate all their inputs and only pick one at the end. This applies to your own inputs and to the ready-made custom passes. If a pass needs expensive work, put it in a _Custom_ node that returns early outside that pass. Use 6 for `Flair_Custom1_Pass`, 7 for `Flair_Custom2_Pass`, or your own pass's index:
 
@@ -126,7 +126,7 @@ Every input of both _Flair Switch_ nodes is computed in every view, including th
 // expensive work here
 ```
 
-## Pass Post-Processing
+## Pass post-processing
 
 A render pass can also carry its own post-process materials. Any material listed in the render pass Blueprint's **Post Process Materials** array is automatically inserted at the **front** of the Flair Style actor's post-process stack, before every effect layer material.
 
@@ -138,7 +138,7 @@ To use it:
 2. Find **Flair → Post Process Materials** and add your composite/decode material(s).
 3. Reference the pass in an effect layer's **Render Passes** array as usual.
 
-## Pass Variants
+## Pass variants
 
 A render pass can write up to three User Scene Textures, but most effect layers only read one of them. If a texture is written and never read, Unreal shows a yellow _Unused Output_ warning and turns the post-process debug overlay on.
 
@@ -155,7 +155,7 @@ Passes sharing a Render Pass index are merged into a single capture that writes 
 Variants sharing an index can only differ in their UST names and Post Process Materials. If you need different Scene Capture settings, such as a ShowOnly list or a different `Primitive Render Mode`, use a different Render Pass index instead.
 :::
 
-## Debugging Passes
+## Debugging passes
 
 Set `r.PostProcessing.UserSceneTextureDebug 1` to always show the overlay, and set it back to `2` once you are done.
 

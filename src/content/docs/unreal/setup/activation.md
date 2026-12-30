@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-## License Selection
+## License selection
 
 The first time Flair renders without a license, you may be prompted with the activation picker.
 
@@ -54,7 +54,7 @@ A seat belongs to the computer, so several Unreal Engine instances on one comput
 
 If every seat is in use, the list of computers on the license opens, so you can release one that is no longer needed. Once you release one, this computer takes the freed seat right away.
 
-#### Game Project licenses
+#### Game project licenses
 A **Game Project** license is bound to the project it was bought for. It keeps working if you rename or move the project, but a key copied into another project won't be valid there.
 
 Cooked games are stamped with the license when they are cooked, so a game you already shipped never checks for a license. If your license includes the _Made with Flair_ splash, the cook reminds you to show the Flair logo at startup (e.g., in `Project Settings > Movies > Startup Movies`).
@@ -137,7 +137,7 @@ Flair checks licenses with our license server at **api.keygen.sh on port 443**. 
 - **Windows** and **macOS** - Use the system's network settings, so proxies and certificates set up by your IT department work as they do in your browser.
 - **Linux** - Uses **libcurl** for license checks, so behind a proxy, set the usual `https_proxy` environment variable before starting Unreal Engine.
 
-## End-User-License-Agreements (EULAs)
+## End-user license agreements (EULAs)
 The End-User-License-Agreements are the terms by which you can use Flair. These are normal in any type of software and serve as a legal contract to protect the developers of an application.
 
 The EULA is shown whenever you enter a license key in Flair, because entering a key means choosing that license. Read it and click **I Agree** to continue.

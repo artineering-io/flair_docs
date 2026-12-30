@@ -1,6 +1,7 @@
 ---
 title: Create a Flair Style Actor
 sidebar:
+  label: Create
   order: 4
 ---
 
