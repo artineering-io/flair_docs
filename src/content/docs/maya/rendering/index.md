@@ -1,5 +1,6 @@
 ---
 title: "Rendering with Flair"
+description: Render stylized images and animation from Maya in real time with Flair's rendering tools.
 sidebar:
   order: 0
 ---

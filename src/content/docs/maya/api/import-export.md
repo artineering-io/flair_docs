@@ -1,6 +1,6 @@
 ---
 title: "Import/Export"
-description: "Flair Import/Export API entrypoints to automate workflows and develop your own tools."
+description: Python functions to export and import Flair stylizations as .style files in your Maya pipeline.
 sidebar:
   order: 5
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Hotkeys"
+description: Keyboard shortcuts for working with nodes and documents in the Flair Graph.
 sidebar:
   order: 8
 ---

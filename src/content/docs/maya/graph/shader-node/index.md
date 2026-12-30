@@ -1,5 +1,6 @@
 ---
 title: "Shader Node"
+description: Write GLSL shaders in the Flair Graph shader node, with a recommended workflow.
 sidebar:
   label: Overview
   order: 0

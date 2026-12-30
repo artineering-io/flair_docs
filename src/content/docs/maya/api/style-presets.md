@@ -1,6 +1,6 @@
 ---
 title: "Style presets"
-description: "Flair shader style presets API entrypoints to automate workflows and develop your own tools."
+description: Python functions to apply and manage Flair style presets in Maya.
 sidebar:
   label: "Style presets"
   order: 10

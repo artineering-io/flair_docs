@@ -1,5 +1,6 @@
 ---
 title: "Viewport Renderer"
+description: Capture single frames and quick playblasts from the Maya viewport with Flair.
 sidebar:
   order: 1
 ---

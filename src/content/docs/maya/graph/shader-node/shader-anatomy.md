@@ -1,5 +1,6 @@
 ---
 title: "Shader Anatomy"
+description: How a Flair shader splits into its interface and its GLSL code.
 sidebar:
   order: 1
 ---

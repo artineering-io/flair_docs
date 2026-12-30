@@ -1,5 +1,6 @@
 ---
 title: "Coding Guidelines"
+description: The shader coding conventions Artineering follows in Flair's shaders.
 sidebar:
   order: 5
 ---

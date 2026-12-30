@@ -1,5 +1,6 @@
 ---
 title: "Standalone Renderer"
+description: Batch render Flair scenes from the command line without opening the Maya interface.
 sidebar:
   order: 3
 ---

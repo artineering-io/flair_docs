@@ -1,5 +1,6 @@
 ---
 title: "Licensing Server"
+description: Share floating Flair for Maya licenses across your local network with the Relay licensing server.
 sidebar:
   order: 3
 ---

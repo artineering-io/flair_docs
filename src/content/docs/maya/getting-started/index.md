@@ -1,5 +1,6 @@
 ---
 title: "Flair Workflow"
+description: Learn the Flair workflow in Maya, from style and material presets to NoiseFX, painted control and proxies.
 sidebar:
   order: 0
 ---

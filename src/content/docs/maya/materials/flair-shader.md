@@ -1,5 +1,6 @@
 ---
 title: "Flair shader"
+description: "Painterly shading in Maya with the Flair Shader: custom light and shade, cangiante and art-direction support."
 sidebar:
   order: 2
 ---

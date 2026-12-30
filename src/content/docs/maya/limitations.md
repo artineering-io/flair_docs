@@ -1,5 +1,6 @@
 ---
 title: "Limitations"
+description: What Flair's real-time renderer can't do in Maya, from ray-traced features to non-mesh objects.
 sidebar:
   order: 21
 ---

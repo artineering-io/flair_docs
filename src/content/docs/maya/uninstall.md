@@ -1,5 +1,6 @@
 ---
 title: "Uninstall"
+description: Uninstall Flair from Autodesk Maya, following a video or written steps.
 sidebar:
   order: 11
 ---

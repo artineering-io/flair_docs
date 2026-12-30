@@ -1,5 +1,6 @@
 ---
 title: "Node Presets"
+description: Load and create node presets to add one or more Flair Graph nodes in a click.
 sidebar:
   order: 7
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Read Node"
+description: Load JPG, PNG and EXR images into a Flair Graph with the read node.
 sidebar:
   order: 4
 ---

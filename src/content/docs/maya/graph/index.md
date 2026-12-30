@@ -1,5 +1,6 @@
 ---
 title: "Flair Graph"
+description: Build and modify your own shader styles for Maya with Flair's node-based graph.
 sidebar:
   label: Overview
   order: 0

@@ -1,5 +1,6 @@
 ---
 title: "Flair AOVs"
+description: A reference of the AOVs (render passes) Flair generates in Maya and what each one contains.
 sidebar:
   order: 4
 ---

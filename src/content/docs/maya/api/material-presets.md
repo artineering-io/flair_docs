@@ -1,6 +1,6 @@
 ---
 title: "Material presets"
-description: "Flair Material presets API entrypoints to automate workflows and develop your own tools."
+description: Python functions to read, apply and manage Flair material presets in Maya.
 sidebar:
   label: "Material presets"
   order: 15

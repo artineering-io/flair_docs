@@ -1,5 +1,6 @@
 ---
 title: "Convert Materials"
+description: Convert Maya and Arnold materials into Flair materials, one by one or in batch.
 sidebar:
   order: 5
 ---

@@ -1,6 +1,6 @@
 ---
 title: NoiseFX
-description: Art-direct effects procedurally per material.
+description: Add procedural noise to stylized effects on selected Flair materials in Maya with the NoiseFX tool.
 sidebar:
   order: 2
 ---

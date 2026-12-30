@@ -1,5 +1,6 @@
 ---
 title: "Overview"
+description: Flair is a real-time stylized rendering engine for Autodesk Maya, built on styles, materials and art-direction tools.
 prev: false
 sidebar:
   order: 0

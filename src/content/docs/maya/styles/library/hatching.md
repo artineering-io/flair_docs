@@ -1,5 +1,6 @@
 ---
 title: "Hatching and Stippling shader styles"
+description: Shade 3D animation with art-directable hatching and stippling strokes in Maya with Flair.
 sidebar:
   label: "Hatching"
   order: 5

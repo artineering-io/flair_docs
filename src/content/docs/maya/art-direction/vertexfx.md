@@ -1,5 +1,6 @@
 ---
 title: "VertexFX"
+description: Paint and animate stylized effects directly on polygon meshes in Maya with Flair's VertexFX tool.
 sidebar:
   order: 3
 ---

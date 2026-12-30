@@ -1,5 +1,6 @@
 ---
 title: "Activation"
+description: "Activate and manage your Flair for Maya license: activation keys, license migration, floating licenses and EULAs."
 sidebar:
   order: 2
 ---

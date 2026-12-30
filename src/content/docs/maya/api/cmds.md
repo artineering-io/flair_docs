@@ -1,5 +1,6 @@
 ---
 title: "CMDS"
+description: Reference of the Flair commands in Maya for querying engine settings and rendering.
 sidebar:
   order: 1
 ---

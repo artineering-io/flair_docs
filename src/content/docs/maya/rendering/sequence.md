@@ -1,5 +1,6 @@
 ---
 title: "Flair Renderer"
+description: Render stylized image sequences and their AOVs (render passes) from Maya with the Flair Renderer.
 sidebar:
   order: 2
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Display Node"
+description: Inspect images and troubleshoot shader styles with the Flair Graph display node.
 sidebar:
   order: 6
 ---

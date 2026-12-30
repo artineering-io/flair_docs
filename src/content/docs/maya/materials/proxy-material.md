@@ -1,5 +1,6 @@
 ---
 title: "Proxy material"
+description: Modify stylized effects in Maya with invisible proxy materials that render only control maps.
 sidebar:
   order: 3
 ---

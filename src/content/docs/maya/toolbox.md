@@ -1,5 +1,6 @@
 ---
 title: "Flair Toolbox"
+description: Style-specific and general utilities for Flair in Maya, from texture re-linking to VRAM information.
 sidebar:
   order: 7
 ---

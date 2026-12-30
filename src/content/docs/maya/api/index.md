@@ -1,6 +1,6 @@
 ---
 title: "About the API"
-description: "The Flair Python API provides entrypoints to automate workflows and develop your own tools."
+description: "Automate Flair for Maya with its Python API: render states, AOVs, pipelines and your own tools."
 sidebar:
   order: 0
 ---

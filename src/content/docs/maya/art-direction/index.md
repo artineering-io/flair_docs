@@ -1,5 +1,6 @@
 ---
 title: "Levels of Control"
+description: The art-direction tools of Flair for Maya, from global style settings down to individual vertices.
 sidebar:
   order: 0
 ---

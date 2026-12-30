@@ -1,5 +1,6 @@
 ---
 title: "Flair Shelf"
+description: Find every Flair tool on the Maya shelf, grouped into art-direction, lighting and inspection, and rendering.
 sidebar:
   order: 1
 ---

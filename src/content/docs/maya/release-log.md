@@ -1,5 +1,6 @@
 ---
 title: "Release Log"
+description: New features and fixes in each release of Flair for Autodesk Maya.
 sidebar:
   order: 10
 ---

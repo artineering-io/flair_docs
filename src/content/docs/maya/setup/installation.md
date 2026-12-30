@@ -1,5 +1,6 @@
 ---
 title: "Installation"
+description: Install or update Flair for Maya with a drag-and-drop, for yourself or for all users on a computer.
 sidebar:
   order: 1
 ---

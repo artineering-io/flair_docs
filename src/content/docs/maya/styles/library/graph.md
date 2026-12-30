@@ -1,5 +1,6 @@
 ---
 title: "Graph shader styles"
+description: Use and modify Flair's node-based graph styles in Autodesk Maya.
 sidebar:
   label: "Graph"
   order: 1

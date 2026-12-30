@@ -1,5 +1,6 @@
 ---
 title: "Other materials"
+description: Bespoke Flair materials for Maya styles, such as the cutout material and its settings.
 sidebar:
   order: 4
 ---

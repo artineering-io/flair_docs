@@ -1,5 +1,6 @@
 ---
 title: "Built-in Uniforms"
+description: Reference of the built-in uniforms available to Flair shaders, such as coordinates, texel size and frame.
 sidebar:
   order: 3
 ---

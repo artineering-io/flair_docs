@@ -1,5 +1,6 @@
 ---
 title: "Requirements"
+description: Check the hardware, system and download requirements before installing Flair in Autodesk Maya.
 sidebar:
   order: 0
 ---

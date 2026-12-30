@@ -1,5 +1,6 @@
 ---
 title: "Node Graph"
+description: Navigate the Flair node graph, then create and connect nodes to define a shader pipeline.
 sidebar:
   order: 2
 ---

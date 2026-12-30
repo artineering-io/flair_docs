@@ -1,5 +1,6 @@
 ---
 title: "Intrinsic Functions"
+description: GLSL and Flair functions you can use in Flair fragment shaders.
 sidebar:
   order: 4
 ---

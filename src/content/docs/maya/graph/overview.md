@@ -1,5 +1,6 @@
 ---
 title: "Interface Overview"
+description: The five panels of the Flair Graph interface and what each one controls.
 sidebar:
   order: 1
 ---

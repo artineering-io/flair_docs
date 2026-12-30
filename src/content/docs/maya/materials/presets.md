@@ -1,5 +1,6 @@
 ---
 title: "Material Presets"
+description: Create, save and load stylized materials in Maya with Flair's Material Presets tool.
 sidebar:
   order: 1
 ---

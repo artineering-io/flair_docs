@@ -1,5 +1,6 @@
 ---
 title: "Bulk Attribute"
+description: Change settings on many Flair materials at once in Maya with the Bulk Attribute tool.
 sidebar:
   order: 1
 ---

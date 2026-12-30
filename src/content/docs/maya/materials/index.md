@@ -1,5 +1,6 @@
 ---
 title: "About Materials"
+description: How Flair materials provide the surface properties that stylized, non-photorealistic rendering needs in Maya.
 sidebar:
   order: 0
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Cutout shader style"
+description: Emulate traditional paper cutout animation in 3D with Flair's cutout style for Maya.
 sidebar:
   label: "Cutout"
   order: 3

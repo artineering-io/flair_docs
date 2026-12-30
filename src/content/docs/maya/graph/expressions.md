@@ -1,5 +1,6 @@
 ---
 title: "Expressions"
+description: Set Flair Graph shader parameters procedurally with expressions.
 sidebar:
   order: 9
 ---

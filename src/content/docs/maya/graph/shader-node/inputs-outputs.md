@@ -1,5 +1,6 @@
 ---
 title: "Inputs and Outputs"
+description: Declare texture, number and vector inputs and outputs in Flair GLSL shaders.
 sidebar:
   order: 2
 ---

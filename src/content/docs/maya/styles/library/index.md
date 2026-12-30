@@ -1,5 +1,6 @@
 ---
 title: "About Styles"
+description: How Flair styles stylize your renders in Maya through shader pipelines and adjustable parameters.
 sidebar:
   order: 0
 ---

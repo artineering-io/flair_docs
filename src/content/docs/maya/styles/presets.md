@@ -1,6 +1,6 @@
 ---
 title: Style Presets
-description: Save and load styles.
+description: Save, load and manage Flair style presets to switch between stylized looks in Maya.
 ---
 
 _Style presets_ allow artists to easily switch between shader styles and their attributes within Flair. The tool can be opened by clicking on the `STYLE` [shelf icon](/maya/getting-started/flair-shelf/) or used procedurally with the Flair [style presets API](#style-presets-api).

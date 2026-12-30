@@ -1,5 +1,6 @@
 ---
 title: "FAQ"
+description: "Answers to common questions about Flair for Maya: licensing, installation, the viewport, NoiseFX and VertexFX."
 sidebar:
   order: 12
 ---

@@ -1,5 +1,6 @@
 ---
 title: "Shader Conversion"
+description: Convert HLSL shaders to Flair GLSL shaders with these syntax changes.
 sidebar:
   order: 6
 ---

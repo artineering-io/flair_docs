@@ -1,5 +1,6 @@
 ---
 title: "Import/Export"
+description: Move a Flair stylization between Maya scenes and pipelines with the Import/Export tool.
 sidebar:
   order: 4
 ---
