@@ -25,7 +25,7 @@ A properly configured Flair PPM renders to four channels (RGBA). However, the al
 
 USTs use the same format as the scene color, which is 16-bit per channel by default on desktop. `r.SceneColorFormat 5` forces 32-bit, but is only meant for testing.
 
-On mobile the default is 11/11/10-bit, with no negative values and no alpha. Set `r.Mobile.SceneColorFormat 1` for 16-bit RGBA.
+On mobile the default is 11/11/10-bit, with no negative values and no alpha, unless the style uses a control pass, which switches to 16-bit RGBA. Set `r.Mobile.SceneColorFormat 1` to get 16-bit RGBA in every style.
 
 ## Is Blendable
 
