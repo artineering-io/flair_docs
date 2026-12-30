@@ -59,7 +59,7 @@ This generated _*.style_ file is saved in the same directory as the Maya scene. 
 
 Also, if for whatever any reason the style in the Maya scene gets corrupted, you can import the automatically saved _.style_ file to recover the style and art-direction.
 
-## Importing and Exporting in custom pipelines
+## Importing and exporting in custom pipelines
 Custom production pipelines may have further importing and exporting requiremets. This section is meant to facilitate integration of the Flair import/export tool into them.
 
 ### Import/Export API

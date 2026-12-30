@@ -20,7 +20,7 @@ Installing Flair is as simple as a drag-and-drop.
 
 </div>
 
-1. Make sure you have all [pre-requisites](/maya/setup/#pre-requisites)
+1. Make sure you have all [prerequisites](/maya/setup/#prerequisites)
 2. Download and extract all the contents of the Flair *zip* file into any folder outside of Maya  
 e.g., `Documents/Flair`, `Downloads/Flair`, a shared drive.
 3. Open the folder where you extracted Flair into, this will become your installation folder

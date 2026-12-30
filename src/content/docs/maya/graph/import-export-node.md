@@ -4,7 +4,7 @@ description: Bring render data into a Flair Graph and send the result to the May
 sidebar:
   order: 5
 ---
-The _import_ and _export_ nodes are required whenever the Flair graph is used as a plugin. They serve to import whatever data is required and export the end result to the viewport. As such, the Flair graph won't work as a plugin if these two nodes are not used.
+The _import_ and _export_ nodes are required whenever the Flair Graph is used as a plugin. They serve to import whatever data is required and export the end result to the viewport. As such, the Flair Graph won't work as a plugin if these two nodes are not used.
 
 <figure class="aio-ui">
 <img src="/media/maya/graph/import-export-node/import_export.png" alt="Import and Export nodes connected to each other" />
@@ -12,10 +12,10 @@ The _import_ and _export_ nodes are required whenever the Flair graph is used as
 </figure>
 
 :::caution
-Only one _Import_ and _Export_ node can be used per Flair graph.
+Only one _Import_ and _Export_ node can be used per Flair Graph.
 :::
 
-## Import Node
+## Import node
 
 The import node allows to import render targets and uniforms (variables) from _Autodesk Maya_ onto the Flair Graph. Render targets are only available on-demand, so they can be chosen from the import node properties when selected (see below).
 
@@ -45,6 +45,6 @@ You can choose as many as necessary for the shader style, and you can request di
 | **Edge control**       | **RGB** - Effect controls |
 | **Abstract control**   | **RGB** - Effect controls |
 
-## Export Node
+## Export node
 
 The export node allows to export the resulting image back to Autodesk Maya. The export node only accepts one input.

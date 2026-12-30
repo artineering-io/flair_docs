@@ -4,7 +4,7 @@ description: How a Flair shader splits into its interface and its GLSL code.
 sidebar:
   order: 1
 ---
-While the shaders in the Flair graph are mostly writen in GLSL, one can also define the interface that will be shown in Flair. Therefore, shaders in Flair are divided in two parts, the **interface** and the **shader** code. 
+While the shaders in the Flair Graph are mostly writen in GLSL, one can also define the interface that will be shown in Flair. Therefore, shaders in Flair are divided in two parts, the **interface** and the **shader** code. 
 
 The **shader code** of a Flair shader is written in plain ***GLSL*** code, whereas the **interface** is written in ***TOML*** and defined within a special `/* interface */` comment block.
 

@@ -29,7 +29,7 @@ The art-direction at each level of control is bound to the 3D scene. However, on
 Each level of control is introduced in the sections below, click on the hyperlinks to open the documentation of the different tools.
 
 ## Style presets and global control
-At the top level of control are [_Style Presets_](/maya/styles/presets/) (`STYLE` button in the [_Flair Shelf_](./flair-shelf/)), which allow to quickly change the style that Flair is running.
+At the top level of control are [_Style Presets_](/maya/styles/presets/) (`STYLE` button in the [_Flair shelf_](./flair-shelf/)), which allow to quickly change the style that Flair is running.
 
 <figure>
 <video autoplay loop muted playsinline>
@@ -40,7 +40,7 @@ At the top level of control are [_Style Presets_](/maya/styles/presets/) (`STYLE
 
 _Style Presets_ save and load predefined attributes (parameters) of the Flair [_globals node_](./globals/).
 
-The Flair [_globals node_](./globals/) (`GLOB` button in the [_Flair Shelf_](./flair-shelf/)) contains every global attribute available in the engine and active style. Being globals, these attributes usually affect the entire image.
+The Flair [_globals node_](./globals/) (`GLOB` button in the [_Flair shelf_](./flair-shelf/)) contains every global attribute available in the engine and active style. Being globals, these attributes usually affect the entire image.
 
 <figure>
 <video autoplay loop muted playsinline>
@@ -50,7 +50,7 @@ The Flair [_globals node_](./globals/) (`GLOB` button in the [_Flair Shelf_](./f
 </figure>
 
 ## Material presets and material control
-At the top of the mid-level of control are [_Material Presets_](/maya/materials/presets/) (`PRES` button in the [_Flair Shelf_](./flair-shelf/)), which allow to quickly create or change the materials of selected objects or components.
+At the top of the mid-level of control are [_Material Presets_](/maya/materials/presets/) (`PRES` button in the [_Flair shelf_](./flair-shelf/)), which allow to quickly create or change the materials of selected objects or components.
 
 <figure>
 <video autoplay loop muted playsinline>
@@ -59,9 +59,9 @@ At the top of the mid-level of control are [_Material Presets_](/maya/materials/
 <figcaption>Switching between material presets</figcaption>
 </figure>
 
-[_Material Presets_](/maya/materials/presets/) save and load predefined attributes from the painterly [_Flair Shader_](/maya/materials/flair-shader/) and [_proxy_](/maya/materials/proxy-material/) materials.
+[_Material Presets_](/maya/materials/presets/) save and load predefined attributes from the painterly [_Flair shader_](/maya/materials/flair-shader/) and [_proxy_](/maya/materials/proxy-material/) materials.
 
-The [_Flair Shader_](/maya/materials/flair-shader/) node (selected by clicking on the `MAT` button in the [_Flair Shelf_](./flair-shelf/) on selected objects/components) contains all shader attributes. These values are applied on all objects that share the same material.
+The [_Flair shader_](/maya/materials/flair-shader/) node (selected by clicking on the `MAT` button in the [_Flair shelf_](./flair-shelf/) on selected objects/components) contains all shader attributes. These values are applied on all objects that share the same material.
 
 <figure>
 <video autoplay loop muted playsinline>
@@ -72,13 +72,13 @@ The [_Flair Shader_](/maya/materials/flair-shader/) node (selected by clicking o
 
 :::note
 Painterly materials are crucial to develop styles that do not conform to physically-based photorealistic styles. 
-By not being constrained to photorealism, the same material can look completely different even under the same lighting conditions. However, painterly materials still need to work in unison to form a coherent look. For this purpose, you can change attributes of multiple materials at the same time using the [Bulk Attribute](/maya/art-direction/bulkattr/) tool (`BULK` button in the [_Flair Shelf_](./flair-shelf/)).
+By not being constrained to photorealism, the same material can look completely different even under the same lighting conditions. However, painterly materials still need to work in unison to form a coherent look. For this purpose, you can change attributes of multiple materials at the same time using the [Bulk Attribute](/maya/art-direction/bulkattr/) tool (`BULK` button in the [_Flair shelf_](./flair-shelf/)).
 :::
 
 Our custom materials can also drive style effects procedurally through the use of [_NoiseFX_](/maya/art-direction/noisefx/).
 
 ### NoiseFX
-The [_NoiseFX_](/maya/art-direction/noisefx/) tool (`NFX` button in the [_Flair Shelf_](./flair-shelf/)) allows to control effects procedurally from within the material. When used subtly, the tool can quickly produce natural-looking fluctuations within effects. 
+The [_NoiseFX_](/maya/art-direction/noisefx/) tool (`NFX` button in the [_Flair shelf_](./flair-shelf/)) allows to control effects procedurally from within the material. When used subtly, the tool can quickly produce natural-looking fluctuations within effects. 
 
 <figure>
 <video autoplay loop muted playsinline>
@@ -91,7 +91,7 @@ The [_NoiseFX_](/maya/art-direction/noisefx/) tool (`NFX` button in the [_Flair 
 
 The lowest level of control is mapped control, which are parameters mapped onto objects either at the vertex- (_VertexFX_) or texture-space level.
 ### VertexFX
-The [_VertexFX_](/maya/art-direction/vertexfx/) tool (`VFX` button in the [_Flair Shelf_](./flair-shelf/)), allows to paint effects onto the 3D objects at the vertex level (effects are assigned per vertex). The tool can provide meticulous local control over the style.
+The [_VertexFX_](/maya/art-direction/vertexfx/) tool (`VFX` button in the [_Flair shelf_](./flair-shelf/)), allows to paint effects onto the 3D objects at the vertex level (effects are assigned per vertex). The tool can provide meticulous local control over the style.
 
 <figure>
 <video autoplay loop muted playsinline>
@@ -102,7 +102,7 @@ The [_VertexFX_](/maya/art-direction/vertexfx/) tool (`VFX` button in the [_Flai
 
 ## Proxy control
 
-In parallel to all levels of control are [_Proxies_](/maya/materials/proxy-material/) (created by loading the _\_proxy_ material preset: `PRES` button in the [_Flair Shelf_](./flair-shelf/)). Proxies are invisible objects that control your style.
+In parallel to all levels of control are [_Proxies_](/maya/materials/proxy-material/) (created by loading the _\_proxy_ material preset: `PRES` button in the [_Flair shelf_](./flair-shelf/)). Proxies are invisible objects that control your style.
 
 Geometry proxies can take the form of arbitrary 3D objects i.e., spheres, complex objects or planes. All proxies can be placed in your scene to control and stylize whatever is behind them. Their usage in 3D is versatile, as they can be placed onto a small part of your scene, or over the entire scene, in the form of a filter plane.
 
@@ -128,5 +128,5 @@ All different levels of control, when art-directed correctly, can reflect your u
 
 Make sure to continue _Getting Started_ by opening and reading the pages below:
 
-* [**Flair Shelf**](./flair-shelf/), where all the Flair tools are found.
+* [**Flair shelf**](./flair-shelf/), where all the Flair tools are found.
 * [**Globals Node**](./globals/), every global attribute of the engine and active style.

@@ -4,7 +4,7 @@ description: Keyboard shortcuts for working with nodes and documents in the Flai
 sidebar:
   order: 8
 ---
-There are few hotkeys to remember, but as the Flair graph framework evolves, more hotkeys will be added to accelerate the workflow.
+There are few hotkeys to remember, but as the Flair Graph framework evolves, more hotkeys will be added to accelerate the workflow.
 
 ## Node interaction
 

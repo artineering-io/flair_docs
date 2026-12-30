@@ -1,5 +1,5 @@
 ---
-title: "Other materials"
+title: "Other Materials"
 description: Bespoke Flair materials for Maya styles, such as the cutout material and its settings.
 sidebar:
   order: 4
@@ -59,7 +59,7 @@ The color of the canvas is overridden with the custom color set by this attribut
 <figcaption>The default hatching material in the Attribute Editor.</figcaption>
 </figure>
 
-## Hatching Material
+## Hatching material
 
 The hatching material is required by the [**Hatching shader style**](/maya/styles/library/hatching) and generates the required fractalized noise on all hatching/stippling objects. To assign this material on an object, select an object and load any "_\_hatching_" material preset (see [material presets](/maya/materials/presets)).
 

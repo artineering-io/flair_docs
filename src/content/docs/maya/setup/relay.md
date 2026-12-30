@@ -19,7 +19,7 @@ The Flair Relay licensing server distributes the available licenses to whichever
 
 All Maya/Flair instances (sessions) opened on the same node share a claimed license. So if an artist has 5 Maya sessions open using Flair on their workstation, they are only using _one_ Flair license.
 
-Licenses are claimed the moment the Flair plugin loads, so make sure to turn off `Auto load` within the _Plug-in Manager_ (`Windows -> Settings/Preferences -> Plug-in Manager -> flairEngine`) so that licenses are not automatically claimed even though they are not in use. The Flair plugin auto-loads whenever it is required by a node in the scene or a tool within the Flair Shelf.
+Licenses are claimed the moment the Flair plugin loads, so make sure to turn off `Auto load` within the _Plug-in Manager_ (`Windows -> Settings/Preferences -> Plug-in Manager -> flairEngine`) so that licenses are not automatically claimed even though they are not in use. The Flair plugin auto-loads whenever it is required by a node in the scene or a tool within the Flair shelf.
 
 Claimed licenses are released in two ways:
 * Once the last instance of Flair in a node is closed by either unloading the plugin or closing Maya where the Flair plugin was loaded.

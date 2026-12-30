@@ -39,7 +39,7 @@ On the top-right, you will find the reset button, which resets ALL VertexFX of e
 
 On the next row, there are buttons to set the brush stamp to use when painting the different effects. To their right, you will find `View vertices`, if enabled, the brushes will show the vertices underneath where _VertexFX_ are being painted onto.
 
-## Paint Widgets
+## Paint widgets
 Each style has different effects, therefore, the paint widgets (sections) will vary depending on the currently loaded style. Each widget handles a specific effect/behaviour within the style e.g., _Lighting_, _Pigment turbulence_, _Color bleeding_.
 
 On the left side of each widget, you will always find a generalized term for the behaviour of each effect. Right next to it, there will be a brush icon that gives a preview of what the effect will do.
@@ -82,7 +82,7 @@ As _Maya_ stores the value of each vertex internally on adjacent faces. This mea
 To keep complex scenes light after working with VertexFX, we recommend deleting _Non-Deformer History_ (`Edit->Delete by Type->Non-Deformer History`) whenever possible.
 :::
 
-### Modifying Paint Values
+### Modifying paint values
 To modify the painting values of each widget, you can use the radio buttons to quickly change between the two painting modes and adjust the horizontal slider at the bottom of the widget to set the painting value/intensity. The painting value/intensity can also be entered manually to the left of the slider.
 
 :::note

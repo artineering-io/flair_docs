@@ -71,7 +71,7 @@ The _Step_ value tells Flair to render only every X frames within the frame rang
 ### Camera views
 Camera views outlines the available cameras in the scene and allows you to select from which camera you want to render the sequence through. By default, all cameras set as 'renderable' in _Maya_'s [_Render Settings_](https://help.autodesk.com/view/MAYAUL/2024/ENU/?guid=GUID-59DFB8B7-776B-4243-B404-A3D602FF8CFD) will be pre-selected and changed accordingly from the Flair Renderer.
 
-## Advaced
+## Advanced
 The advanced settings can be toggled on-demand by clicking on it.
 
 <figure class="aio-ui">

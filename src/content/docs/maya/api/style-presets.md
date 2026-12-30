@@ -1,5 +1,5 @@
 ---
-title: "Style presets"
+title: "Style Presets API"
 description: Python functions to apply and manage Flair style presets in Maya.
 sidebar:
   label: "Style presets"

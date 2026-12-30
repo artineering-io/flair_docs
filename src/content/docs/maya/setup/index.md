@@ -4,7 +4,7 @@ description: Check the hardware, system and download requirements before install
 sidebar:
   order: 0
 ---
-## Pre-requisites
+## Prerequisites
 
 | Requirements      | Minimum    | Recommended   | Notes                                                                                   |
 |-------------------|------------|---------------|-----------------------------------------------------------------------------------------|

@@ -4,7 +4,7 @@ description: Load JPG, PNG and EXR images into a Flair Graph with the read node.
 sidebar:
   order: 4
 ---
-The _read_ node can load external images onto the Flair graph. Supported formats are _*.jpg_, _*.png_ and _*.exr_. When a _read_ node is created, a file dialog will appear to select the image right away.
+The _read_ node can load external images onto the Flair Graph. Supported formats are _*.jpg_, _*.png_ and _*.exr_. When a _read_ node is created, a file dialog will appear to select the image right away.
 
 <figure class="aio-ui">
 <img src="/media/maya/graph/read-node/read_params.png" alt="Read node parameters" />

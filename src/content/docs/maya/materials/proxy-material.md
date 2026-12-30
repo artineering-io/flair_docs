@@ -1,5 +1,5 @@
 ---
-title: "Proxy material"
+title: "Proxy Material"
 description: Modify stylized effects in Maya with invisible proxy materials that render only control maps.
 sidebar:
   order: 3
@@ -80,7 +80,7 @@ _Invert Cookie_ inverts the applied _Cookie Mask_ values.
 
 ---
 
-## Proxy Settings
+## Proxy settings
 
 The first section provides the **Proxy Settings** that allow to customize what optional features the proxy material should have.
 

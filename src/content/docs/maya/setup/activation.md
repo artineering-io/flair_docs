@@ -29,7 +29,7 @@ Licenses can be **migrated between computers after 6 hours** have passed from a 
 
 If the license key has been activated on a different computer, you will be asked if you want to [migrate the license](#license-migration) to this machine. Otherwise, you will directly be prompted with the [**End-User-License Agreement (EULA)**](#end-user-license-agreements-eulas), which must be accepted to use Flair.
 
-### License Migration
+### License migration
 
 Licenses keys can be **migrated between computers** once **6 hours have passed** from a previous activation.
 

@@ -5,7 +5,7 @@ sidebar:
   label: Overview
   order: 0
 ---
-The shader node is the most powerful and most used node in the Flair graph. Each shader node is bound to a GLSL shader source code, which can be accessed and defined by right-clicking on the node and selecting `Edit shader...`.
+The shader node is the most powerful and most used node in the Flair Graph. Each shader node is bound to a GLSL shader source code, which can be accessed and defined by right-clicking on the node and selecting `Edit shader...`.
 
 <figure class="aio-ui">
 <img src="/media/maya/graph/node_context.png" alt="The shader node context menu when right-clicking on the node" />
@@ -14,7 +14,7 @@ The shader node is the most powerful and most used node in the Flair graph. Each
 
 When editing the shader, the Shader Dialog window will appear, which is documented below.
 
-## Shader Dialog
+## Shader dialog
 
 The shader dialog contains the GLSL shader source code. The source code can be either written directly in the interface or loaded from an external source file.
 

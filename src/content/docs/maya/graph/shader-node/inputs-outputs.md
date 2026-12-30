@@ -76,7 +76,7 @@ out vec4 Edges;
 
 There can be multiple _Inputs_ in a Flair shader of different types, which also need to be _defined_ in the interface and _declared_ in the GLSL code as follows:
 
-### Texture Inputs
+### Texture inputs
 
 <div class="d-flex aio-code">
 

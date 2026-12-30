@@ -44,7 +44,7 @@ renderer = fr.Renderer(name = "<Scene>.<Camera>.<####>",  # tag options: <Scene>
 After initialization, the `flair_batch.py` will then render with everything that has been specified when opened together with the desired Maya scene file in batch, as follows.
 
 ### Windows:    
-#### Powershell
+#### PowerShell
 ``` shell
 cd "C:/Program Files/Autodesk/Maya2024/bin"
 ./mayabatch -file "path/to/maya/file" -command 'python(""import flair_batch"")' -noAutoloadPlugins

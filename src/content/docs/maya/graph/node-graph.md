@@ -55,7 +55,7 @@ Node plugs are used to connect the nodes with each other. Left-click on a plug t
 Connections cannot be deleted, but can be overriden by new connections.
 
 ## Types of nodes
- Multiple types of nodes can be used in Flair graphs with their unique uses.
+ Multiple types of nodes can be used in Flair Graphs with their unique uses.
 
  * Display node ([docs](/maya/graph/display-node))
  * Shader node ([docs](/maya/graph/shader-node))

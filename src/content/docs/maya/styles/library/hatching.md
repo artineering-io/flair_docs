@@ -1,5 +1,5 @@
 ---
-title: "Hatching and Stippling shader styles"
+title: "Hatching and Stippling Shader Styles"
 description: Shade 3D animation with art-directable hatching and stippling strokes in Maya with Flair.
 sidebar:
   label: "Hatching"
@@ -30,7 +30,7 @@ In this page, we only document global attributes specific to the hatching shader
 This style is still in early development. If you wish for us to refine it further for your production, [contact us and let's work together](https://artineering.io/agency) to develop exactly the requirements for your look and pipeline.
 :::
 
-## Attributes
+## Attribute breakdown
 
 A series of hatching and stippling attributes are provided within the globals node to control and refine the hatching shader style.
 
@@ -103,5 +103,5 @@ Nurbs surfaces can't save any data in vertex colors, so hatching/stippling won't
 
 ---
 
-## Art-directable Attributes
+## Art-directable attributes
 Attributes labeled as art-directable can be controlled further with [NoiseFX](/maya/art-direction/noisefx/), [VertexFX](/maya/art-direction/vertexfx/) and [proxy materials](/maya/materials/proxy-material/).

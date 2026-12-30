@@ -1,5 +1,5 @@
 ---
-title: "Material presets"
+title: "Material Presets API"
 description: Python functions to read, apply and manage Flair material presets in Maya.
 sidebar:
   label: "Material presets"

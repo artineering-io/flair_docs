@@ -1,23 +1,23 @@
 ---
-title: "Flair shader"
-description: "Painterly shading in Maya with the Flair Shader: custom light and shade, cangiante and art-direction support."
+title: "Flair Shader"
+description: "Painterly shading in Maya with the Flair shader: custom light and shade, cangiante and art-direction support."
 sidebar:
   order: 2
 ---
-The _Flair Shader_ material was developed to meet most painterly shading requirements, support art-direction and render the necessary AOVs (Arbitrary Object Values i.e., normals, motion vectors...) in real-time. Built from scratch using the Maya API, it was conceived for artists, offering features only when needed.
+The _Flair shader_ material was developed to meet most painterly shading requirements, support art-direction and render the necessary AOVs (Arbitrary Object Values i.e., normals, motion vectors...) in real-time. Built from scratch using the Maya API, it was conceived for artists, offering features only when needed.
 
 :::note
-A _Flair Shader_ material has two types of 'attributes': [**Settings**](.#settings) and normal [**Attributes**](.#painterly-shading).
+A _Flair shader_ material has two types of 'attributes': [**Settings**](.#settings) and normal [**Attributes**](.#painterly-shading).
 :::
 
 <figure class="aio-ui">
-<img src="/media/maya/materials/flair-shader/node-AE.png" alt="Flair Shader material node attributes" />
-<figcaption>The default Flair Shader material in the Attribute Editor.</figcaption>
+<img src="/media/maya/materials/flair-shader/node-AE.png" alt="Flair shader material node attributes" />
+<figcaption>The default Flair shader material in the Attribute Editor.</figcaption>
 </figure>
 
-The first section of a Flair Shader material within the attribute editor, provides the [**Settings**](.#settings) that allow to enable/disable what features the material should have. Therefore, we document the default material [**Attributes**](.#painterly-shading) first.
+The first section of a Flair shader material within the Attribute Editor, provides the [**Settings**](.#settings) that allow to enable/disable what features the material should have. Therefore, we document the default material [**Attributes**](.#painterly-shading) first.
 
-## Painterly Shading
+## Painterly shading
 Painterly shading attributes focus on bringing colors into the foreground of shading control and work differently than most attributes found in PBR materials. This doesn't mean that they can't be combined with normal [_Shading_](#shading) parameters, but they require 3D artists to go back to thinking in terms of colors and light. The first group of attributes control the color in the lit parts of objects, whereas the second group of attributes (from [_Diffuse Factor_](#diffuse-factor) onwards) control the color in the shade of objects.
 
 :::note
@@ -345,7 +345,7 @@ The _Specularity_ setting activates the use of [specular reflectance models](#sp
 </figure>
 
 ##### Specular Model
-The _specularModel_ setting defines the shading algorithm used by the _Flair Shader_ material for specularity (shininess). A shading algorithm dictates how light is reflected along the surface of the object.
+The _specularModel_ setting defines the shading algorithm used by the _Flair shader_ material for specularity (shininess). A shading algorithm dictates how light is reflected along the surface of the object.
 
 <figure>
 <div class="d-flex">

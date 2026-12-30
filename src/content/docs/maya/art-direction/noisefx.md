@@ -93,7 +93,7 @@ Here we select the object that contains the material to which we want to add Noi
 ## Internal workings
 
 The NoiseFX tool simplifies the toggling and modifying of procedural attributes on Flair materials.  
-These can be found within each material when opening the NoiseFX group in the Attribute editor.
+These can be found within each material when opening the NoiseFX group in the Attribute Editor.
 
 <figure class="aio-ui">
 <img src="/media/maya/art-direction/noisefx/noiseFX_AE.png" alt="NoiseFX attributes" />

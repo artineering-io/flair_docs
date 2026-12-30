@@ -1,5 +1,5 @@
 ---
-title: "Cutout shader style"
+title: "Cutout Shader Style"
 description: Emulate traditional paper cutout animation in 3D with Flair's cutout style for Maya.
 sidebar:
   label: "Cutout"
@@ -24,7 +24,7 @@ There are three fundamental elements within the cutout shader style which need t
 ### Papers
 The top and bottom layers of paper (canvases) are controlled respectively by the _Main canvas_ and _Alternate canvas_ attribute groups. There are over ten distinct _canvas textures_ (heightmaps) to choose from and you can even add your own. These can be customized in _color_, _scale_, _rotation_, _roughness_, _shading_, and _tiles_. See the [_canvas_ documentation](/maya/getting-started/globals/#canvas) for a description of these attributes.
 
-### Cutout Stencils
+### Cutout stencils
 The cutout stencils are created through the **[cutout material](/maya/materials/others/#cutout-material)**, which can easily be created and assigned using the [material presets](/maya/materials/presets/). Each cutout material automatically creates a stencil of the object it is assigned too. The cutout stencil can further be controlled and art-directed using [VertexFX](/maya/art-direction/vertexfx/) and [NoiseFX](/maya/art-direction/noisefx/).
 
 <div class="d-flex">
@@ -44,7 +44,7 @@ The cutout stencils are created through the **[cutout material](/maya/materials/
 
 </div>
 
-### External Lighting
+### External lighting
 External lighting affects the cast shadow (drop shadow) and bevel of the cutout, together with the overall shading of the paper sheets (canvases).
 
 Lighting is controlled globally through the canvas light defined by the [Canvas Light Tilt](/maya/getting-started/globals/#canvas-light-tilt) and [Canvas Light Dir](/maya/getting-started/globals/#canvas-light-dir) attributes.
@@ -78,7 +78,7 @@ Only the two sheets of paper need to be lit within the cutout shader style. Ther
 
 ---
 
-## Attributes
+## Attribute breakdown
 
 In this section, we only document global attributes specific to the warp shader style. To learn more about other global attributes, please see the [globals node documentation](/maya/getting-started/globals).
 
@@ -193,5 +193,5 @@ Intensity of the gradient shading effect. The gradient shading is a lighting gra
 
 ---
 
-## Art-directable Attributes
+## Art-directable attributes
 Attributes labeled as art-directable can be controlled further with [NoiseFX](/maya/art-direction/noisefx/), [VertexFX](/maya/art-direction/vertexfx/) and [proxy materials](/maya/materials/proxy-material/).

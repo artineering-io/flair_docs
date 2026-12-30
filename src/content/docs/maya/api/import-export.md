@@ -1,7 +1,8 @@
 ---
-title: "Import/Export"
+title: "Import/Export API"
 description: Python functions to export and import Flair stylizations as .style files in your Maya pipeline.
 sidebar:
+  label: Import/Export
   order: 5
 ---
 <div class="api">

@@ -4,7 +4,7 @@ description: The five panels of the Flair Graph interface and what each one cont
 sidebar:
   order: 1
 ---
-The Flair graph interface comprises 5 distinct panels (sections), each responsible for defining and controlling the shader style. 
+The Flair Graph interface comprises 5 distinct panels (sections), each responsible for defining and controlling the shader style. 
 
 This page contains an overview on how to interact with Flair and where to dive deeper when necessary. All panels can be toggled anytime through the `View` button in the Flair Graph menu.
 
@@ -46,7 +46,7 @@ The globals panel defines the global attributes that will be available in the Ma
 - or options (`enum`).
 
 :::note
-Globals are _declared_ in the Flair graph using the _Globals_ panel `Menu→View→Globals` and are _defined_ (set) in the host application (i.e., Maya).
+Globals are _declared_ in the Flair Graph using the _Globals_ panel `Menu→View→Globals` and are _defined_ (set) in the host application (i.e., Maya).
 :::
 
 <figure class="aio-ui">
@@ -71,11 +71,11 @@ Once the `+` button is clicked, the "Add a Global" window appears to add or cust
 3. Properties of the Global attribute, this will change depending on the type of Global being created. For `enum` globals, the first field you indicate will be set as the default field.
 4. `Ok` will create the global.
 
-When a global is added, it can be used by its name in parameter expressions and will be automatically appear in the _Attribute Editor_ within _Autodesk Maya_. The global can be set and keyed in Maya for each frame and is automatically udated in the Flair graph.
+When a global is added, it can be used by its name in parameter expressions and will be automatically appear in the _Attribute Editor_ within _Autodesk Maya_. The global can be set and keyed in Maya for each frame and is automatically udated in the Flair Graph.
 
 <figure class="aio-ui">
 <img src="/media/maya/graph/overview/global_ae.png" alt="A global in the Attribute Editor of Maya" />
-<figcaption>The newly created global in the Attribute Editor of the "custom" Flair graph style.</figcaption>
+<figcaption>The newly created global in the Attribute Editor of the "custom" Flair Graph style.</figcaption>
 </figure>
 
 ### 4. Control definitions
@@ -113,7 +113,7 @@ Each control definition group will automatically modify the _NoiseFX_ and _Verte
 To customize the icons that appear on the _VertexFX_ and _NoiseFX_ tool in Maya, you need to place icons with the exact same name as in the control definition (1) in the `Flair/maya`, under `icons/nFx` or `icons/pFx`.
 
 ### 5. Settings
-The settings panel defines the graph settings, which are globals that only affect the current Flair graph document.
+The settings panel defines the graph settings, which are globals that only affect the current Flair Graph document.
 
 <figure class="aio-ui">
 <img src="/media/maya/graph/overview/settings.png" alt="The Settings of the Flair document" />
@@ -121,12 +121,12 @@ The settings panel defines the graph settings, which are globals that only affec
 </figure>
 
 :::note
-When using the Flair graph as a plugin, this panel can be mostly ignored as the values are automatically gathered from the host application.
+When using the Flair Graph as a plugin, this panel can be mostly ignored as the values are automatically gathered from the host application.
 :::
 
 #### Project Directory
 
-Allows to set a directory, which other file paths can be relative from. This is useful for sharing Flair graphs with others.
+Allows to set a directory, which other file paths can be relative from. This is useful for sharing Flair Graphs with others.
 
 #### World Scale
 

@@ -23,7 +23,7 @@ Additionally, when optimizing a production for Flair, think in terms of optimizi
 
 * Use single textures or texture atlases when high-resolution textures are not required. Do not load your tiled 4K UDIM textures unless you really need them.
 
-## Missing Ray-traced features
+## Missing ray-traced features
 
 As Flair is not a raytracer, some features will not be available. These include soft shadows, reflections and refractions. You can fake some of these in some cases or render them out in an offline renderer to merge them with some compositing magic. However, it will still require extra effort, so its important to highlight this as a limitation.
 
