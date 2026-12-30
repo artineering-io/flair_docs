@@ -5,78 +5,55 @@ sidebar:
   order: 2
 ---
 
-Since we are working within Unreal Engine, there are certain behaviors that we need to consider to avoid headaches and head/pixel scratching while troubleshooting.
+A few Unreal Engine behaviors are worth knowing before you write a PPM, as they are hard to track down when something looks wrong.
 
 ## PPM outputs
 
-By default, PPMs render into the scene texture, but you can specify your own User Scene Texture (UST) by setting it within the details panel of the material:
+By default, PPMs render into the scene color, but you can specify your own User Scene Texture (UST) by setting it within the details panel of the material:
 
 - **Post-Process Material → User Scene Texture:** _YourUserSceneTextureName_
 
-You can also specify a lower resolution by specifying **Post-Process Material → User Texture Divisor** and **Post-Process Material → Resolution Relative to Input**. A value of `2` would be half the resolution of the given _Input_.
+To render at a lower resolution, set **Post-Process Material → User Texture Divisor** and **Post-Process Material → Resolution Relative to Input**. A value of `2` is half the resolution of that input.
 
 ### Output format
 
-A properly configured Flair PPM will allow to render onto 4 channels (RGBA). However, the alpha channel is clamped between 0…1 by UE (even in PPMs).
+A properly configured Flair PPM renders to four channels (RGBA). However, the alpha channel is clamped between 0…1 by UE (even in PPMs).
 
 - RGB [-inf...inf]
 - A [0...1]
 
-It is important to note that User Scene Textures (USTs) defaults to 16bit, which can limit the precision of data that you store in them. You can force 32-bit precision by setting the CVAR `r.SceneColorFormat 5`, but that is meant for testing only as per official UE docs.
+USTs use the same format as the scene color, which is 16-bit per channel by default on desktop. `r.SceneColorFormat 5` forces 32-bit, but is only meant for testing.
+
+On mobile the default is 11/11/10-bit, with no negative values and no alpha. Set `r.Mobile.SceneColorFormat 1` for 16-bit RGBA.
 
 ## Is Blendable
 
-Post-process materials are blendable by default in UE, which means two post-process volumes using the same material **merge into one pass** instead of running it twice. That is never what you want in Flair.
-
-- **Post-Process Material → Is Blendable:** _false_
-
-`PPM_FlairBase` already has it disabled, so materials created through the Flair PP material factory are fine. Check it on anything created another way.
-
-If you leave it on, an effect layer used by two overlapping styles silently stops working:
-
-- The layer contributes nothing as you enter a bound volume that also uses it
-- Its values look overwritten by the other style's
-- Disabling the layer in one style makes the other work again
-
-Materials that output to a User Scene Texture are not affected, so usually only one layer in a style misbehaves — which makes it look like a Flair bug rather than a material setting.
-
-:::caution
-If an effect layer's PPMs silently fail to apply when two styles overlap, check **Is Blendable** first.
-:::
+Turn **Post-Process Material → Is Blendable** off for materials that write to the scene color. Otherwise, an effect used by two overlapping Flair Styles only runs once. A **Flair Post-Process Material** already has it off.
 
 ## Naming Conventions
 
 - Use **PascalCase** for all parameter names (e.g., `BleedIntensity`, `EdgeWidth`, `CanvasColor`).
 - Prefix private parameters with `_` to exclude them from Flair parameter management e.g., `_InternalThreshold`.
-- If two materials need different values for the same concept, use distinct names (e.g., `EdgeBlurIntensity` vs `FillBlurIntensity`). Unless you do want the same value for them.
+- Parameters with the same name share one control, even across materials. To set them separately, give them distinct names (e.g., `EdgeBlurIntensity` and `FillBlurIntensity`).
 - Iterative PPM instances use `_A` and `_B` suffixes, placed in the same folder as the base material. See [Iterative Effect Layers](/unreal/technical-artist-guide/effect-layers/iterative/) to learn more.
 
 ## Tips and Tricks
 
 ### Node-based vs custom node
 
-Whenever possible, Epic Games recommends to use the node-graph as to keep compatibility with all platforms and future versions of the engine. Additionally, this lets their node-graph optimize all possible shader permutations. However, not all operations can be achieved through nodes and require the use of custom-nodes:
+Epic Games recommends using the node graph whenever possible, as it stays compatible with all platforms and future engine versions, and lets Unreal optimize your shader. Some things need a Custom node:
 
 - **loops:** when iterating over neighboring pixels
 - **matrices:** when doing matrix operations
 - **precision:** when precision matters (noise), the material node-graph optimizations can sometimes cause precision artifacts that can be avoided using custom nodes.
 
-### _ScreenPosition_ (ViewportUV) instead of _TextureCoordinate_
+### UVs in Custom nodes
 
-When wiring UVs into scene texture nodes like `SceneDepth`, `CustomDepth`, `SceneColor`, `WorldNormal`, etc., always use the `ScreenPosition` node set to **ViewportUV** instead of `TextureCoordinate`.
-
-- `TextureCoordinate` - Outputs raw mesh UVs mapped `[0, 1]` across the **entire render target buffer**. It has no awareness of the active viewport region.
-- `ScreenPosition` → **ViewportUV** outputs UVs remapped to the **actual rendered viewport rect**, accounting for `View.ViewRectMin` and `View.ViewSizeAndInvSize`.
-- When the camera constrains the aspect ratio (e.g., `bConstrainAspectRatio = true` on a CineCamera), the viewport is a sub-region of the full buffer. `TextureCoordinate` will sample incorrect positions (offset into the black bar area), while `ScreenPosition` (ViewportUV) will correctly map to the active region.
-- The same issue applies to split-screen, editor viewports, and VR eyes — any scenario where the viewport doesn't fill the entire render target.
-
-:::caution
-`TextureCoordinate` only works by coincidence when the viewport fills the entire render target. Always prefer `ScreenPosition` (ViewportUV) in post-process materials.
-:::
+`SceneTextureLookup` expects scene texture UVs, not the viewport UVs that `ScreenPosition` and `TextureCoordinate` give you. Convert them first with `ViewportUVToSceneTextureUV(uv, id)`.
 
 ### _ScreenResolution_ (Visible Resolution)
 
-The actual resolution that you see might be different than the internal GBuffers that UE uses, hence it is important to work with the right values.
+The resolution you see can differ from that of Unreal's internal buffers, so use the right one.
 
 _ScreenResolution_ is the node that provides the Visible Resolution plug that even respects "Constrain Aspect Ratio" within cameras. In UE HLSL equivalent: `View.ViewSizeAndInvSize.xy`
 
@@ -90,7 +67,7 @@ However, Unreal Engine also offers the handy but undocumented `vis` command to d
 vis UST.YourUST  // Where "YourUST" is the name of your User Scene Texture.
 ```
 
-By default, the vis command runs as PiP (Picture in Picture), other methods include
+By default, `vis` shows the texture as PiP (Picture in Picture). Other modes are:
 
 - `uv0` - anchored top-left
 - `uv1` - full texture stretched across the screen
@@ -110,8 +87,10 @@ To learn more, the only official documentation about the command is available th
 
 ### Best practices for working with custom nodes
 
-- Always use `SceneTextureFetch` instead of `SceneTextureLookup` to get a pixel value to automatically support mobile platforms.
+- Use `SceneTextureFetch` instead of `SceneTextureLookup` to read a pixel, so your effect also works on mobile.
 
   ```hlsl
   float4 SceneTextureFetch(int SceneTextureIndex, float2 PixelOffset)
   ```
+
+- On mobile, `SceneTextureFetch` doesn't blend between pixels at fractional offsets. For cross-platform bilinear filtering of your material's inputs, use `fl_sceneTextureFetchBilinear(SceneTextureIndex, PixelOffset)` from `/flair/include/common.ush`.
