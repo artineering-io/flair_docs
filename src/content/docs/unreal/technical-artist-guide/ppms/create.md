@@ -5,27 +5,23 @@ sidebar:
   order: 1
 ---
 
-Flair uses normal Unreal Engine materials for Post-Processing. This is intended as Flair for UE is meant to run in every platform that UE supports. While the UE materials are incredibly powerful, they do contain some caveats for pure post-processing purposes that will be explained below.
+Flair uses normal Unreal Engine materials for post-processing, so your effects run on every platform Unreal supports.
 
-## Creating a Flair Post-Process Material
+## Creating a PPM
 
-If you just wish to skip ahead and create a UE material preconfigured for post-processing purposes, you can create a Flair Post-Process Material asset from the _Content Browser._
-
-Flair assets are created from the **Content Browser** via the dedicated **Flair** submenu:
+You can create a **Flair Post-Process Material**, which comes preconfigured:
 
 1. Right-click in the Content Browser (or click the **+ Add** button)
 2. Find the **Flair** category in the menu
-3. Choose Flair Post-Process Material
+3. Choose **Flair Post-Process Material**
 
    <figure class="aio-ui-highres"><img src="/media/unreal/technical-artist-guide/ppms/create/create-menu.png" alt="Creating a Flair Post-Process Material" /></figure>
 
-This option duplicates a preconfigured material (`/Flair/Materials/PPM_FlairBase`) to use as a starting point when authoring new Post-Process Materials.
+The new material is a copy of `/Flair/Materials/PPM_FlairBase`. The only setting left to configure is **Post-Process Material → User Scene Texture**: name the texture your material writes to, or leave it empty to write to the scene color.
 
-Within this material, you only need to configure the output User Scene Texture: `Post-Process Material → User Scene Texture` as needed.
+## Configuring a Material Manually
 
-### Manual Flair PPM configuration
-
-If you wish to setup the material yourself instead of using the `Content Browser → Flair → Flair Post-Process Material` submenu, create a normal UE material and configure the following:
+To set up your own material instead, create a normal Unreal material and change these settings:
 
 - **Material → Material Domain:** Post Process
 - **Material → Advanced → Allow Negative Emissive Color:** True
@@ -34,11 +30,13 @@ If you wish to setup the material yourself instead of using the `Content Browser
 - **Post-Process Material → Output Alpha:** True
 - **Post-Process Material → Disable Pre Exposure Scale:** True
 
-Once a Flair PPM has been created and configured, it can simply be added to the Post-Process Materials array within a Flair Effect Layer.
+## Adding It to an Effect Layer
+
+Add your material to the **Post-Process Materials** array of a Flair Effect Layer.
 
 <figure class="aio-ui-highres">
 <img src="/media/unreal/technical-artist-guide/ppms/create/add-to-layer.png" alt="Adding a PPM onto a Flair Effect Layer" />
 <figcaption>Adding a PPM onto a Flair Effect Layer</figcaption>
 </figure>
 
-Now that you've setup the PPM, let's dive into [Authoring Flair PPMs](/unreal/technical-artist-guide/ppms/authoring/).
+Next, see [Authoring Flair PPMs](/unreal/technical-artist-guide/ppms/authoring/).
